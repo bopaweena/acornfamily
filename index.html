@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acorn Family | Deep Cleaning & Surface Restoration</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        acorn: {
+                            50: '#fdf8f6',
+                            100: '#f2e8e5',
+                            200: '#eaddd7',
+                            500: '#9c6644',
+                            600: '#7f5539',
+                            700: '#603813',
+                            800: '#4a2c11',
+                            900: '#361f0b',
+                        },
+                        forest: {
+                            50: '#f2f7f4',
+                            100: '#dfece4',
+                            600: '#2d6a4f',
+                            700: '#1b4332',
+                        },
+                        line: '#06C755'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-stone-50 text-stone-800 font-sans antialiased selection:bg-acorn-600 selection:text-white">
+
+    <!-- NAVIGATION BAR -->
+    <header class="sticky top-0 z-40 w-full bg-white/95 backdrop-blur-md border-b border-stone-200 transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo with Custom Acorn SVG -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-2xl bg-acorn-100 text-acorn-700 flex items-center justify-center shadow-sm group-hover:bg-acorn-600 group-hover:text-white transition-all duration-300">
+                        <!-- Custom Acorn Icon SVG -->
+                        <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <!-- Acorn Stem -->
+                            <path d="M12 2c1.5 0 2.5 1 2.5 2.5"/>
+                            <!-- Acorn Cap -->
+                            <path d="M5 9.5C5 6.8 8.1 5 12 5s7 1.8 7 4.5c0 1-.8 1.5-2 1.5H7c-1.2 0-2-.5-2-1.5z" fill="currentColor" fill-opacity="0.2"/>
+                            <!-- Acorn Nut Body -->
+                            <path d="M6.5 11c0 5 2.5 9 5.5 10.5 3-1.5 5.5-5.5 5.5-10.5"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-xl font-bold tracking-tight text-stone-900 leading-none">Acorn <span class="text-acorn-600">Family</span></span>
+                        <span class="text-[11px] font-medium text-stone-500 tracking-wider uppercase mt-1">Deep Clean & Restore</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center gap-8">
+                    <a href="#home" class="text-sm font-medium text-stone-600 hover:text-acorn-600 transition-colors">Home</a>
+                    <a href="#case-studies" class="text-sm font-medium text-stone-600 hover:text-acorn-600 transition-colors">Case Studies</a>
+                    <a href="#team" class="text-sm font-medium text-stone-600 hover:text-acorn-600 transition-colors">Our Team</a>
+                    <a href="#contact" class="px-5 py-2.5 rounded-xl bg-acorn-600 text-white text-sm font-medium hover:bg-acorn-700 shadow-sm transition-all">Contact Us</a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden p-2.5 rounded-xl text-stone-600 hover:bg-stone-100 focus:outline-none" aria-label="Toggle Menu">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-stone-200 px-4 pt-2 pb-6 space-y-2 shadow-lg">
+            <a href="#home" class="block px-4 py-3 rounded-xl text-base font-medium text-stone-700 hover:bg-stone-50 hover:text-acorn-600">Home</a>
+            <a href="#case-studies" class="block px-4 py-3 rounded-xl text-base font-medium text-stone-700 hover:bg-stone-50 hover:text-acorn-600">Case Studies</a>
+            <a href="#team" class="block px-4 py-3 rounded-xl text-base font-medium text-stone-700 hover:bg-stone-50 hover:text-acorn-600">Our Team</a>
+            <a href="#contact" class="block px-4 py-3 rounded-xl text-base font-medium bg-acorn-50 text-acorn-700">Contact Us</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- HOMEPAGE / HERO SECTION -->
+        <section id="home" class="relative pt-14 pb-20 lg:pt-24 lg:pb-28 overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <!-- Hero Left Column -->
+                    <div class="lg:col-span-6 space-y-6 text-center lg:text-left">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-forest-100 text-forest-700 text-xs font-semibold uppercase tracking-wider">
+                            <i data-lucide="leaf" class="w-4 h-4"></i>
+                            Eco-Safe & Family-Run Restoration
+                        </div>
+                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-stone-900 tracking-tight leading-tight">
+                            Deep Care That Restores Your <span class="text-acorn-600">Home's Natural Warmth.</span>
+                        </h1>
+                        <p class="text-lg text-stone-600 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                            At Acorn Family, we treat every property like our own. From deep residential sanitization and allergen extraction to delicate hardwood and stone restoration, we bring tired spaces back to life.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-2">
+                            <a href="#contact" class="px-7 py-4 rounded-xl bg-acorn-600 text-white font-semibold hover:bg-acorn-700 shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2">
+                                Book a Free Assessment
+                                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                            </a>
+                            <a href="#case-studies" class="px-7 py-4 rounded-xl bg-white text-stone-700 border border-stone-200 font-semibold hover:bg-stone-100 transition-all flex items-center justify-center gap-2">
+                                Explore Case Studies
+                            </a>
+                        </div>
+
+                        <!-- Key Highlights -->
+                        <div class="grid grid-cols-3 gap-4 pt-6 border-t border-stone-200 max-w-lg mx-auto lg:mx-0">
+                            <div>
+                                <p class="text-2xl font-bold text-stone-900">100%</p>
+                                <p class="text-xs text-stone-500">Non-Toxic Solutions</p>
+                            </div>
+                            <div>
+                                <p class="text-2xl font-bold text-stone-900">350+</p>
+                                <p class="text-xs text-stone-500">Homes Restored</p>
+                            </div>
+                            <div>
+                                <p class="text-2xl font-bold text-stone-900">5.0★</p>
+                                <p class="text-xs text-stone-500">Client Satisfaction</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Hero Right Column Image -->
+                    <div class="lg:col-span-6">
+                        <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
+                            <img 
+                                src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80" 
+                                alt="Spotless warm living room after Acorn Family restoration" 
+                                onerror="this.onerror=null;this.src='https://placehold.co/800x600/f2e8e5/603813?text=Acorn+Family+Restoration';"
+                                class="w-full h-[360px] sm:h-[450px] object-cover"
+                            >
+                            <!-- Floating Trust Card -->
+                            <div class="absolute bottom-4 left-4 right-4 sm:right-auto bg-white/95 backdrop-blur-sm p-4 rounded-2xl shadow-lg flex items-center gap-3.5">
+                                <div class="w-11 h-11 rounded-xl bg-forest-100 text-forest-700 flex items-center justify-center shrink-0">
+                                    <i data-lucide="shield-check" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-bold text-stone-900">Child & Pet Safe Guarantee</p>
+                                    <p class="text-xs text-stone-500">Hospital-grade steam & botanical cleaners</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3 CASE STUDIES SECTION -->
+        <section id="case-studies" class="py-20 bg-white border-y border-stone-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                    <span class="text-acorn-600 font-semibold text-sm uppercase tracking-wider">Our Work</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-stone-900">Featured Restoration Case Studies</h2>
+                    <p class="text-stone-600">See how we solve stubborn grime, water damage, and surface wear. Click any case study link below to inspect the full process and results.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Case Study 1 -->
+                    <article class="bg-stone-50 rounded-2xl border border-stone-200 overflow-hidden flex flex-col justify-between hover:shadow-xl transition-all duration-300 group">
+                        <div>
+                            <div class="relative h-56 overflow-hidden">
+                                <img 
+                                    src="https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=800&q=80" 
+                                    alt="Restored Oak Hardwood Floors" 
+                                    onerror="this.onerror=null;this.src='https://placehold.co/600x400/eaddd7/603813?text=Hardwood+Restoration';"
+                                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                >
+                                <span class="absolute top-3 left-3 px-3 py-1 rounded-lg bg-stone-900/80 backdrop-blur-sm text-white text-xs font-medium">
+                                    Wood & Surface Care
+                                </span>
+                            </div>
+                            <div class="p-6 space-y-3">
+                                <h3 class="text-xl font-bold text-stone-900 group-hover:text-acorn-600 transition-colors">
+                                    1980s Teak & Oak Parquet Revival
+                                </h3>
+                                <p class="text-sm text-stone-600 line-clamp-3">
+                                    Stripped decades of yellowed wax buildup, embedded soil, and pet stains from 180 sqm of solid wood flooring without aggressive sanding.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="px-6 pb-6 pt-2">
+                            <a href="#case-study-1" onclick="openCaseStudy(0); return false;" class="w-full py-3 px-4 rounded-xl bg-white border border-stone-200 text-acorn-700 font-semibold text-sm hover:bg-acorn-600 hover:text-white hover:border-acorn-600 transition-all flex items-center justify-center gap-2">
+                                View Case Study Details
+                                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Case Study 2 -->
+                    <article class="bg-stone-50 rounded-2xl border border-stone-200 overflow-hidden flex flex-col justify-between hover:shadow-xl transition-all duration-300 group">
+                        <div>
+                            <div class="relative h-56 overflow-hidden">
+                                <img 
+                                    src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80" 
+                                    alt="Deep Cleaned Natural Stone Bathroom" 
+                                    onerror="this.onerror=null;this.src='https://placehold.co/600x400/eaddd7/603813?text=Stone+%26+Grout+Sanitization';"
+                                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                >
+                                <span class="absolute top-3 left-3 px-3 py-1 rounded-lg bg-stone-900/80 backdrop-blur-sm text-white text-xs font-medium">
+                                    Sanitization & Descaling
+                                </span>
+                            </div>
+                            <div class="p-6 space-y-3">
+                                <h3 class="text-xl font-bold text-stone-900 group-hover:text-acorn-600 transition-colors">
+                                    Post-Flood Mold & Limestone Restoration
+                                </h3>
+                                <p class="text-sm text-stone-600 line-clamp-3">
+                                    Complete spore remediation, mineral scale removal, and breathable sealing for a family villa affected by tropical monsoon humidity.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="px-6 pb-6 pt-2">
+                            <a href="#case-study-2" onclick="openCaseStudy(1); return false;" class="w-full py-3 px-4 rounded-xl bg-white border border-stone-200 text-acorn-700 font-semibold text-sm hover:bg-acorn-600 hover:text-white hover:border-acorn-600 transition-all flex items-center justify-center gap-2">
+                                View Case Study Details
+                                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Case Study 3 -->
+                    <article class="bg-stone-50 rounded-2xl border border-stone-200 overflow-hidden flex flex-col justify-between hover:shadow-xl transition-all duration-300 group">
+                        <div>
+                            <div class="relative h-56 overflow-hidden">
+                                <img 
+                                    src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=80" 
+                                    alt="Deep Cleaned Family Kitchen" 
+                                    onerror="this.onerror=null;this.src='https://placehold.co/600x400/eaddd7/603813?text=Move-In+Deep+Clean';"
+                                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                >
+                                <span class="absolute top-3 left-3 px-3 py-1 rounded-lg bg-stone-900/80 backdrop-blur-sm text-white text-xs font-medium">
+                                    Full Home Reset
+                                </span>
+                            </div>
+                            <div class="p-6 space-y-3">
+                                <h3 class="text-xl font-bold text-stone-900 group-hover:text-acorn-600 transition-colors">
+                                    Post-Renovation Fine Dust & Kitchen Reset
+                                </h3>
+                                <p class="text-sm text-stone-600 line-clamp-3">
+                                    HEPA air scrubbing, cabinetry degreasing, and upholstery steam extraction to prepare a newly remodeled home for a newborn baby.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="px-6 pb-6 pt-2">
+                            <a href="#case-study-3" onclick="openCaseStudy(2); return false;" class="w-full py-3 px-4 rounded-xl bg-white border border-stone-200 text-acorn-700 font-semibold text-sm hover:bg-acorn-600 hover:text-white hover:border-acorn-600 transition-all flex items-center justify-center gap-2">
+                                View Case Study Details
+                                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- OUR TEAM SECTION (1 Team Photo of 2 Founders) -->
+        <section id="team" class="py-20 bg-stone-50">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-white rounded-3xl border border-stone-200 shadow-sm overflow-hidden">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 items-center">
+                        <!-- Single Team Photo of 2 Founders -->
+                        <div class="lg:col-span-6 h-full">
+                            <img 
+                                src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1000&q=80" 
+                                alt="Leo and Maya, the two co-founders of Acorn Family" 
+                                onerror="this.onerror=null;this.src='https://placehold.co/800x700/f2e8e5/603813?text=Founders+Leo+%26+Maya';"
+                                class="w-full h-[380px] sm:h-[460px] object-cover"
+                            >
+                        </div>
+
+                        <!-- Founders Story & Bios -->
+                        <div class="lg:col-span-6 p-8 sm:p-12 space-y-6">
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-acorn-100 text-acorn-700 text-xs font-semibold uppercase tracking-wider">
+                                Meet Our Founders
+                            </div>
+                            <h2 class="text-3xl font-bold text-stone-900">Built on Family Values & Honest Craftsmanship</h2>
+                            <p class="text-stone-600 leading-relaxed">
+                                Acorn Family was founded by husband-and-wife duo <strong>Leo & Maya</strong>. After struggling to find trustworthy specialists who could restore their own aging family home without harsh toxic chemicals, they trained in European surface conservation and eco-sanitization.
+                            </p>
+                            <p class="text-stone-600 leading-relaxed">
+                                Today, Leo leads our technical restoration and equipment operations, while Maya oversees client consultations and eco-material safety—personally inspecting every project before we call it complete.
+                            </p>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 border-t border-stone-100">
+                                <div class="p-4 rounded-2xl bg-stone-50 border border-stone-200/60">
+                                    <p class="font-bold text-stone-900">Leo Tan</p>
+                                    <p class="text-xs text-acorn-600 font-medium">Co-Founder • Lead Restoration Specialist</p>
+                                </div>
+                                <div class="p-4 rounded-2xl bg-stone-50 border border-stone-200/60">
+                                    <p class="font-bold text-stone-900">Maya Tan</p>
+                                    <p class="text-xs text-acorn-600 font-medium">Co-Founder • Client Care & Eco-Safety</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION (Line & Email) -->
+        <section id="contact" class="py-20 bg-white border-t border-stone-200">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+                    <span class="text-acorn-600 font-semibold text-sm uppercase tracking-wider">Get In Touch</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-stone-900">Ready to Restore Your Space?</h2>
+                    <p class="text-stone-600">Reach out directly via Line for quick photo quotes, or send us an email with your project details. We respond within 2 business hours.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Line Contact Card -->
+                    <div class="p-8 rounded-3xl bg-stone-50 border border-stone-200 flex flex-col justify-between space-y-6 hover:border-line transition-colors">
+                        <div class="space-y-4">
+                            <div class="w-14 h-14 rounded-2xl bg-line text-white flex items-center justify-center shadow-md">
+                                <!-- Line Chat Icon SVG -->
+                                <svg class="w-8 h-8" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-2xl font-bold text-stone-900">Chat on LINE</h3>
+                            <p class="text-stone-600 text-sm leading-relaxed">
+                                Fastest way to get an estimate. Send us photos or a quick video of the area you want cleaned or restored.
+                            </p>
+                            <div class="p-3.5 rounded-xl bg-white border border-stone-200 flex items-center justify-between">
+                                <span class="text-sm font-mono font-semibold text-stone-800" id="line-id-text">@acornfamily</span>
+                                <button onclick="copyToClipboard('line-id-text', 'LINE ID')" class="text-xs font-semibold text-acorn-600 hover:text-acorn-800 px-3 py-1.5 rounded-lg bg-acorn-50 hover:bg-acorn-100 transition-colors flex items-center gap-1.5">
+                                    <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                                    Copy ID
+                                </button>
+                            </div>
+                        </div>
+
+                        <a href="https://line.me/R/ti/p/@acornfamily" target="_blank" rel="noopener noreferrer" class="w-full py-4 px-6 rounded-xl bg-line hover:opacity-95 text-white font-semibold text-center shadow-sm transition-all flex items-center justify-center gap-2">
+                            Open LINE App
+                            <i data-lucide="external-link" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+
+                    <!-- Email Contact Card -->
+                    <div class="p-8 rounded-3xl bg-stone-50 border border-stone-200 flex flex-col justify-between space-y-6 hover:border-acorn-500 transition-colors">
+                        <div class="space-y-4">
+                            <div class="w-14 h-14 rounded-2xl bg-acorn-600 text-white flex items-center justify-center shadow-md">
+                                <i data-lucide="mail" class="w-7 h-7"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-stone-900">Send an Email</h3>
+                            <p class="text-stone-600 text-sm leading-relaxed">
+                                Prefer email or planning a larger commercial/residential restoration schedule? Write to Leo & Maya directly.
+                            </p>
+                            <div class="p-3.5 rounded-xl bg-white border border-stone-200 flex items-center justify-between">
+                                <span class="text-sm font-mono font-semibold text-stone-800" id="email-text">hello@acornfamily.com</span>
+                                <button onclick="copyToClipboard('email-text', 'Email address')" class="text-xs font-semibold text-acorn-600 hover:text-acorn-800 px-3 py-1.5 rounded-lg bg-acorn-50 hover:bg-acorn-100 transition-colors flex items-center gap-1.5">
+                                    <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                                    Copy Email
+                                </button>
+                            </div>
+                        </div>
+
+                        <a href="mailto:hello@acornfamily.com?subject=Deep%20Cleaning%20%26%20Restoration%20Inquiry" class="w-full py-4 px-6 rounded-xl bg-acorn-600 hover:bg-acorn-700 text-white font-semibold text-center shadow-sm transition-all flex items-center justify-center gap-2">
+                            Compose Email
+                            <i data-lucide="send" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-stone-900 text-stone-400 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-xl bg-acorn-600 text-white flex items-center justify-center">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2c1.5 0 2.5 1 2.5 2.5"/>
+                        <path d="M5 9.5C5 6.8 8.1 5 12 5s7 1.8 7 4.5c0 1-.8 1.5-2 1.5H7c-1.2 0-2-.5-2-1.5z" fill="currentColor" fill-opacity="0.2"/>
+                        <path d="M6.5 11c0 5 2.5 9 5.5 10.5 3-1.5 5.5-5.5 5.5-10.5"/>
+                    </svg>
+                </div>
+                <span class="text-white font-bold text-lg">Acorn Family</span>
+            </div>
+            <p class="text-sm text-center sm:text-right">
+                &copy; <span id="current-year"></span> Acorn Family Deep Cleaning & Restoration. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- CASE STUDY DETAILS MODAL -->
+    <div id="case-study-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-stone-900/70 backdrop-blur-sm overflow-y-auto" aria-modal="true" role="dialog">
+        <div class="bg-white rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl border border-stone-200 my-8 animate-fade-in">
+            <!-- Modal Image Header -->
+            <div class="relative h-64 sm:h-72 bg-stone-200">
+                <img id="modal-image" src="" alt="Case Study Showcase" class="w-full h-full object-cover">
+                <button onclick="closeCaseStudy()" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-stone-800 flex items-center justify-center shadow-md transition-all" aria-label="Close modal">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+                <span id="modal-category" class="absolute bottom-4 left-4 px-3.5 py-1.5 rounded-xl bg-stone-900/85 text-white text-xs font-semibold"></span>
+            </div>
+
+            <!-- Modal Content Body -->
+            <div class="p-6 sm:p-8 space-y-6">
+                <div>
+                    <h3 id="modal-title" class="text-2xl sm:text-3xl font-bold text-stone-900"></h3>
+                    <div class="flex flex-wrap gap-4 mt-3 text-xs font-medium text-stone-500">
+                        <span class="flex items-center gap-1.5"><i data-lucide="map-pin" class="w-4 h-4 text-acorn-600"></i> <span id="modal-location"></span></span>
+                        <span class="flex items-center gap-1.5"><i data-lucide="clock" class="w-4 h-4 text-acorn-600"></i> <span id="modal-duration"></span></span>
+                    </div>
+                </div>
+
+                <div class="space-y-4 text-sm text-stone-600 leading-relaxed">
+                    <div class="p-4 rounded-2xl bg-stone-50 border border-stone-200/70">
+                        <h4 class="font-bold text-stone-900 mb-1">The Challenge</h4>
+                        <p id="modal-challenge"></p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-acorn-50/60 border border-acorn-200/60">
+                        <h4 class="font-bold text-acorn-900 mb-1">Our Restoration Process</h4>
+                        <p id="modal-solution"></p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-forest-50 border border-forest-100">
+                        <h4 class="font-bold text-forest-700 mb-1">The Final Result</h4>
+                        <p id="modal-result"></p>
+                    </div>
+                </div>
+
+                <div class="pt-2 flex flex-col sm:flex-row gap-3 justify-end">
+                    <button onclick="closeCaseStudy()" class="px-5 py-3 rounded-xl border border-stone-200 text-stone-700 font-semibold text-sm hover:bg-stone-100 transition-colors">
+                        Close Details
+                    </button>
+                    <a href="#contact" onclick="closeCaseStudy()" class="px-6 py-3 rounded-xl bg-acorn-600 text-white font-semibold text-sm hover:bg-acorn-700 transition-colors text-center">
+                        Request Similar Service
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION BANNER (Replaces alert()) -->
+    <div id="toast" class="fixed bottom-6 right-6 z-50 hidden items-center gap-3 px-5 py-3.5 rounded-2xl bg-stone-900 text-white text-sm font-medium shadow-xl">
+        <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-400"></i>
+        <span id="toast-message">Copied to clipboard!</span>
+    </div>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Set current footer year
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Mobile Navigation Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Detailed Data for the 3 Case Studies
+        const caseStudiesData = [
+            {
+                title: "1980s Teak & Oak Parquet Revival",
+                category: "Wood & Surface Care",
+                location: "Private Residence • 180 sqm",
+                duration: "3 Days",
+                image: "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=1000&q=80",
+                challenge: "Decades of synthetic floor polishes, trapped dirt, and dark water rings had left the home's original hardwood parquet looking dull, sticky, and uneven.",
+                solution: "We applied a pH-neutral enzymatic wax stripper paired with low-moisture rotary scrubbing to lift old residue without warping the wood grain, followed by hand-buffed natural hardwax oil.",
+                result: "The rich honey grain of the wood was completely restored with a satin, slip-resistant finish safe for children and pets."
+            },
+            {
+                title: "Post-Flood Mold & Limestone Restoration",
+                category: "Sanitization & Descaling",
+                location: "Garden Villa • Bathrooms & Terrace",
+                duration: "2 Days",
+                image: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1000&q=80",
+                challenge: "Heavy seasonal humidity caused stubborn black mold growth in porous grout lines and heavy calcium deposits across natural limestone tiles.",
+                solution: "Using 180°C dry-vapor steam extraction and oxygen-based botanical antimicrobials, we eliminated mold roots without bleach fumes, then applied an invisible breathable stone sealer.",
+                result: "All grout lines returned to their original bright ivory shade, and air quality testing confirmed zero lingering mold spores."
+            },
+            {
+                title: "Post-Renovation Fine Dust & Kitchen Reset",
+                category: "Full Home Reset",
+                location: "Family Townhouse • 3 Floors",
+                duration: "2 Days",
+                image: "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1000&q=80",
+                challenge: "Fine silica construction dust had settled inside air vents, cabinetry tracks, and soft furnishings just weeks before the family welcomed a newborn.",
+                solution: "Our team deployed commercial HEPA air scrubbers, microfiber damp-detailing across every surface from ceiling beams to baseboards, and hot-water extraction on all upholstery.",
+                result: "A completely dust-free, allergen-neutralized home delivered ahead of schedule with zero chemical odors."
+            }
+        ];
+
+        // Open Case Study Modal
+        function openCaseStudy(index) {
+            const data = caseStudiesData[index];
+            if (!data) return;
+
+            document.getElementById('modal-image').src = data.image;
+            document.getElementById('modal-category').textContent = data.category;
+            document.getElementById('modal-title').textContent = data.title;
+            document.getElementById('modal-location').textContent = data.location;
+            document.getElementById('modal-duration').textContent = data.duration;
+            document.getElementById('modal-challenge').textContent = data.challenge;
+            document.getElementById('modal-solution').textContent = data.solution;
+            document.getElementById('modal-result').textContent = data.result;
+
+            const modal = document.getElementById('case-study-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        // Close Case Study Modal
+        function closeCaseStudy() {
+            const modal = document.getElementById('case-study-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        // Close modal on backdrop click or Escape key
+        document.getElementById('case-study-modal').addEventListener('click', (e) => {
+            if (e.target.id === 'case-study-modal') {
+                closeCaseStudy();
+            }
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeCaseStudy();
+            }
+        });
+
+        // Copy LINE ID or Email helper with fallback for iframe/GitHub Pages compatibility
+        function copyToClipboard(elementId, label) {
+            const textToCopy = document.getElementById(elementId).textContent.trim();
+            const tempInput = document.createElement('textarea');
+            tempInput.value = textToCopy;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast(`${label} (${textToCopy}) copied!`);
+            } catch (err) {
+                showToast(`Please copy manually: ${textToCopy}`);
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        // Show custom toast banner
+        let toastTimeout;
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-message').textContent = message;
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
