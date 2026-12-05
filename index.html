@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Acorn Family | Deep Cleaning & Surface Restoration</title>
+    <title>Acorn Family | Deep Cleaning &amp; Restoration</title>
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Inter -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Google Fonts: Outfit & Plus Jakarta Sans (Geometric Sans matching logotype) -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <!-- Lucide Icons CDN -->
     <script src="https://unpkg.com/lucide@latest"></script>
     <script>
@@ -15,24 +15,25 @@
             theme: {
                 extend: {
                     fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
+                        sans: ['Outfit', 'Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Outfit', 'Plus Jakarta Sans', 'sans-serif'],
                     },
                     colors: {
-                        acorn: {
-                            50: '#fdf8f6',
-                            100: '#f2e8e5',
-                            200: '#eaddd7',
-                            500: '#9c6644',
-                            600: '#7f5539',
-                            700: '#603813',
-                            800: '#4a2c11',
-                            900: '#361f0b',
+                        obsidian: {
+                            950: '#0c0b0a',
+                            900: '#161412',
+                            800: '#24201d',
                         },
-                        forest: {
-                            50: '#f2f7f4',
-                            100: '#dfece4',
-                            600: '#2d6a4f',
-                            700: '#1b4332',
+                        ivory: {
+                            50: '#faf8f5',
+                            100: '#f3efe9',
+                            200: '#e5ded3',
+                        },
+                        champagne: {
+                            300: '#dfcba8',
+                            400: '#c9a978',
+                            500: '#b08d57',
+                            600: '#8f6f3e',
                         },
                         line: '#06C755'
                     }
@@ -41,52 +42,48 @@
         }
     </script>
 </head>
-<body class="bg-stone-50 text-stone-800 font-sans antialiased selection:bg-acorn-600 selection:text-white">
+<body class="bg-ivory-50 text-obsidian-900 font-sans antialiased selection:bg-obsidian-900 selection:text-champagne-300">
 
     <!-- NAVIGATION BAR -->
-    <header class="sticky top-0 z-40 w-full bg-white/95 backdrop-blur-md border-b border-stone-200 transition-all">
+    <header class="sticky top-0 z-40 w-full bg-ivory-50/90 backdrop-blur-md border-b border-ivory-200 transition-all">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-20">
+            <div class="flex justify-between items-center h-24">
                 <!-- Brand Logo with Custom Acorn SVG -->
-                <a href="#home" class="flex items-center gap-3 group">
-                    <div class="w-11 h-11 rounded-2xl bg-acorn-100 text-acorn-700 flex items-center justify-center shadow-sm group-hover:bg-acorn-600 group-hover:text-white transition-all duration-300">
-                        <!-- Custom Acorn Icon SVG -->
-                        <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <!-- Acorn Stem -->
-                            <path d="M12 2c1.5 0 2.5 1 2.5 2.5"/>
-                            <!-- Acorn Cap -->
-                            <path d="M5 9.5C5 6.8 8.1 5 12 5s7 1.8 7 4.5c0 1-.8 1.5-2 1.5H7c-1.2 0-2-.5-2-1.5z" fill="currentColor" fill-opacity="0.2"/>
-                            <!-- Acorn Nut Body -->
-                            <path d="M6.5 11c0 5 2.5 9 5.5 10.5 3-1.5 5.5-5.5 5.5-10.5"/>
+                <a href="#home" class="flex items-center gap-3.5 group">
+                    <div class="w-11 h-11 rounded-xl bg-obsidian-900 text-champagne-400 border border-champagne-500/30 flex items-center justify-center shadow-sm group-hover:bg-champagne-500 group-hover:text-obsidian-950 transition-all duration-500">
+                        <!-- Extracted Tilted Split-Cap Acorn Logo Mark SVG -->
+                        <svg class="w-6 h-6" viewBox="0 0 120 120" fill="currentColor" aria-hidden="true">
+                            <!-- Lower Nut Body (tilted ~42 deg counter-clockwise) -->
+                            <path d="M 33 61 L 78 96 C 63 108 42 106 31 92 C 22 81 24 69 33 61 Z"/>
+                            <!-- Upper Split Cap & Stem -->
+                            <path d="M 40 53 C 46 37 65 29 82 33 L 92 20 L 99 26 L 90 38 C 99 48 100 65 90 78 L 87 82 Z"/>
                         </svg>
                     </div>
                     <div class="flex flex-col">
-                        <span class="text-xl font-bold tracking-tight text-stone-900 leading-none">Acorn <span class="text-acorn-600">Family</span></span>
-                        <span class="text-[11px] font-medium text-stone-500 tracking-wider uppercase mt-1">Deep Clean & Restore</span>
+                        <span class="text-2xl font-semibold tracking-tight text-obsidian-950 leading-none">acorn <span class="text-champagne-600 font-medium uppercase text-xs tracking-[0.22em]">family</span></span>
+                        <span class="text-[10px] font-medium text-stone-500 tracking-[0.22em] uppercase mt-1.5">Deep Cleaning &amp; Restoration</span>
                     </div>
                 </a>
 
                 <!-- Desktop Navigation -->
-                <nav class="hidden md:flex items-center gap-8">
-                    <a href="#home" class="text-sm font-medium text-stone-600 hover:text-acorn-600 transition-colors">Home</a>
-                    <a href="#case-studies" class="text-sm font-medium text-stone-600 hover:text-acorn-600 transition-colors">Case Studies</a>
-                    <a href="#team" class="text-sm font-medium text-stone-600 hover:text-acorn-600 transition-colors">Our Team</a>
-                    <a href="#contact" class="px-5 py-2.5 rounded-xl bg-acorn-600 text-white text-sm font-medium hover:bg-acorn-700 shadow-sm transition-all">Contact Us</a>
+                <nav class="hidden md:flex items-center gap-10">
+                    <a href="#case-studies" class="text-xs uppercase tracking-[0.16em] font-medium text-stone-600 hover:text-obsidian-950 transition-colors">Case Studies</a>
+                    <a href="#team" class="text-xs uppercase tracking-[0.16em] font-medium text-stone-600 hover:text-obsidian-950 transition-colors">Our Team</a>
+                    <a href="#contact" class="px-6 py-3 rounded-lg bg-obsidian-900 text-ivory-50 text-xs uppercase tracking-[0.16em] font-medium hover:bg-champagne-600 transition-all duration-300">Work with us</a>
                 </nav>
 
                 <!-- Mobile Menu Button -->
-                <button id="mobile-menu-btn" class="md:hidden p-2.5 rounded-xl text-stone-600 hover:bg-stone-100 focus:outline-none" aria-label="Toggle Menu">
+                <button id="mobile-menu-btn" class="md:hidden p-2.5 rounded-lg text-obsidian-900 hover:bg-ivory-200/60 focus:outline-none" aria-label="Toggle Menu">
                     <i data-lucide="menu" class="w-6 h-6"></i>
                 </button>
             </div>
         </div>
 
         <!-- Mobile Dropdown Navigation -->
-        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-stone-200 px-4 pt-2 pb-6 space-y-2 shadow-lg">
-            <a href="#home" class="block px-4 py-3 rounded-xl text-base font-medium text-stone-700 hover:bg-stone-50 hover:text-acorn-600">Home</a>
-            <a href="#case-studies" class="block px-4 py-3 rounded-xl text-base font-medium text-stone-700 hover:bg-stone-50 hover:text-acorn-600">Case Studies</a>
-            <a href="#team" class="block px-4 py-3 rounded-xl text-base font-medium text-stone-700 hover:bg-stone-50 hover:text-acorn-600">Our Team</a>
-            <a href="#contact" class="block px-4 py-3 rounded-xl text-base font-medium bg-acorn-50 text-acorn-700">Contact Us</a>
+        <div id="mobile-menu" class="hidden md:hidden bg-ivory-50 border-b border-ivory-200 px-4 pt-2 pb-6 space-y-2 shadow-xl">
+            <a href="#case-studies" class="block px-4 py-3 rounded-lg text-xs uppercase tracking-[0.15em] font-medium text-stone-700 hover:bg-ivory-100">Case Studies</a>
+            <a href="#team" class="block px-4 py-3 rounded-lg text-xs uppercase tracking-[0.15em] font-medium text-stone-700 hover:bg-ivory-100">Our Team</a>
+            <a href="#contact" class="block px-4 py-3 rounded-lg text-xs uppercase tracking-[0.15em] font-medium bg-obsidian-900 text-ivory-50">Work with us</a>
         </div>
     </header>
 
@@ -94,65 +91,107 @@
         <!-- HOMEPAGE / HERO SECTION -->
         <section id="home" class="relative pt-14 pb-20 lg:pt-24 lg:pb-28 overflow-hidden">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-14 items-center">
                     <!-- Hero Left Column -->
-                    <div class="lg:col-span-6 space-y-6 text-center lg:text-left">
-                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-forest-100 text-forest-700 text-xs font-semibold uppercase tracking-wider">
-                            <i data-lucide="leaf" class="w-4 h-4"></i>
-                            Eco-Safe & Family-Run Restoration
-                        </div>
-                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-stone-900 tracking-tight leading-tight">
-                            Deep Care That Restores Your <span class="text-acorn-600">Home's Natural Warmth.</span>
+                    <div class="lg:col-span-6 space-y-7 text-center lg:text-left">
+                        <h1 class="text-4xl sm:text-5xl lg:text-[60px] font-semibold text-obsidian-950 tracking-tight leading-[1.08]">
+                            Bespoke Care for <span class="font-medium text-champagne-600">Exceptional</span> Interiors.
                         </h1>
-                        <p class="text-lg text-stone-600 leading-relaxed max-w-2xl mx-auto lg:mx-0">
-                            At Acorn Family, we treat every property like our own. From deep residential sanitization and allergen extraction to delicate hardwood and stone restoration, we bring tired spaces back to life.
+                        <p class="text-base sm:text-lg text-stone-600 font-light leading-relaxed max-w-xl mx-auto lg:mx-0">
+                            Trusted by the world's foremost luxury maisons and discerning homeowners. Acorn Family delivers museum-grade deep sanitization and delicate restoration for rare marble, exotic hardwoods, and architectural finishes.
                         </p>
                         <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-2">
-                            <a href="#contact" class="px-7 py-4 rounded-xl bg-acorn-600 text-white font-semibold hover:bg-acorn-700 shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2">
-                                Book a Free Assessment
+                            <a href="#contact" class="px-8 py-4 rounded-lg bg-obsidian-900 text-ivory-50 text-xs uppercase tracking-[0.18em] font-semibold hover:bg-champagne-600 shadow-lg transition-all duration-300 flex items-center justify-center gap-3">
+                                Work with us
                                 <i data-lucide="arrow-right" class="w-4 h-4"></i>
                             </a>
-                            <a href="#case-studies" class="px-7 py-4 rounded-xl bg-white text-stone-700 border border-stone-200 font-semibold hover:bg-stone-100 transition-all flex items-center justify-center gap-2">
-                                Explore Case Studies
+                            <a href="#case-studies" class="px-8 py-4 rounded-lg bg-transparent text-obsidian-900 border border-obsidian-900/25 text-xs uppercase tracking-[0.18em] font-semibold hover:border-obsidian-900 hover:bg-ivory-100 transition-all flex items-center justify-center gap-2">
+                                View Portfolio
                             </a>
                         </div>
 
                         <!-- Key Highlights -->
-                        <div class="grid grid-cols-3 gap-4 pt-6 border-t border-stone-200 max-w-lg mx-auto lg:mx-0">
+                        <div class="grid grid-cols-3 gap-6 pt-8 border-t border-ivory-200 max-w-lg mx-auto lg:mx-0">
                             <div>
-                                <p class="text-2xl font-bold text-stone-900">100%</p>
-                                <p class="text-xs text-stone-500">Non-Toxic Solutions</p>
+                                <p class="text-3xl font-semibold text-obsidian-950">100%</p>
+                                <p class="text-[11px] uppercase tracking-wider text-stone-500 mt-1">Botanical &amp; pH-Neutral</p>
                             </div>
                             <div>
-                                <p class="text-2xl font-bold text-stone-900">350+</p>
-                                <p class="text-xs text-stone-500">Homes Restored</p>
+                                <p class="text-3xl font-semibold text-obsidian-950">350+</p>
+                                <p class="text-[11px] uppercase tracking-wider text-stone-500 mt-1">Estates &amp; Boutiques</p>
                             </div>
                             <div>
-                                <p class="text-2xl font-bold text-stone-900">5.0★</p>
-                                <p class="text-xs text-stone-500">Client Satisfaction</p>
+                                <p class="text-3xl font-semibold text-obsidian-950">NDA</p>
+                                <p class="text-[11px] uppercase tracking-wider text-stone-500 mt-1">Discreet White-Glove</p>
                             </div>
                         </div>
                     </div>
 
                     <!-- Hero Right Column Image -->
                     <div class="lg:col-span-6">
-                        <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
+                        <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-ivory-200 bg-obsidian-900">
                             <img 
                                 src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80" 
-                                alt="Spotless warm living room after Acorn Family restoration" 
-                                onerror="this.onerror=null;this.src='https://placehold.co/800x600/f2e8e5/603813?text=Acorn+Family+Restoration';"
-                                class="w-full h-[360px] sm:h-[450px] object-cover"
+                                alt="Spotless luxury interior after Acorn Family restoration" 
+                                onerror="this.onerror=null;this.src='https://placehold.co/800x600/161412/c9a978?text=Acorn+Family+Architectural+Care';"
+                                class="w-full h-[380px] sm:h-[490px] object-cover opacity-95"
                             >
                             <!-- Floating Trust Card -->
-                            <div class="absolute bottom-4 left-4 right-4 sm:right-auto bg-white/95 backdrop-blur-sm p-4 rounded-2xl shadow-lg flex items-center gap-3.5">
-                                <div class="w-11 h-11 rounded-xl bg-forest-100 text-forest-700 flex items-center justify-center shrink-0">
-                                    <i data-lucide="shield-check" class="w-6 h-6"></i>
+                            <div class="absolute bottom-5 left-5 right-5 sm:right-auto bg-obsidian-950/90 backdrop-blur-md border border-champagne-500/30 p-4 rounded-xl shadow-2xl flex items-center gap-4">
+                                <div class="w-11 h-11 rounded-lg bg-champagne-500/15 border border-champagne-400/40 text-champagne-300 flex items-center justify-center shrink-0">
+                                    <i data-lucide="sparkles" class="w-5 h-5"></i>
                                 </div>
                                 <div>
-                                    <p class="text-sm font-bold text-stone-900">Child & Pet Safe Guarantee</p>
-                                    <p class="text-xs text-stone-500">Hospital-grade steam & botanical cleaners</p>
+                                    <p class="text-sm font-medium text-ivory-50 tracking-wide">Boutique &amp; Residence Certified</p>
+                                    <p class="text-xs text-stone-400 font-light">Zero-abrasion restoration &amp; dry-vapor care</p>
                                 </div>
                             </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRESTIGIOUS CLIENTELE BANNER (Hermès, Dior, Louis Vuitton) -->
+        <section aria-label="Selected Luxury Clients" class="py-12 bg-obsidian-950 text-ivory-50 border-y border-champagne-500/20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col lg:flex-row items-center justify-between gap-8">
+                    <div class="text-center lg:text-left">
+                        <p class="text-[11px] uppercase tracking-[0.28em] text-champagne-400 font-medium">Trusted By Iconic Maisons</p>
+                        <p class="text-xs text-stone-400 font-light mt-1">Flagship boutique stone, wood &amp; brass preservation</p>
+                    </div>
+                    <div class="flex flex-wrap items-center justify-center gap-12 sm:gap-16 lg:gap-20">
+                        <!-- HERMÈS PARIS Authentic Wordmark SVG -->
+                        <div class="text-ivory-100/85 hover:text-champagne-300 transition-colors duration-300 flex items-center" title="Hermès Paris">
+                            <svg class="h-10 sm:h-11 w-auto" viewBox="0 0 220 64" fill="currentColor" aria-label="HERMÈS PARIS">
+                                <text x="110" y="34" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="31" font-weight="600" letter-spacing="6.5">HERMÈS</text>
+                                <text x="110" y="54" text-anchor="middle" font-family="'Plus Jakarta Sans', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" letter-spacing="7.5" opacity="0.85">PARIS</text>
+                            </svg>
+                        </div>
+
+                        <span class="hidden sm:inline-block w-1.5 h-1.5 rotate-45 bg-champagne-500/50"></span>
+
+                        <!-- DIOR Authentic Didone Wordmark SVG -->
+                        <div class="text-ivory-100/85 hover:text-champagne-300 transition-colors duration-300 flex items-center" title="Dior">
+                            <svg class="h-10 sm:h-11 w-auto" viewBox="0 0 165 64" fill="currentColor" aria-label="DIOR">
+                                <text x="82.5" y="43" text-anchor="middle" font-family="'Didot', 'Bodoni MT', 'Cormorant Garamond', 'Times New Roman', serif" font-size="40" font-weight="500" letter-spacing="5">DIOR</text>
+                            </svg>
+                        </div>
+
+                        <span class="hidden sm:inline-block w-1.5 h-1.5 rotate-45 bg-champagne-500/50"></span>
+
+                        <!-- LOUIS VUITTON Authentic Monogram + Wordmark SVG -->
+                        <div class="text-ivory-100/85 hover:text-champagne-300 transition-colors duration-300 flex items-center gap-3.5" title="Louis Vuitton">
+                            <!-- Classic Interlocking Italic Serif LV Monogram -->
+                            <svg class="h-10 sm:h-11 w-auto" viewBox="0 0 64 56" fill="currentColor" aria-hidden="true">
+                                <!-- Background V (slanted italic serif) -->
+                                <path d="M13 8 H24 L24 10.5 H20.8 L27.5 34.5 L39.5 10.5 H35.5 L35.5 8 H45.5 L45.5 10.5 H42.5 L27 41.5 H24.2 L16.2 10.5 H13 Z"/>
+                                <!-- Foreground Interlocking L (slanted italic serif, slightly offset down-right) -->
+                                <path d="M23.5 14.5 H34.5 L34.5 17 H31.2 L24.2 44.5 H41.5 L45.5 35.5 H48 L44.5 47 H17.5 L17.5 44.5 H20.5 L27.5 17 H23.5 Z"/>
+                            </svg>
+                            <svg class="h-7 sm:h-8 w-auto" viewBox="0 0 265 40" fill="currentColor" aria-label="LOUIS VUITTON">
+                                <text x="0" y="27" font-family="'Futura', 'Century Gothic', 'Plus Jakarta Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" letter-spacing="5.5">LOUIS VUITTON</text>
+                            </svg>
                         </div>
                     </div>
                 </div>
@@ -160,105 +199,81 @@
         </section>
 
         <!-- 3 CASE STUDIES SECTION -->
-        <section id="case-studies" class="py-20 bg-white border-y border-stone-200">
+        <section id="case-studies" class="py-24 bg-white border-b border-ivory-200">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
-                    <span class="text-acorn-600 font-semibold text-sm uppercase tracking-wider">Our Work</span>
-                    <h2 class="text-3xl sm:text-4xl font-bold text-stone-900">Featured Restoration Case Studies</h2>
-                    <p class="text-stone-600">See how we solve stubborn grime, water damage, and surface wear. Click any case study link below to inspect the full process and results.</p>
+                    <span class="text-champagne-600 font-semibold text-xs uppercase tracking-[0.25em]">Selected Commissions</span>
+                    <h2 class="text-3xl sm:text-5xl font-semibold text-obsidian-950 tracking-tight">Featured Restoration Case Studies</h2>
+                    <p class="text-stone-600 font-light">From flagship luxury retail floors to private heritage residences. Select any commission below to inspect our multi-stage restoration gallery.</p>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                     <!-- Case Study 1 -->
-                    <article class="bg-stone-50 rounded-2xl border border-stone-200 overflow-hidden flex flex-col justify-between hover:shadow-xl transition-all duration-300 group">
-                        <div>
-                            <div class="relative h-56 overflow-hidden">
-                                <img 
-                                    src="https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=800&q=80" 
-                                    alt="Restored Oak Hardwood Floors" 
-                                    onerror="this.onerror=null;this.src='https://placehold.co/600x400/eaddd7/603813?text=Hardwood+Restoration';"
-                                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                                >
-                                <span class="absolute top-3 left-3 px-3 py-1 rounded-lg bg-stone-900/80 backdrop-blur-sm text-white text-xs font-medium">
-                                    Wood & Surface Care
-                                </span>
-                            </div>
-                            <div class="p-6 space-y-3">
-                                <h3 class="text-xl font-bold text-stone-900 group-hover:text-acorn-600 transition-colors">
-                                    1980s Teak & Oak Parquet Revival
-                                </h3>
-                                <p class="text-sm text-stone-600 line-clamp-3">
-                                    Stripped decades of yellowed wax buildup, embedded soil, and pet stains from 180 sqm of solid wood flooring without aggressive sanding.
-                                </p>
-                            </div>
+                    <article onclick="openCaseStudy(0)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCaseStudy(0);}" tabindex="0" role="button" aria-label="Open 1980s Teak & Oak Parquet Revival case study" class="bg-ivory-50 rounded-2xl border border-ivory-200 overflow-hidden flex flex-col hover:shadow-2xl hover:border-champagne-400/60 transition-all duration-500 group cursor-pointer focus:outline-none focus:ring-2 focus:ring-champagne-500">
+                        <div class="relative h-60 overflow-hidden bg-obsidian-900">
+                            <img 
+                                src="https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=800&q=80" 
+                                alt="Restored Oak Hardwood Floors" 
+                                onerror="this.onerror=null;this.src='https://placehold.co/600x400/161412/c9a978?text=Hardwood+Restoration';"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                            >
+                            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-md bg-obsidian-950/85 backdrop-blur-sm border border-champagne-500/30 text-champagne-300 text-[11px] uppercase tracking-wider font-medium">
+                                Wood &amp; Surface Care
+                            </span>
                         </div>
-                        <div class="px-6 pb-6 pt-2">
-                            <a href="#case-study-1" onclick="openCaseStudy(0); return false;" class="w-full py-3 px-4 rounded-xl bg-white border border-stone-200 text-acorn-700 font-semibold text-sm hover:bg-acorn-600 hover:text-white hover:border-acorn-600 transition-all flex items-center justify-center gap-2">
-                                View Case Study Details
-                                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                            </a>
+                        <div class="p-7 space-y-3 flex-1">
+                            <h3 class="text-2xl font-semibold text-obsidian-950 group-hover:text-champagne-600 transition-colors">
+                                1980s Teak &amp; Oak Parquet Revival
+                            </h3>
+                            <p class="text-sm text-stone-600 font-light leading-relaxed line-clamp-3">
+                                Stripped decades of yellowed wax buildup, embedded soil, and surface wear from 180 sqm of solid wood flooring without aggressive sanding.
+                            </p>
                         </div>
                     </article>
 
                     <!-- Case Study 2 -->
-                    <article class="bg-stone-50 rounded-2xl border border-stone-200 overflow-hidden flex flex-col justify-between hover:shadow-xl transition-all duration-300 group">
-                        <div>
-                            <div class="relative h-56 overflow-hidden">
-                                <img 
-                                    src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80" 
-                                    alt="Deep Cleaned Natural Stone Bathroom" 
-                                    onerror="this.onerror=null;this.src='https://placehold.co/600x400/eaddd7/603813?text=Stone+%26+Grout+Sanitization';"
-                                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                                >
-                                <span class="absolute top-3 left-3 px-3 py-1 rounded-lg bg-stone-900/80 backdrop-blur-sm text-white text-xs font-medium">
-                                    Sanitization & Descaling
-                                </span>
-                            </div>
-                            <div class="p-6 space-y-3">
-                                <h3 class="text-xl font-bold text-stone-900 group-hover:text-acorn-600 transition-colors">
-                                    Post-Flood Mold & Limestone Restoration
-                                </h3>
-                                <p class="text-sm text-stone-600 line-clamp-3">
-                                    Complete spore remediation, mineral scale removal, and breathable sealing for a family villa affected by tropical monsoon humidity.
-                                </p>
-                            </div>
+                    <article onclick="openCaseStudy(1)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCaseStudy(1);}" tabindex="0" role="button" aria-label="Open Post-Flood Mold & Limestone Restoration case study" class="bg-ivory-50 rounded-2xl border border-ivory-200 overflow-hidden flex flex-col hover:shadow-2xl hover:border-champagne-400/60 transition-all duration-500 group cursor-pointer focus:outline-none focus:ring-2 focus:ring-champagne-500">
+                        <div class="relative h-60 overflow-hidden bg-obsidian-900">
+                            <img 
+                                src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80" 
+                                alt="Deep Cleaned Natural Stone Bathroom" 
+                                onerror="this.onerror=null;this.src='https://placehold.co/600x400/161412/c9a978?text=Stone+%26+Grout+Sanitization';"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                            >
+                            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-md bg-obsidian-950/85 backdrop-blur-sm border border-champagne-500/30 text-champagne-300 text-[11px] uppercase tracking-wider font-medium">
+                                Stone &amp; Descaling
+                            </span>
                         </div>
-                        <div class="px-6 pb-6 pt-2">
-                            <a href="#case-study-2" onclick="openCaseStudy(1); return false;" class="w-full py-3 px-4 rounded-xl bg-white border border-stone-200 text-acorn-700 font-semibold text-sm hover:bg-acorn-600 hover:text-white hover:border-acorn-600 transition-all flex items-center justify-center gap-2">
-                                View Case Study Details
-                                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                            </a>
+                        <div class="p-7 space-y-3 flex-1">
+                            <h3 class="text-2xl font-semibold text-obsidian-950 group-hover:text-champagne-600 transition-colors">
+                                Post-Flood Mold &amp; Limestone Restoration
+                            </h3>
+                            <p class="text-sm text-stone-600 font-light leading-relaxed line-clamp-3">
+                                Complete spore remediation, mineral scale removal, and breathable sealing for natural architectural limestone affected by tropical humidity.
+                            </p>
                         </div>
                     </article>
 
                     <!-- Case Study 3 -->
-                    <article class="bg-stone-50 rounded-2xl border border-stone-200 overflow-hidden flex flex-col justify-between hover:shadow-xl transition-all duration-300 group">
-                        <div>
-                            <div class="relative h-56 overflow-hidden">
-                                <img 
-                                    src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=80" 
-                                    alt="Deep Cleaned Family Kitchen" 
-                                    onerror="this.onerror=null;this.src='https://placehold.co/600x400/eaddd7/603813?text=Move-In+Deep+Clean';"
-                                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                                >
-                                <span class="absolute top-3 left-3 px-3 py-1 rounded-lg bg-stone-900/80 backdrop-blur-sm text-white text-xs font-medium">
-                                    Full Home Reset
-                                </span>
-                            </div>
-                            <div class="p-6 space-y-3">
-                                <h3 class="text-xl font-bold text-stone-900 group-hover:text-acorn-600 transition-colors">
-                                    Post-Renovation Fine Dust & Kitchen Reset
-                                </h3>
-                                <p class="text-sm text-stone-600 line-clamp-3">
-                                    HEPA air scrubbing, cabinetry degreasing, and upholstery steam extraction to prepare a newly remodeled home for a newborn baby.
-                                </p>
-                            </div>
+                    <article onclick="openCaseStudy(2)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCaseStudy(2);}" tabindex="0" role="button" aria-label="Open Post-Renovation Fine Dust & Marble Reset case study" class="bg-ivory-50 rounded-2xl border border-ivory-200 overflow-hidden flex flex-col hover:shadow-2xl hover:border-champagne-400/60 transition-all duration-500 group cursor-pointer focus:outline-none focus:ring-2 focus:ring-champagne-500">
+                        <div class="relative h-60 overflow-hidden bg-obsidian-900">
+                            <img 
+                                src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=80" 
+                                alt="Deep Cleaned Family Kitchen" 
+                                onerror="this.onerror=null;this.src='https://placehold.co/600x400/161412/c9a978?text=Move-In+Deep+Clean';"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                            >
+                            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-md bg-obsidian-950/85 backdrop-blur-sm border border-champagne-500/30 text-champagne-300 text-[11px] uppercase tracking-wider font-medium">
+                                Full Estate Reset
+                            </span>
                         </div>
-                        <div class="px-6 pb-6 pt-2">
-                            <a href="#case-study-3" onclick="openCaseStudy(2); return false;" class="w-full py-3 px-4 rounded-xl bg-white border border-stone-200 text-acorn-700 font-semibold text-sm hover:bg-acorn-600 hover:text-white hover:border-acorn-600 transition-all flex items-center justify-center gap-2">
-                                View Case Study Details
-                                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                            </a>
+                        <div class="p-7 space-y-3 flex-1">
+                            <h3 class="text-2xl font-semibold text-obsidian-950 group-hover:text-champagne-600 transition-colors">
+                                Post-Renovation Fine Dust &amp; Marble Reset
+                            </h3>
+                            <p class="text-sm text-stone-600 font-light leading-relaxed line-clamp-3">
+                                HEPA air scrubbing, bespoke millwork detailing, and upholstery steam extraction to prepare a newly remodeled residence for immediate handover.
+                            </p>
                         </div>
                     </article>
                 </div>
@@ -266,41 +281,43 @@
         </section>
 
         <!-- OUR TEAM SECTION (1 Team Photo of 2 Founders) -->
-        <section id="team" class="py-20 bg-stone-50">
+        <section id="team" class="py-24 bg-ivory-50">
             <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="bg-white rounded-3xl border border-stone-200 shadow-sm overflow-hidden">
+                <div class="bg-white rounded-2xl border border-ivory-200 shadow-lg overflow-hidden">
                     <div class="grid grid-cols-1 lg:grid-cols-12 items-center">
                         <!-- Single Team Photo of 2 Founders -->
-                        <div class="lg:col-span-6 h-full">
+                        <div class="lg:col-span-6 h-full bg-obsidian-900">
                             <img 
                                 src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1000&q=80" 
-                                alt="Leo and Maya, the two co-founders of Acorn Family" 
-                                onerror="this.onerror=null;this.src='https://placehold.co/800x700/f2e8e5/603813?text=Founders+Leo+%26+Maya';"
-                                class="w-full h-[380px] sm:h-[460px] object-cover"
+                                alt="Boom Jirawat and Mint Chanikarn, the two co-founders of Acorn Family" 
+                                onerror="this.onerror=null;this.src='https://placehold.co/800x700/161412/c9a978?text=Founders+Boom+%26+Mint';"
+                                class="w-full h-[380px] sm:h-[490px] object-cover"
                             >
                         </div>
 
                         <!-- Founders Story & Bios -->
-                        <div class="lg:col-span-6 p-8 sm:p-12 space-y-6">
-                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-acorn-100 text-acorn-700 text-xs font-semibold uppercase tracking-wider">
-                                Meet Our Founders
-                            </div>
-                            <h2 class="text-3xl font-bold text-stone-900">Built on Family Values & Honest Craftsmanship</h2>
-                            <p class="text-stone-600 leading-relaxed">
-                                Acorn Family was founded by husband-and-wife duo <strong>Leo & Maya</strong>. After struggling to find trustworthy specialists who could restore their own aging family home without harsh toxic chemicals, they trained in European surface conservation and eco-sanitization.
+                        <div class="lg:col-span-6 p-8 sm:p-14 space-y-6">
+                            <span class="text-xs font-semibold uppercase tracking-[0.25em] text-champagne-600">
+                                The Founders
+                            </span>
+                            <h2 class="text-3xl sm:text-4xl font-semibold text-obsidian-950 leading-tight tracking-tight">
+                                Precision Craftsmanship Meets Discreet White-Glove Care
+                            </h2>
+                            <p class="text-stone-600 font-light leading-relaxed">
+                                Acorn Family was founded by life and business partners <strong class="font-semibold text-obsidian-900">Boom Jirawat &amp; Mint Chanikarn</strong>. Trained in European surface conservation and non-toxic sanitization, they established a studio capable of caring for delicate architectural materials without harsh chemical damage.
                             </p>
-                            <p class="text-stone-600 leading-relaxed">
-                                Today, Leo leads our technical restoration and equipment operations, while Maya oversees client consultations and eco-material safety—personally inspecting every project before we call it complete.
+                            <p class="text-stone-600 font-light leading-relaxed">
+                                Today, Boom and Mint personally oversee every commission—from luxury retail flagships for Hermès, Dior, and Louis Vuitton to private residences—ensuring uncompromising standards before final handover.
                             </p>
 
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 border-t border-stone-100">
-                                <div class="p-4 rounded-2xl bg-stone-50 border border-stone-200/60">
-                                    <p class="font-bold text-stone-900">Leo Tan</p>
-                                    <p class="text-xs text-acorn-600 font-medium">Co-Founder • Lead Restoration Specialist</p>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-5 border-t border-ivory-200">
+                                <div class="p-4 rounded-xl bg-ivory-50 border border-ivory-200">
+                                    <p class="text-xl font-semibold text-obsidian-950">Boom Jirawat</p>
+                                    <p class="text-[11px] uppercase tracking-wider text-champagne-600 font-semibold mt-0.5">Co-Founder &bull; Technical Restoration</p>
                                 </div>
-                                <div class="p-4 rounded-2xl bg-stone-50 border border-stone-200/60">
-                                    <p class="font-bold text-stone-900">Maya Tan</p>
-                                    <p class="text-xs text-acorn-600 font-medium">Co-Founder • Client Care & Eco-Safety</p>
+                                <div class="p-4 rounded-xl bg-ivory-50 border border-ivory-200">
+                                    <p class="text-xl font-semibold text-obsidian-950">Mint Chanikarn</p>
+                                    <p class="text-[11px] uppercase tracking-wider text-champagne-600 font-semibold mt-0.5">Co-Founder &bull; Client &amp; Material Care</p>
                                 </div>
                             </div>
                         </div>
@@ -310,63 +327,63 @@
         </section>
 
         <!-- CONTACT SECTION (Line & Email) -->
-        <section id="contact" class="py-20 bg-white border-t border-stone-200">
+        <section id="contact" class="py-24 bg-obsidian-950 text-ivory-50 border-t border-champagne-500/20">
             <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
-                    <span class="text-acorn-600 font-semibold text-sm uppercase tracking-wider">Get In Touch</span>
-                    <h2 class="text-3xl sm:text-4xl font-bold text-stone-900">Ready to Restore Your Space?</h2>
-                    <p class="text-stone-600">Reach out directly via Line for quick photo quotes, or send us an email with your project details. We respond within 2 business hours.</p>
+                <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+                    <span class="text-champagne-400 font-semibold text-xs uppercase tracking-[0.25em]">Private Concierge</span>
+                    <h2 class="text-3xl sm:text-5xl font-semibold text-ivory-50 tracking-tight">Commission a Restoration</h2>
+                    <p class="text-stone-400 font-light">Connect directly with Boom &amp; Mint via LINE for rapid visual assessments, or email us your architectural specifications.</p>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                     <!-- Line Contact Card -->
-                    <div class="p-8 rounded-3xl bg-stone-50 border border-stone-200 flex flex-col justify-between space-y-6 hover:border-line transition-colors">
+                    <div class="p-8 sm:p-10 rounded-2xl bg-obsidian-900 border border-obsidian-800 flex flex-col justify-between space-y-7 hover:border-champagne-500/40 transition-colors">
                         <div class="space-y-4">
-                            <div class="w-14 h-14 rounded-2xl bg-line text-white flex items-center justify-center shadow-md">
+                            <div class="w-12 h-12 rounded-xl bg-line/15 border border-line/40 text-line flex items-center justify-center">
                                 <!-- Line Chat Icon SVG -->
-                                <svg class="w-8 h-8" viewBox="0 0 24 24" fill="currentColor">
+                                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
                                     <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/>
                                 </svg>
                             </div>
-                            <h3 class="text-2xl font-bold text-stone-900">Chat on LINE</h3>
-                            <p class="text-stone-600 text-sm leading-relaxed">
-                                Fastest way to get an estimate. Send us photos or a quick video of the area you want cleaned or restored.
+                            <h3 class="text-2xl font-semibold text-ivory-50">Direct LINE Concierge</h3>
+                            <p class="text-stone-400 text-sm font-light leading-relaxed">
+                                Share photographs or surface details directly for a prompt private consultation and tailored care plan.
                             </p>
-                            <div class="p-3.5 rounded-xl bg-white border border-stone-200 flex items-center justify-between">
-                                <span class="text-sm font-mono font-semibold text-stone-800" id="line-id-text">@acornfamily</span>
-                                <button onclick="copyToClipboard('line-id-text', 'LINE ID')" class="text-xs font-semibold text-acorn-600 hover:text-acorn-800 px-3 py-1.5 rounded-lg bg-acorn-50 hover:bg-acorn-100 transition-colors flex items-center gap-1.5">
+                            <div class="p-3.5 rounded-lg bg-obsidian-950 border border-obsidian-800 flex items-center justify-between">
+                                <span class="text-sm font-mono font-medium text-champagne-300" id="line-id-text">@acornfamily</span>
+                                <button onclick="copyToClipboard('line-id-text', 'LINE ID')" class="text-xs font-medium text-ivory-100 hover:text-champagne-300 px-3 py-1.5 rounded-md bg-obsidian-800 hover:bg-obsidian-700 transition-colors flex items-center gap-1.5">
                                     <i data-lucide="copy" class="w-3.5 h-3.5"></i>
                                     Copy ID
                                 </button>
                             </div>
                         </div>
 
-                        <a href="https://line.me/R/ti/p/@acornfamily" target="_blank" rel="noopener noreferrer" class="w-full py-4 px-6 rounded-xl bg-line hover:opacity-95 text-white font-semibold text-center shadow-sm transition-all flex items-center justify-center gap-2">
+                        <a href="https://line.me/R/ti/p/@acornfamily" target="_blank" rel="noopener noreferrer" class="w-full py-4 px-6 rounded-lg bg-line hover:opacity-90 text-white text-xs uppercase tracking-[0.18em] font-semibold text-center transition-all flex items-center justify-center gap-2">
                             Open LINE App
                             <i data-lucide="external-link" class="w-4 h-4"></i>
                         </a>
                     </div>
 
                     <!-- Email Contact Card -->
-                    <div class="p-8 rounded-3xl bg-stone-50 border border-stone-200 flex flex-col justify-between space-y-6 hover:border-acorn-500 transition-colors">
+                    <div class="p-8 sm:p-10 rounded-2xl bg-obsidian-900 border border-obsidian-800 flex flex-col justify-between space-y-7 hover:border-champagne-500/40 transition-colors">
                         <div class="space-y-4">
-                            <div class="w-14 h-14 rounded-2xl bg-acorn-600 text-white flex items-center justify-center shadow-md">
-                                <i data-lucide="mail" class="w-7 h-7"></i>
+                            <div class="w-12 h-12 rounded-xl bg-champagne-500/15 border border-champagne-400/40 text-champagne-300 flex items-center justify-center">
+                                <i data-lucide="mail" class="w-6 h-6"></i>
                             </div>
-                            <h3 class="text-2xl font-bold text-stone-900">Send an Email</h3>
-                            <p class="text-stone-600 text-sm leading-relaxed">
-                                Prefer email or planning a larger commercial/residential restoration schedule? Write to Leo & Maya directly.
+                            <h3 class="text-2xl font-semibold text-ivory-50">Private Email Desk</h3>
+                            <p class="text-stone-400 text-sm font-light leading-relaxed">
+                                Coordinating boutique after-hours maintenance or full residential restoration? Write directly to Boom &amp; Mint.
                             </p>
-                            <div class="p-3.5 rounded-xl bg-white border border-stone-200 flex items-center justify-between">
-                                <span class="text-sm font-mono font-semibold text-stone-800" id="email-text">hello@acornfamily.com</span>
-                                <button onclick="copyToClipboard('email-text', 'Email address')" class="text-xs font-semibold text-acorn-600 hover:text-acorn-800 px-3 py-1.5 rounded-lg bg-acorn-50 hover:bg-acorn-100 transition-colors flex items-center gap-1.5">
+                            <div class="p-3.5 rounded-lg bg-obsidian-950 border border-obsidian-800 flex items-center justify-between">
+                                <span class="text-sm font-mono font-medium text-champagne-300" id="email-text">hello@acornfamily.com</span>
+                                <button onclick="copyToClipboard('email-text', 'Email address')" class="text-xs font-medium text-ivory-100 hover:text-champagne-300 px-3 py-1.5 rounded-md bg-obsidian-800 hover:bg-obsidian-700 transition-colors flex items-center gap-1.5">
                                     <i data-lucide="copy" class="w-3.5 h-3.5"></i>
                                     Copy Email
                                 </button>
                             </div>
                         </div>
 
-                        <a href="mailto:hello@acornfamily.com?subject=Deep%20Cleaning%20%26%20Restoration%20Inquiry" class="w-full py-4 px-6 rounded-xl bg-acorn-600 hover:bg-acorn-700 text-white font-semibold text-center shadow-sm transition-all flex items-center justify-center gap-2">
+                        <a href="mailto:hello@acornfamily.com?subject=Private%20Restoration%20%26%20Care%20Inquiry" class="w-full py-4 px-6 rounded-lg bg-champagne-500 hover:bg-champagne-400 text-obsidian-950 text-xs uppercase tracking-[0.18em] font-semibold text-center transition-all flex items-center justify-center gap-2">
                             Compose Email
                             <i data-lucide="send" class="w-4 h-4"></i>
                         </a>
@@ -377,85 +394,106 @@
     </main>
 
     <!-- FOOTER -->
-    <footer class="bg-stone-900 text-stone-400 py-12">
+    <footer class="bg-obsidian-950 text-stone-500 py-10 border-t border-obsidian-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-6">
             <div class="flex items-center gap-3">
-                <div class="w-9 h-9 rounded-xl bg-acorn-600 text-white flex items-center justify-center">
-                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M12 2c1.5 0 2.5 1 2.5 2.5"/>
-                        <path d="M5 9.5C5 6.8 8.1 5 12 5s7 1.8 7 4.5c0 1-.8 1.5-2 1.5H7c-1.2 0-2-.5-2-1.5z" fill="currentColor" fill-opacity="0.2"/>
-                        <path d="M6.5 11c0 5 2.5 9 5.5 10.5 3-1.5 5.5-5.5 5.5-10.5"/>
+                <div class="w-9 h-9 rounded-lg bg-obsidian-900 border border-champagne-500/30 text-champagne-400 flex items-center justify-center">
+                    <svg class="w-5 h-5" viewBox="0 0 120 120" fill="currentColor" aria-hidden="true">
+                        <path d="M 33 61 L 78 96 C 63 108 42 106 31 92 C 22 81 24 69 33 61 Z"/>
+                        <path d="M 40 53 C 46 37 65 29 82 33 L 92 20 L 99 26 L 90 38 C 99 48 100 65 90 78 L 87 82 Z"/>
                     </svg>
                 </div>
-                <span class="text-white font-bold text-lg">Acorn Family</span>
+                <span class="text-ivory-100 font-semibold text-xl tracking-tight">acorn <span class="uppercase text-xs tracking-[0.2em] text-champagne-400 font-medium">family</span></span>
             </div>
-            <p class="text-sm text-center sm:text-right">
-                &copy; <span id="current-year"></span> Acorn Family Deep Cleaning & Restoration. All rights reserved.
+            <p class="text-xs tracking-wider uppercase text-center sm:text-right">
+                &copy; <span id="current-year"></span> Acorn Family Deep Cleaning &amp; Restoration.
             </p>
         </div>
     </footer>
 
     <!-- CASE STUDY DETAILS MODAL -->
-    <div id="case-study-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-stone-900/70 backdrop-blur-sm overflow-y-auto" aria-modal="true" role="dialog">
-        <div class="bg-white rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl border border-stone-200 my-8 animate-fade-in">
-            <!-- Modal Image Header -->
-            <div class="relative h-64 sm:h-72 bg-stone-200">
-                <img id="modal-image" src="" alt="Case Study Showcase" class="w-full h-full object-cover">
-                <button onclick="closeCaseStudy()" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-stone-800 flex items-center justify-center shadow-md transition-all" aria-label="Close modal">
+    <div id="case-study-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-obsidian-950/80 backdrop-blur-md overflow-y-auto" aria-modal="true" role="dialog">
+        <div class="bg-ivory-50 rounded-2xl max-w-2xl w-full overflow-hidden shadow-2xl border border-champagne-500/30 my-8">
+            <!-- Modal Image Slideshow Header -->
+            <div class="relative h-64 sm:h-80 bg-obsidian-900 group select-none">
+                <img id="modal-image" src="" alt="Case Study Showcase" class="w-full h-full object-cover transition-opacity duration-300">
+                
+                <!-- Subtle Bottom Gradient for Indicator Contrast -->
+                <div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-obsidian-950/80 to-transparent pointer-events-none"></div>
+
+                <!-- Close Modal Button -->
+                <button onclick="closeCaseStudy()" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-obsidian-950/80 hover:bg-obsidian-950 border border-champagne-500/30 text-ivory-50 flex items-center justify-center shadow-md transition-all" aria-label="Close modal">
                     <i data-lucide="x" class="w-5 h-5"></i>
                 </button>
-                <span id="modal-category" class="absolute bottom-4 left-4 px-3.5 py-1.5 rounded-xl bg-stone-900/85 text-white text-xs font-semibold"></span>
+
+                <!-- Previous Slide Button -->
+                <button onclick="changeSlide(-1)" class="absolute left-3 top-1/2 -translate-y-1/2 z-10 w-10 h-10 rounded-full bg-obsidian-950/75 hover:bg-obsidian-950 border border-champagne-500/30 text-ivory-50 flex items-center justify-center shadow-md transition-all" aria-label="Previous image">
+                    <i data-lucide="chevron-left" class="w-5 h-5"></i>
+                </button>
+
+                <!-- Next Slide Button -->
+                <button onclick="changeSlide(1)" class="absolute right-3 top-1/2 -translate-y-1/2 z-10 w-10 h-10 rounded-full bg-obsidian-950/75 hover:bg-obsidian-950 border border-champagne-500/30 text-ivory-50 flex items-center justify-center shadow-md transition-all" aria-label="Next image">
+                    <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                </button>
+
+                <!-- Slide Counter & Stage Label -->
+                <span id="modal-category" class="absolute bottom-4 left-4 z-10 px-3.5 py-1.5 rounded-md bg-obsidian-950/85 border border-champagne-500/30 text-champagne-300 text-[11px] uppercase tracking-wider font-medium"></span>
+
+                <!-- Slideshow Indicator Dots -->
+                <div id="modal-slide-dots" class="absolute bottom-4 right-4 z-10 flex items-center gap-2 bg-obsidian-950/75 backdrop-blur-sm px-3 py-1.5 rounded-full border border-champagne-500/20">
+                    <button onclick="goToSlide(0)" class="w-2.5 h-2.5 rounded-full bg-champagne-400 transition-all" aria-label="Slide 1"></button>
+                    <button onclick="goToSlide(1)" class="w-2.5 h-2.5 rounded-full bg-white/40 hover:bg-white/75 transition-all" aria-label="Slide 2"></button>
+                    <button onclick="goToSlide(2)" class="w-2.5 h-2.5 rounded-full bg-white/40 hover:bg-white/75 transition-all" aria-label="Slide 3"></button>
+                </div>
             </div>
 
             <!-- Modal Content Body -->
-            <div class="p-6 sm:p-8 space-y-6">
+            <div class="p-6 sm:p-10 space-y-6">
                 <div>
-                    <h3 id="modal-title" class="text-2xl sm:text-3xl font-bold text-stone-900"></h3>
-                    <div class="flex flex-wrap gap-4 mt-3 text-xs font-medium text-stone-500">
-                        <span class="flex items-center gap-1.5"><i data-lucide="map-pin" class="w-4 h-4 text-acorn-600"></i> <span id="modal-location"></span></span>
-                        <span class="flex items-center gap-1.5"><i data-lucide="clock" class="w-4 h-4 text-acorn-600"></i> <span id="modal-duration"></span></span>
+                    <h3 id="modal-title" class="text-3xl font-semibold text-obsidian-950 tracking-tight"></h3>
+                    <div class="flex flex-wrap gap-5 mt-2.5 text-xs uppercase tracking-wider text-stone-500 font-medium">
+                        <span class="flex items-center gap-1.5"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-champagne-600"></i> <span id="modal-location"></span></span>
+                        <span class="flex items-center gap-1.5"><i data-lucide="clock" class="w-3.5 h-3.5 text-champagne-600"></i> <span id="modal-duration"></span></span>
                     </div>
                 </div>
 
-                <div class="space-y-4 text-sm text-stone-600 leading-relaxed">
-                    <div class="p-4 rounded-2xl bg-stone-50 border border-stone-200/70">
-                        <h4 class="font-bold text-stone-900 mb-1">The Challenge</h4>
+                <div class="space-y-5 text-sm text-stone-600 font-light leading-relaxed">
+                    <div>
+                        <h4 class="text-lg font-semibold text-obsidian-950 mb-1">The Challenge</h4>
                         <p id="modal-challenge"></p>
                     </div>
-                    <div class="p-4 rounded-2xl bg-acorn-50/60 border border-acorn-200/60">
-                        <h4 class="font-bold text-acorn-900 mb-1">Our Restoration Process</h4>
+                    <div>
+                        <h4 class="text-lg font-semibold text-obsidian-950 mb-1">Our Restoration Process</h4>
                         <p id="modal-solution"></p>
                     </div>
-                    <div class="p-4 rounded-2xl bg-forest-50 border border-forest-100">
-                        <h4 class="font-bold text-forest-700 mb-1">The Final Result</h4>
+                    <div>
+                        <h4 class="text-lg font-semibold text-obsidian-950 mb-1">Final Result</h4>
                         <p id="modal-result"></p>
                     </div>
                 </div>
 
-                <div class="pt-2 flex flex-col sm:flex-row gap-3 justify-end">
-                    <button onclick="closeCaseStudy()" class="px-5 py-3 rounded-xl border border-stone-200 text-stone-700 font-semibold text-sm hover:bg-stone-100 transition-colors">
-                        Close Details
+                <div class="pt-4 border-t border-ivory-200 flex flex-col sm:flex-row gap-3 justify-end">
+                    <button onclick="closeCaseStudy()" class="px-6 py-3 rounded-lg border border-ivory-200 text-obsidian-900 font-semibold text-xs uppercase tracking-[0.15em] hover:bg-ivory-100 transition-colors">
+                        Close
                     </button>
-                    <a href="#contact" onclick="closeCaseStudy()" class="px-6 py-3 rounded-xl bg-acorn-600 text-white font-semibold text-sm hover:bg-acorn-700 transition-colors text-center">
-                        Request Similar Service
+                    <a href="#contact" onclick="closeCaseStudy()" class="px-7 py-3 rounded-lg bg-obsidian-900 text-ivory-50 font-semibold text-xs uppercase tracking-[0.15em] hover:bg-champagne-600 transition-colors text-center">
+                        Inquire About Similar Work
                     </a>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- TOAST NOTIFICATION BANNER (Replaces alert()) -->
-    <div id="toast" class="fixed bottom-6 right-6 z-50 hidden items-center gap-3 px-5 py-3.5 rounded-2xl bg-stone-900 text-white text-sm font-medium shadow-xl">
-        <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-400"></i>
+    <!-- CUSTOM TOAST NOTIFICATION -->
+    <div id="toast" class="fixed bottom-6 right-6 z-50 hidden items-center gap-3 px-5 py-3.5 rounded-xl bg-obsidian-950 border border-champagne-500/40 text-ivory-50 text-xs uppercase tracking-wider font-medium shadow-2xl">
+        <i data-lucide="check-circle-2" class="w-4 h-4 text-champagne-400"></i>
         <span id="toast-message">Copied to clipboard!</span>
     </div>
 
     <!-- JAVASCRIPT LOGIC -->
     <script>
-        // Initialize Lucide icons
+        // Initialize Lucide Icons & Current Year
         lucide.createIcons();
-
-        // Set current footer year
         document.getElementById('current-year').textContent = new Date().getFullYear();
 
         // Mobile Navigation Toggle
@@ -464,55 +502,135 @@
         mobileMenuBtn.addEventListener('click', () => {
             mobileMenu.classList.toggle('hidden');
         });
-
-        // Close mobile menu when clicking a link
         mobileMenu.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => {
-                mobileMenu.classList.add('hidden');
-            });
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
         });
 
-        // Detailed Data for the 3 Case Studies
+        // Detailed Data for the 3 Case Studies (each with 3 slideshow images)
         const caseStudiesData = [
             {
                 title: "1980s Teak & Oak Parquet Revival",
                 category: "Wood & Surface Care",
                 location: "Private Residence • 180 sqm",
                 duration: "3 Days",
-                image: "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=1000&q=80",
+                images: [
+                    {
+                        url: "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=1000&q=80",
+                        caption: "1 / 3 • Restored Satin Finish"
+                    },
+                    {
+                        url: "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1000&q=80",
+                        caption: "2 / 3 • Natural Grain Detail"
+                    },
+                    {
+                        url: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80",
+                        caption: "3 / 3 • Living Area Overview"
+                    }
+                ],
                 challenge: "Decades of synthetic floor polishes, trapped dirt, and dark water rings had left the home's original hardwood parquet looking dull, sticky, and uneven.",
                 solution: "We applied a pH-neutral enzymatic wax stripper paired with low-moisture rotary scrubbing to lift old residue without warping the wood grain, followed by hand-buffed natural hardwax oil.",
-                result: "The rich honey grain of the wood was completely restored with a satin, slip-resistant finish safe for children and pets."
+                result: "The rich honey grain of the wood was completely restored with a satin, slip-resistant finish safe for delicate interiors."
             },
             {
                 title: "Post-Flood Mold & Limestone Restoration",
-                category: "Sanitization & Descaling",
+                category: "Stone & Descaling",
                 location: "Garden Villa • Bathrooms & Terrace",
                 duration: "2 Days",
-                image: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1000&q=80",
+                images: [
+                    {
+                        url: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1000&q=80",
+                        caption: "1 / 3 • Descaled Limestone & Grout"
+                    },
+                    {
+                        url: "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=1000&q=80",
+                        caption: "2 / 3 • Sanitized Wet Zone"
+                    },
+                    {
+                        url: "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=1000&q=80",
+                        caption: "3 / 3 • Sealed Stone Finish"
+                    }
+                ],
                 challenge: "Heavy seasonal humidity caused stubborn black mold growth in porous grout lines and heavy calcium deposits across natural limestone tiles.",
                 solution: "Using 180°C dry-vapor steam extraction and oxygen-based botanical antimicrobials, we eliminated mold roots without bleach fumes, then applied an invisible breathable stone sealer.",
                 result: "All grout lines returned to their original bright ivory shade, and air quality testing confirmed zero lingering mold spores."
             },
             {
-                title: "Post-Renovation Fine Dust & Kitchen Reset",
-                category: "Full Home Reset",
-                location: "Family Townhouse • 3 Floors",
+                title: "Post-Renovation Fine Dust & Marble Reset",
+                category: "Full Estate Reset",
+                location: "Private Townhouse • 3 Floors",
                 duration: "2 Days",
-                image: "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1000&q=80",
-                challenge: "Fine silica construction dust had settled inside air vents, cabinetry tracks, and soft furnishings just weeks before the family welcomed a newborn.",
+                images: [
+                    {
+                        url: "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1000&q=80",
+                        caption: "1 / 3 • Detailed Stone & Millwork"
+                    },
+                    {
+                        url: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=1000&q=80",
+                        caption: "2 / 3 • Cabinetry & Countertop Detailing"
+                    },
+                    {
+                        url: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=80",
+                        caption: "3 / 3 • HEPA-Scrubbed Living Space"
+                    }
+                ],
+                challenge: "Fine silica construction dust had settled inside air vents, bespoke cabinetry tracks, and soft furnishings just weeks before handover.",
                 solution: "Our team deployed commercial HEPA air scrubbers, microfiber damp-detailing across every surface from ceiling beams to baseboards, and hot-water extraction on all upholstery.",
-                result: "A completely dust-free, allergen-neutralized home delivered ahead of schedule with zero chemical odors."
+                result: "A completely dust-free, allergen-neutralized residence delivered ahead of schedule with zero chemical odors."
             }
         ];
+
+        let currentCaseIndex = 0;
+        let currentSlideIndex = 0;
+
+        // Render active slide inside the modal
+        function renderSlide() {
+            const data = caseStudiesData[currentCaseIndex];
+            if (!data) return;
+
+            const slide = data.images[currentSlideIndex];
+            const modalImg = document.getElementById('modal-image');
+            modalImg.src = slide.url;
+            modalImg.onerror = function() {
+                this.onerror = null;
+                this.src = `https://placehold.co/1000x600/161412/c9a978?text=${encodeURIComponent(slide.caption)}`;
+            };
+
+            document.getElementById('modal-category').textContent = `${data.category} • ${slide.caption}`;
+
+            // Update indicator dots
+            const dots = document.getElementById('modal-slide-dots').children;
+            for (let i = 0; i < dots.length; i++) {
+                if (i === currentSlideIndex) {
+                    dots[i].className = "w-5 h-2.5 rounded-full bg-champagne-400 transition-all";
+                } else {
+                    dots[i].className = "w-2.5 h-2.5 rounded-full bg-white/45 hover:bg-white/80 transition-all";
+                }
+            }
+        }
+
+        // Navigate slideshow forward/backward
+        function changeSlide(step) {
+            const data = caseStudiesData[currentCaseIndex];
+            if (!data) return;
+            currentSlideIndex = (currentSlideIndex + step + data.images.length) % data.images.length;
+            renderSlide();
+        }
+
+        // Jump directly to a specific slide
+        function goToSlide(slideIdx) {
+            currentSlideIndex = slideIdx;
+            renderSlide();
+        }
 
         // Open Case Study Modal
         function openCaseStudy(index) {
             const data = caseStudiesData[index];
             if (!data) return;
 
-            document.getElementById('modal-image').src = data.image;
-            document.getElementById('modal-category').textContent = data.category;
+            currentCaseIndex = index;
+            currentSlideIndex = 0;
+            renderSlide();
+
             document.getElementById('modal-title').textContent = data.title;
             document.getElementById('modal-location').textContent = data.location;
             document.getElementById('modal-duration').textContent = data.duration;
@@ -534,15 +652,22 @@
             document.body.style.overflow = '';
         }
 
-        // Close modal on backdrop click or Escape key
+        // Close modal on backdrop click or handle keyboard navigation
         document.getElementById('case-study-modal').addEventListener('click', (e) => {
             if (e.target.id === 'case-study-modal') {
                 closeCaseStudy();
             }
         });
         document.addEventListener('keydown', (e) => {
+            const modal = document.getElementById('case-study-modal');
+            if (modal.classList.contains('hidden')) return;
+
             if (e.key === 'Escape') {
                 closeCaseStudy();
+            } else if (e.key === 'ArrowLeft') {
+                changeSlide(-1);
+            } else if (e.key === 'ArrowRight') {
+                changeSlide(1);
             }
         });
 
@@ -555,7 +680,7 @@
             tempInput.select();
             try {
                 document.execCommand('copy');
-                showToast(`${label} (${textToCopy}) copied!`);
+                showToast(`${label} (${textToCopy}) copied`);
             } catch (err) {
                 showToast(`Please copy manually: ${textToCopy}`);
             }
