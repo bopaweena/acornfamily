@@ -70,10 +70,10 @@
                     <a href="#case-studies" data-i18n="nav.caseStudies" class="text-xs uppercase tracking-[0.16em] font-medium text-stone-600 hover:text-obsidian-950 transition-colors">Case Studies</a>
                     <a href="#team" data-i18n="nav.team" class="text-xs uppercase tracking-[0.16em] font-medium text-stone-600 hover:text-obsidian-950 transition-colors">Our Team</a>
 
-                    <!-- Compact Pill Language Toggle (Left of Work with us CTA) -->
-                    <div role="group" aria-label="Language switcher" class="inline-flex items-center gap-0.5 select-none">
-                        <button type="button" onclick="setLanguage('en')" data-lang-pill="en" class="px-2 py-0.5 rounded-full text-[11px] font-normal tracking-wider transition-all duration-200 cursor-pointer bg-obsidian-950 text-ivory-50" aria-pressed="true">EN</button>
-                        <button type="button" onclick="setLanguage('th')" data-lang-pill="th" class="px-2 py-0.5 rounded-full text-[11px] font-normal tracking-wider transition-all duration-200 cursor-pointer text-obsidian-950 hover:bg-ivory-200/70" aria-pressed="false">TH</button>
+                    <!-- Segmented Pill Language Toggle (Left of Work with us CTA) -->
+                    <div role="group" aria-label="Language switcher" class="inline-flex items-center gap-0.5 p-0.5 rounded-full bg-stone-200/80 select-none">
+                        <button type="button" onclick="setLanguage('en')" data-lang-pill="en" class="px-2.5 py-0.5 rounded-full text-[11px] font-normal tracking-wider transition-all duration-200 cursor-pointer bg-obsidian-950 text-ivory-50" aria-pressed="true">EN</button>
+                        <button type="button" onclick="setLanguage('th')" data-lang-pill="th" class="px-2.5 py-0.5 rounded-full text-[11px] font-normal tracking-wider transition-all duration-200 cursor-pointer text-obsidian-950 hover:text-obsidian-950/75" aria-pressed="false">TH</button>
                     </div>
 
                     <a href="#contact" data-i18n="nav.workWithUs" class="px-6 py-3 rounded-lg bg-obsidian-900 text-ivory-50 text-xs uppercase tracking-[0.16em] font-medium hover:bg-champagne-600 transition-all duration-300">Work with us</a>
@@ -93,14 +93,10 @@
             <a href="#case-studies" data-i18n="nav.caseStudies" class="block px-4 py-3 rounded-lg text-xs uppercase tracking-[0.15em] font-medium text-stone-700 hover:bg-ivory-100">Case Studies</a>
             <a href="#team" data-i18n="nav.team" class="block px-4 py-3 rounded-lg text-xs uppercase tracking-[0.15em] font-medium text-stone-700 hover:bg-ivory-100">Our Team</a>
             
-            <!-- Compact Pill Language Toggle inside Mobile Hamburger Menu -->
-            <div class="flex items-center justify-between px-4 py-2.5">
-                <span data-lang-label class="text-xs uppercase tracking-[0.15em] font-medium text-stone-700">English</span>
-                <div role="group" aria-label="Language switcher" class="inline-flex items-center gap-0.5 select-none">
-                    <button type="button" onclick="setLanguage('en')" data-lang-pill="en" class="px-2 py-0.5 rounded-full text-[11px] font-normal tracking-wider transition-all duration-200 cursor-pointer bg-obsidian-950 text-ivory-50" aria-pressed="true">EN</button>
-                    <button type="button" onclick="setLanguage('th')" data-lang-pill="th" class="px-2 py-0.5 rounded-full text-[11px] font-normal tracking-wider transition-all duration-200 cursor-pointer text-obsidian-950 hover:bg-ivory-200/70" aria-pressed="false">TH</button>
-                </div>
-            </div>
+            <!-- Language List Item inside Mobile Hamburger Menu -->
+            <button type="button" onclick="toggleLanguage()" class="w-full text-left block px-4 py-3 rounded-lg text-xs uppercase tracking-[0.15em] font-medium text-stone-700 hover:bg-ivory-100 transition-colors cursor-pointer">
+                <span data-i18n="nav.mobileLanguage">Language: EN</span>
+            </button>
 
             <a href="#contact" data-i18n="nav.workWithUs" class="block px-4 py-3 rounded-lg text-xs uppercase tracking-[0.15em] font-medium bg-obsidian-900 text-ivory-50">Work with us</a>
         </div>
@@ -172,44 +168,130 @@
         </section>
 
         <!-- PRESTIGIOUS CLIENTELE BANNER (Hermès, Dior, Louis Vuitton) -->
-        <section aria-label="Selected Luxury Clients" class="py-12 bg-obsidian-950 text-ivory-50 border-y border-champagne-500/20">
+        <section aria-label="Selected Luxury Clients" class="py-14 bg-obsidian-950 text-white border-y border-champagne-500/20">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="flex flex-col lg:flex-row items-center justify-between gap-8">
+                <div class="flex flex-col lg:flex-row items-center justify-between gap-10">
                     <div class="text-center lg:text-left">
-                        <p data-i18n="clients.eyebrow" class="text-[11px] uppercase tracking-[0.28em] text-champagne-400 font-medium">Trusted By Iconic Maisons</p>
-                        <p data-i18n="clients.subtitle" class="text-xs text-stone-400 font-light mt-1">Flagship boutique stone, wood &amp; brass preservation</p>
+                        <p data-i18n="clients.eyebrow" class="text-xs uppercase tracking-[0.26em] text-white font-medium">Trusted by global luxury brands</p>
                     </div>
                     <div class="flex flex-wrap items-center justify-center gap-12 sm:gap-16 lg:gap-20">
-                        <!-- HERMÈS PARIS Authentic Wordmark SVG -->
-                        <div class="text-ivory-100/85 hover:text-champagne-300 transition-colors duration-300 flex items-center" title="Hermès Paris">
-                            <svg class="h-10 sm:h-11 w-auto" viewBox="0 0 220 64" fill="currentColor" aria-label="HERMÈS PARIS">
-                                <text x="110" y="34" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="31" font-weight="600" letter-spacing="6.5">HERMÈS</text>
-                                <text x="110" y="54" text-anchor="middle" font-family="'Plus Jakarta Sans', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" letter-spacing="7.5" opacity="0.85">PARIS</text>
+                        <!-- HERMÈS PARIS White Logo (Duc-carriage emblem + HERMÈS PARIS) -->
+                        <div class="text-white hover:opacity-85 transition-opacity duration-300 flex items-center" title="Hermès Paris">
+                            <svg class="h-14 sm:h-16 w-auto" viewBox="0 0 360 195" fill="currentColor" aria-label="HERMÈS PARIS">
+                                <!-- Ground lines -->
+                                <rect x="85" y="92" width="182" height="2.6"/>
+                                <rect x="85" y="96.5" width="182" height="2.6"/>
+                                <!-- Rear Carriage Wheel -->
+                                <circle cx="99" cy="79" r="11.5" fill="none" stroke="currentColor" stroke-width="2.4"/>
+                                <circle cx="99" cy="79" r="2.3"/>
+                                <line x1="87.5" y1="79" x2="110.5" y2="79" stroke="currentColor" stroke-width="1.3"/>
+                                <line x1="99" y1="67.5" x2="99" y2="90.5" stroke="currentColor" stroke-width="1.3"/>
+                                <line x1="90.8" y1="70.8" x2="107.2" y2="87.2" stroke="currentColor" stroke-width="1.3"/>
+                                <line x1="107.2" y1="70.8" x2="90.8" y2="87.2" stroke="currentColor" stroke-width="1.3"/>
+                                <line x1="83" y1="74" x2="115" y2="73" stroke="currentColor" stroke-width="1.2"/>
+                                <!-- Front Carriage Wheel -->
+                                <circle cx="145" cy="81" r="9.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+                                <circle cx="145" cy="81" r="2"/>
+                                <line x1="135.5" y1="81" x2="154.5" y2="81" stroke="currentColor" stroke-width="1.2"/>
+                                <line x1="145" y1="71.5" x2="145" y2="90.5" stroke="currentColor" stroke-width="1.2"/>
+                                <line x1="138.3" y1="74.3" x2="151.7" y2="87.7" stroke="currentColor" stroke-width="1.2"/>
+                                <line x1="151.7" y1="74.3" x2="138.3" y2="87.7" stroke="currentColor" stroke-width="1.2"/>
+                                <!-- Duc Carriage Body, Dashboard & Shafts -->
+                                <path d="M93 44 C95 41 99 41 101 44 L118 46 C126 47 130 57 137 64 C144 69 152 67 157 59 C161 51 165 42 171 39 L172 41 C167 45 163 53 160 61 C156 69 149 72 141 71 L134 72 L131 67 C120 67 109 67 103 61 L96 67 L94 65 L99 58 C100 54 99 49 93 44 Z"/>
+                                <path d="M148 73 L228 53 L229 55 L150 76 Z"/>
+                                <path d="M161 73 L165 77 L170 71 L168 69 Z"/>
+                                <!-- Horse Silhouette -->
+                                <path d="M174 63 C172 56 174 44 182 40 C189 37 197 38 205 41 C209 42 213 40 214 35 C213 29 213 23 216 19 L213 17 L219 17 L222 14 L226 14 C229 14 233 17 236 19 L237 21 L233 22 L235 24 L231 25 L228 24 C227 29 229 34 231 40 C233 46 234 52 231 58 L238 84 L242 89 L235 89 L232 83 L225 61 C220 61 215 59 212 55 L199 56 L189 68 L195 79 L195 89 L190 89 L190 80 L182 69 L178 78 L178 89 L172 89 L173 76 Z"/>
+                                <!-- Reins & Harness Straps -->
+                                <path d="M162 49 C165 56 173 59 181 56" fill="none" stroke="currentColor" stroke-width="1.3"/>
+                                <path d="M229 24 L232 42 L246 53 L231 54" fill="none" stroke="currentColor" stroke-width="1.4"/>
+                                <path d="M214 35 C217 41 223 44 230 44" fill="none" stroke="currentColor" stroke-width="2"/>
+                                <!-- Groom Standing at Right -->
+                                <path d="M259 38 L263 34 L268 37 L265 42 C266 44 265 46 263 47 C266 50 268 56 267 63 L264 64 L266 77 L263 87 L258 89 L259 86 L260 77 L257 68 L254 77 L256 87 L251 89 L251 86 L252 77 L250 67 C250 60 253 51 258 47 C257 45 257 42 258 41 L256 39 Z"/>
+                                <!-- HERMÈS Slab Serif Wordmark -->
+                                <g transform="translate(18, 114)">
+                                    <!-- H -->
+                                    <path d="M0 0 H15 V4 H11 V18 H29 V4 H25 V0 H40 V4 H36 V38 H40 V42 H25 V38 H29 V22 H11 V38 H15 V42 H0 V38 H4 V4 H0 Z"/>
+                                    <!-- E -->
+                                    <path d="M52 0 H86 V10 H82 V4 H63 V18 H77 V14 H81 V26 H77 V22 H63 V38 H82 V31 H86 V42 H52 V38 H56 V4 H52 Z"/>
+                                    <!-- R -->
+                                    <path d="M98 0 H121 C130 0 135 5 135 12 C135 18 131 22 125 23 L135 38 H139 V42 H129 L118 24 H109 V38 H113 V42 H98 V38 H102 V4 H98 Z M109 4 V20 H119 C125 20 128 17 128 12 C128 7 125 4 119 4 Z"/>
+                                    <!-- M -->
+                                    <path d="M149 0 H161 L172 26 L183 0 H195 V4 H191 V38 H195 V42 H181 V38 H185 V10 L173 37 H170 L158 10 V38 H162 V42 H149 V38 H153 V4 H149 Z"/>
+                                    <!-- È -->
+                                    <path d="M225 -9 L232 -4 H224 L217 -9 Z M207 0 H241 V10 H237 V4 H218 V18 H232 V14 H236 V26 H232 V22 H218 V38 H237 V31 H241 V42 H207 V38 H211 V4 H207 Z"/>
+                                    <!-- S -->
+                                    <path d="M253 30 H257 C258 35 262 39 269 39 C275 39 279 36 279 31 C279 26 274 24 267 22 C259 20 253 17 253 10 C253 3 259 -1 268 -1 C273 -1 277 1 280 3 V0 H284 V11 H280 C279 6 275 3 268 3 C263 3 259 6 259 10 C259 14 263 16 270 18 C279 20 285 23 285 31 C285 38 279 43 269 43 C263 43 259 41 256 38 V42 H253 Z"/>
+                                </g>
+                                <!-- PARIS Clean Geometric Sans Wordmark -->
+                                <g transform="translate(115, 169)">
+                                    <!-- P -->
+                                    <path d="M0 0 H9 C14 0 17 3 17 7.5 C17 12 14 15 9 15 H3 V22 H0 Z M3 2.5 V12.5 H8.8 C12.2 12.5 14 10.6 14 7.5 C14 4.4 12.2 2.5 8.8 2.5 Z"/>
+                                    <!-- A -->
+                                    <path d="M34 0 H37 L46 22 H42.8 L40.5 16 H30.5 L28.2 22 H25 Z M35.5 3.6 L31.5 13.5 H39.5 Z"/>
+                                    <!-- R -->
+                                    <path d="M56 0 H65 C70 0 73 2.8 73 7.2 C73 11 70.6 13.6 66.8 14.2 L73.5 22 H69.8 L63.5 14.5 H59 V22 H56 Z M59 2.5 V12 H64.8 C68.2 12 70 10.2 70 7.2 C70 4.2 68.2 2.5 64.8 2.5 Z"/>
+                                    <!-- I -->
+                                    <rect x="85" y="0" width="3" height="22"/>
+                                    <!-- S -->
+                                    <path d="M100 17.5 L102.5 16 C103.6 18.2 105.8 19.6 108.8 19.6 C112 19.6 114 18 114 15.8 C114 13.7 112.4 12.7 108.5 11.7 C104 10.6 101.2 9 101.2 5.5 C101.2 2.1 104.2 -0.3 108.5 -0.3 C112.2 -0.3 114.8 1.2 116.2 3.5 L113.8 5 C112.7 3.2 111 2.2 108.5 2.2 C105.7 2.2 104.1 3.6 104.1 5.4 C104.1 7.4 105.6 8.3 109.4 9.2 C114.1 10.3 117 11.9 117 15.7 C117 19.6 113.7 22.2 108.7 22.2 C104.4 22.2 101.3 20.3 100 17.5 Z"/>
+                                </g>
                             </svg>
                         </div>
 
-                        <span class="hidden sm:inline-block w-1.5 h-1.5 rotate-45 bg-champagne-500/50"></span>
-
-                        <!-- DIOR Authentic Didone Wordmark SVG -->
-                        <div class="text-ivory-100/85 hover:text-champagne-300 transition-colors duration-300 flex items-center" title="Dior">
-                            <svg class="h-10 sm:h-11 w-auto" viewBox="0 0 165 64" fill="currentColor" aria-label="DIOR">
-                                <text x="82.5" y="43" text-anchor="middle" font-family="'Didot', 'Bodoni MT', 'Cormorant Garamond', 'Times New Roman', serif" font-size="40" font-weight="500" letter-spacing="5">DIOR</text>
+                        <!-- DIOR White Serif Wordmark (Exact Didone "Dior" paths) -->
+                        <div class="text-white hover:opacity-85 transition-opacity duration-300 flex items-center" title="Dior">
+                            <svg class="h-11 sm:h-12 w-auto" viewBox="0 0 210 92" fill="currentColor" aria-label="Dior">
+                                <!-- Capital D -->
+                                <path d="M4 12 H39 C65 12 81 27 81 49 C81 71 65 86 38 86 H4 V84 H11 C15 84 16 82 16 77 V21 C16 16 15 14 11 14 H4 Z M26 15 V77 C26 82 28 84 35 84 C58 84 69 70 69 49 C69 28 58 15 36 15 Z"/>
+                                <!-- Dot of i -->
+                                <circle cx="101" cy="24" r="5.5"/>
+                                <!-- Stem of i -->
+                                <path d="M89 41 L106 39 V78 C106 82 107 84 111 84 H114 V86 H89 V84 H92 C96 84 97 82 97 78 V47 C97 43 96 42 92 42 H89 Z"/>
+                                <!-- Lowercase o -->
+                                <path d="M142 39 C156 39 166 49 166 63 C166 77 156 87 142 87 C128 87 118 77 118 63 C118 49 128 39 142 39 Z M142 41 C132 41 128 50 128 63 C128 76 132 85 142 85 C152 85 156 76 156 63 C156 50 152 41 142 41 Z"/>
+                                <!-- Lowercase r -->
+                                <path d="M171 41 L188 39 V50 C191 43 196 39 202 39 C206 39 209 42 209 46 C209 49 207 51 204 51 C201 51 199 49 199 46 C199 44 200 43 199 43 C194 43 189 49 188 58 V78 C188 82 189 84 194 84 H197 V86 H171 V84 H174 C178 84 179 82 179 78 V47 C179 43 178 42 174 42 H171 Z"/>
                             </svg>
                         </div>
 
-                        <span class="hidden sm:inline-block w-1.5 h-1.5 rotate-45 bg-champagne-500/50"></span>
-
-                        <!-- LOUIS VUITTON Authentic Monogram + Wordmark SVG -->
-                        <div class="text-ivory-100/85 hover:text-champagne-300 transition-colors duration-300 flex items-center gap-3.5" title="Louis Vuitton">
-                            <!-- Classic Interlocking Italic Serif LV Monogram -->
-                            <svg class="h-10 sm:h-11 w-auto" viewBox="0 0 64 56" fill="currentColor" aria-hidden="true">
-                                <!-- Background V (slanted italic serif) -->
-                                <path d="M13 8 H24 L24 10.5 H20.8 L27.5 34.5 L39.5 10.5 H35.5 L35.5 8 H45.5 L45.5 10.5 H42.5 L27 41.5 H24.2 L16.2 10.5 H13 Z"/>
-                                <!-- Foreground Interlocking L (slanted italic serif, slightly offset down-right) -->
-                                <path d="M23.5 14.5 H34.5 L34.5 17 H31.2 L24.2 44.5 H41.5 L45.5 35.5 H48 L44.5 47 H17.5 L17.5 44.5 H20.5 L27.5 17 H23.5 Z"/>
-                            </svg>
-                            <svg class="h-7 sm:h-8 w-auto" viewBox="0 0 265 40" fill="currentColor" aria-label="LOUIS VUITTON">
-                                <text x="0" y="27" font-family="'Futura', 'Century Gothic', 'Plus Jakarta Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" letter-spacing="5.5">LOUIS VUITTON</text>
+                        <!-- LOUIS VUITTON White Stacked Logo (Exact LV Monogram + Full LOUIS VUITTON Wordmark) -->
+                        <div class="text-white hover:opacity-85 transition-opacity duration-300 flex items-center" title="Louis Vuitton">
+                            <svg class="h-16 sm:h-[72px] w-auto" viewBox="0 0 280 265" fill="currentColor" aria-label="Louis Vuitton">
+                                <!-- Interlocking LV Monogram matching reference proportions & serifs -->
+                                <g transform="translate(22, 4)">
+                                    <!-- V Monogram Stroke -->
+                                    <path d="M 10 4 H 74 V 18 C 63 18 62 21 65 28 L 118 142 L 176 23 C 180 15 174 13 160 13 V 0 H 216 V 13 C 203 13 196 17 191 27 L 122 174 H 100 L 34 27 C 29 18 22 16 10 16 Z"/>
+                                    <!-- L Monogram Stroke (tilted italic stem + sweeping horizontal foot) -->
+                                    <path d="M 101 25 H 164 L 159 38 C 147 38 140 40 137 48 L 83 188 H 162 C 181 188 194 176 207 148 H 220 L 194 201 H 16 L 21 189 C 37 189 49 186 53 177 L 106 47 C 109 39 105 37 96 37 Z"/>
+                                </g>
+                                <!-- Full "LOUIS VUITTON" Geometric Sans Wordmark -->
+                                <g transform="translate(12, 232)">
+                                    <!-- L -->
+                                    <path d="M 0 0 H 3.3 V 21 H 13.5 V 24 H 0 Z"/>
+                                    <!-- O -->
+                                    <path d="M 29 -0.4 C 36.2 -0.4 41.4 4.8 41.4 12 C 41.4 19.2 36.2 24.4 29 24.4 C 21.8 24.4 16.6 19.2 16.6 12 C 16.6 4.8 21.8 -0.4 29 -0.4 Z M 29 2.6 C 23.6 2.6 20 6.7 20 12 C 20 17.3 23.6 21.4 29 21.4 C 34.4 21.4 38 17.3 38 12 C 38 6.7 34.4 2.6 29 2.6 Z"/>
+                                    <!-- U -->
+                                    <path d="M 48 0 H 51.3 V 14.5 C 51.3 19 53.9 21.4 58 21.4 C 62.1 21.4 64.7 19 64.7 14.5 V 0 H 68 V 14.7 C 68 20.9 64 24.4 58 24.4 C 52 24.4 48 20.9 48 14.7 Z"/>
+                                    <!-- I -->
+                                    <rect x="76" y="0" width="3.3" height="24"/>
+                                    <!-- S -->
+                                    <path d="M 86.5 19.5 L 89.2 17.8 C 90.4 20.2 92.8 21.4 95.8 21.4 C 99.1 21.4 101.2 19.7 101.2 17.4 C 101.2 15.1 99.6 14 95.5 12.9 C 90.8 11.7 87.8 10 87.8 6.1 C 87.8 2.3 91.1 -0.4 95.7 -0.4 C 99.5 -0.4 102.3 1.3 103.8 3.8 L 101.2 5.5 C 100 3.5 98.2 2.5 95.7 2.5 C 92.8 2.5 91.1 4 91.1 6 C 91.1 8.1 92.7 9.1 96.7 10.2 C 101.6 11.4 104.6 13.2 104.6 17.3 C 104.6 21.5 101.1 24.4 95.8 24.4 C 91.3 24.4 88 22.3 86.5 19.5 Z"/>
+                                    <!-- V -->
+                                    <path d="M 118 0 H 121.6 L 129.2 18.8 L 136.8 0 H 140.4 L 130.5 24 H 127.9 Z"/>
+                                    <!-- U -->
+                                    <path d="M 145.5 0 H 148.8 V 14.5 C 148.8 19 151.4 21.4 155.5 21.4 C 159.6 21.4 162.2 19 162.2 14.5 V 0 H 165.5 V 14.7 C 165.5 20.9 161.5 24.4 155.5 24.4 C 149.5 24.4 145.5 20.9 145.5 14.7 Z"/>
+                                    <!-- I -->
+                                    <rect x="172.5" y="0" width="3.3" height="24"/>
+                                    <!-- T -->
+                                    <path d="M 181 0 H 197.6 V 3 H 191 V 24 H 187.6 V 3 H 181 Z"/>
+                                    <!-- T -->
+                                    <path d="M 200 0 H 216.6 V 3 H 210 V 24 H 206.6 V 3 H 200 Z"/>
+                                    <!-- O -->
+                                    <path d="M 230.5 -0.4 C 237.7 -0.4 242.9 4.8 242.9 12 C 242.9 19.2 237.7 24.4 230.5 24.4 C 223.3 24.4 218.1 19.2 218.1 12 C 218.1 4.8 223.3 -0.4 230.5 -0.4 Z M 230.5 2.6 C 225.1 2.6 221.5 6.7 221.5 12 C 221.5 17.3 225.1 21.4 230.5 21.4 C 235.9 21.4 239.5 17.3 239.5 12 C 239.5 6.7 235.9 2.6 230.5 2.6 Z"/>
+                                    <!-- N -->
+                                    <path d="M 248.5 0 H 251.5 L 265.2 18.2 V 0 H 268.4 V 24 H 265.6 L 251.7 5.6 V 24 H 248.5 Z"/>
+                                </g>
                             </svg>
                         </div>
                     </div>
@@ -221,14 +303,14 @@
         <section id="case-studies" class="py-24 bg-white border-b border-ivory-200">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
-                    <span data-i18n="cases.eyebrow" class="text-champagne-600 font-semibold text-xs uppercase tracking-[0.25em]">Selected Commissions</span>
+                    <span data-i18n="cases.eyebrow" class="text-champagne-600 font-semibold text-xs uppercase tracking-[0.25em]">Case studies</span>
                     <h2 data-i18n="cases.title" class="text-3xl sm:text-5xl font-semibold text-obsidian-950 tracking-tight">Featured Restoration Case Studies</h2>
                     <p data-i18n="cases.subtitle" class="text-stone-600 font-light">From flagship luxury retail floors to private heritage residences. Select any commission below to inspect our multi-stage restoration gallery.</p>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                     <!-- Case Study 1 -->
-                    <article onclick="openCaseStudy(0)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCaseStudy(0);}" tabindex="0" role="button" class="bg-ivory-50 rounded-2xl border border-ivory-200 overflow-hidden flex flex-col hover:shadow-2xl hover:border-champagne-400/60 transition-all duration-500 group cursor-pointer focus:outline-none focus:ring-2 focus:ring-champagne-500">
+                    <article onclick="openCaseStudy(0)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCaseStudy(0);}" tabindex="0" role="button" class="bg-ivory-50 rounded-2xl overflow-hidden flex flex-col hover:shadow-xl transition-all duration-500 group cursor-pointer focus:outline-none focus:ring-2 focus:ring-champagne-500">
                         <div class="relative h-60 overflow-hidden bg-obsidian-900">
                             <img 
                                 src="https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=800&q=80" 
@@ -236,22 +318,22 @@
                                 onerror="this.onerror=null;this.src='https://placehold.co/600x400/161412/c9a978?text=Hardwood+Restoration';"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                             >
-                            <span data-i18n="cases.items.0.category" class="absolute top-3.5 left-3.5 px-3 py-1 rounded-md bg-obsidian-950/85 backdrop-blur-sm border border-champagne-500/30 text-champagne-300 text-[11px] uppercase tracking-wider font-medium">
+                        </div>
+                        <div class="p-7 space-y-2.5 flex-1">
+                            <span data-i18n="cases.items.0.category" class="block text-champagne-600 font-semibold text-xs uppercase tracking-[0.25em]">
                                 Wood &amp; Surface Care
                             </span>
-                        </div>
-                        <div class="p-7 space-y-3 flex-1">
                             <h3 data-i18n="cases.items.0.title" class="text-2xl font-semibold text-obsidian-950 group-hover:text-champagne-600 transition-colors">
                                 1980s Teak &amp; Oak Parquet Revival
                             </h3>
-                            <p data-i18n="cases.items.0.summary" class="text-sm text-stone-600 font-light leading-relaxed line-clamp-3">
+                            <p data-i18n="cases.items.0.summary" class="text-sm text-stone-600 font-light leading-relaxed line-clamp-3 pt-0.5">
                                 Stripped decades of yellowed wax buildup, embedded soil, and surface wear from 180 sqm of solid wood flooring without aggressive sanding.
                             </p>
                         </div>
                     </article>
 
                     <!-- Case Study 2 -->
-                    <article onclick="openCaseStudy(1)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCaseStudy(1);}" tabindex="0" role="button" class="bg-ivory-50 rounded-2xl border border-ivory-200 overflow-hidden flex flex-col hover:shadow-2xl hover:border-champagne-400/60 transition-all duration-500 group cursor-pointer focus:outline-none focus:ring-2 focus:ring-champagne-500">
+                    <article onclick="openCaseStudy(1)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCaseStudy(1);}" tabindex="0" role="button" class="bg-ivory-50 rounded-2xl overflow-hidden flex flex-col hover:shadow-xl transition-all duration-500 group cursor-pointer focus:outline-none focus:ring-2 focus:ring-champagne-500">
                         <div class="relative h-60 overflow-hidden bg-obsidian-900">
                             <img 
                                 src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80" 
@@ -259,22 +341,22 @@
                                 onerror="this.onerror=null;this.src='https://placehold.co/600x400/161412/c9a978?text=Stone+%26+Grout+Sanitization';"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                             >
-                            <span data-i18n="cases.items.1.category" class="absolute top-3.5 left-3.5 px-3 py-1 rounded-md bg-obsidian-950/85 backdrop-blur-sm border border-champagne-500/30 text-champagne-300 text-[11px] uppercase tracking-wider font-medium">
+                        </div>
+                        <div class="p-7 space-y-2.5 flex-1">
+                            <span data-i18n="cases.items.1.category" class="block text-champagne-600 font-semibold text-xs uppercase tracking-[0.25em]">
                                 Stone &amp; Descaling
                             </span>
-                        </div>
-                        <div class="p-7 space-y-3 flex-1">
                             <h3 data-i18n="cases.items.1.title" class="text-2xl font-semibold text-obsidian-950 group-hover:text-champagne-600 transition-colors">
                                 Post-Flood Mold &amp; Limestone Restoration
                             </h3>
-                            <p data-i18n="cases.items.1.summary" class="text-sm text-stone-600 font-light leading-relaxed line-clamp-3">
+                            <p data-i18n="cases.items.1.summary" class="text-sm text-stone-600 font-light leading-relaxed line-clamp-3 pt-0.5">
                                 Complete spore remediation, mineral scale removal, and breathable sealing for natural architectural limestone affected by tropical humidity.
                             </p>
                         </div>
                     </article>
 
                     <!-- Case Study 3 -->
-                    <article onclick="openCaseStudy(2)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCaseStudy(2);}" tabindex="0" role="button" class="bg-ivory-50 rounded-2xl border border-ivory-200 overflow-hidden flex flex-col hover:shadow-2xl hover:border-champagne-400/60 transition-all duration-500 group cursor-pointer focus:outline-none focus:ring-2 focus:ring-champagne-500">
+                    <article onclick="openCaseStudy(2)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCaseStudy(2);}" tabindex="0" role="button" class="bg-ivory-50 rounded-2xl overflow-hidden flex flex-col hover:shadow-xl transition-all duration-500 group cursor-pointer focus:outline-none focus:ring-2 focus:ring-champagne-500">
                         <div class="relative h-60 overflow-hidden bg-obsidian-900">
                             <img 
                                 src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=80" 
@@ -282,15 +364,15 @@
                                 onerror="this.onerror=null;this.src='https://placehold.co/600x400/161412/c9a978?text=Move-In+Deep+Clean';"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                             >
-                            <span data-i18n="cases.items.2.category" class="absolute top-3.5 left-3.5 px-3 py-1 rounded-md bg-obsidian-950/85 backdrop-blur-sm border border-champagne-500/30 text-champagne-300 text-[11px] uppercase tracking-wider font-medium">
+                        </div>
+                        <div class="p-7 space-y-2.5 flex-1">
+                            <span data-i18n="cases.items.2.category" class="block text-champagne-600 font-semibold text-xs uppercase tracking-[0.25em]">
                                 Full Estate Reset
                             </span>
-                        </div>
-                        <div class="p-7 space-y-3 flex-1">
                             <h3 data-i18n="cases.items.2.title" class="text-2xl font-semibold text-obsidian-950 group-hover:text-champagne-600 transition-colors">
                                 Post-Renovation Fine Dust &amp; Marble Reset
                             </h3>
-                            <p data-i18n="cases.items.2.summary" class="text-sm text-stone-600 font-light leading-relaxed line-clamp-3">
+                            <p data-i18n="cases.items.2.summary" class="text-sm text-stone-600 font-light leading-relaxed line-clamp-3 pt-0.5">
                                 HEPA air scrubbing, bespoke millwork detailing, and upholstery steam extraction to prepare a newly remodeled residence for immediate handover.
                             </p>
                         </div>
@@ -303,42 +385,33 @@
         <section id="team" class="py-24 bg-ivory-50">
             <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="bg-white rounded-2xl border border-ivory-200 shadow-lg overflow-hidden">
-                    <div class="grid grid-cols-1 lg:grid-cols-12 items-center">
-                        <!-- Single Team Photo of 2 Founders -->
-                        <div class="lg:col-span-6 h-full bg-obsidian-900">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+                        <!-- Single Team Photo of 2 Founders (Controlled by ASSET_BASE_URL in script below) -->
+                        <div class="lg:col-span-6 relative min-h-[380px] sm:min-h-[480px] bg-obsidian-900 overflow-hidden">
                             <img 
-                                src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1000&q=80" 
-                                alt="Boom Jirawat and Mint Chanikarn, the two co-founders of Acorn Family" 
+                                id="team-photo"
+                                src="https://acornfamily.noirvana.cc/images/team.jpeg" 
+                                data-asset-path="images/team.jpeg"
+                                alt="Boom Jirawat and Mint Chanikan, the two co-founders of Acorn Family" 
                                 onerror="this.onerror=null;this.src='https://placehold.co/800x700/161412/c9a978?text=Founders+Boom+%26+Mint';"
-                                class="w-full h-[380px] sm:h-[490px] object-cover"
+                                class="w-full h-full object-cover object-center block lg:absolute lg:inset-0"
                             >
                         </div>
 
                         <!-- Founders Story & Bios -->
-                        <div class="lg:col-span-6 p-8 sm:p-14 space-y-6">
+                        <div class="lg:col-span-6 p-8 sm:p-14 flex flex-col justify-center space-y-6">
                             <span data-i18n="team.eyebrow" class="text-xs font-semibold uppercase tracking-[0.25em] text-champagne-600">
-                                The Founders
+                                Our team
                             </span>
                             <h2 data-i18n="team.title" class="text-3xl sm:text-4xl font-semibold text-obsidian-950 leading-tight tracking-tight">
                                 Precision Craftsmanship Meets Discreet White-Glove Care
                             </h2>
                             <p data-i18n-html="team.bio1Html" class="text-stone-600 font-light leading-relaxed">
-                                Acorn Family was founded by life and business partners <strong class="font-semibold text-obsidian-900">Boom Jirawat &amp; Mint Chanikarn</strong>. Trained in European surface conservation and non-toxic sanitization, they established a studio capable of caring for delicate architectural materials without harsh chemical damage.
+                                Acorn Family was founded by life and business partners <strong class="font-semibold text-obsidian-900">Boom Jirawat &amp; Mint Chanikan</strong>. Trained in European surface conservation and non-toxic sanitization, they established a studio capable of caring for delicate architectural materials without harsh chemical damage.
                             </p>
                             <p data-i18n="team.bio2" class="text-stone-600 font-light leading-relaxed">
-                                Today, Boom and Mint personally oversee every commission—from luxury retail flagships for Hermès, Dior, and Louis Vuitton to private residences—ensuring uncompromising standards before final handover.
+                                Today, we personally oversee every commission—from luxury retail flagships for Hermès, Dior, and Louis Vuitton to private residences—ensuring uncompromising standards before final handover.
                             </p>
-
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-5 border-t border-ivory-200">
-                                <div class="p-4 rounded-xl bg-ivory-50 border border-ivory-200">
-                                    <p data-i18n="team.founder1Name" class="text-xl font-semibold text-obsidian-950">Boom Jirawat</p>
-                                    <p data-i18n="team.founder1Role" class="text-[11px] uppercase tracking-wider text-champagne-600 font-semibold mt-0.5">Co-Founder &bull; Technical Restoration</p>
-                                </div>
-                                <div class="p-4 rounded-xl bg-ivory-50 border border-ivory-200">
-                                    <p data-i18n="team.founder2Name" class="text-xl font-semibold text-obsidian-950">Mint Chanikarn</p>
-                                    <p data-i18n="team.founder2Role" class="text-[11px] uppercase tracking-wider text-champagne-600 font-semibold mt-0.5">Co-Founder &bull; Client &amp; Material Care</p>
-                                </div>
-                            </div>
                         </div>
                     </div>
                 </div>
@@ -346,7 +419,7 @@
         </section>
 
         <!-- CONTACT SECTION (Line & Email) -->
-        <section id="contact" class="py-24 bg-obsidian-950 text-ivory-50 border-t border-champagne-500/20">
+       <section id="contact" class="py-24 bg-obsidian-950 text-ivory-50 border-t border-champagne-500/20">
             <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
                     <span data-i18n="contact.eyebrow" class="text-champagne-400 font-semibold text-xs uppercase tracking-[0.25em]">Private Concierge</span>
@@ -364,7 +437,7 @@
                                     <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/>
                                 </svg>
                             </div>
-                            <h3 data-i18n="contact.lineTitle" class="text-2xl font-semibold text-ivory-50">Direct LINE Concierge</h3>
+                            <h3 data-i18n="contact.lineTitle" class="text-2xl font-semibold text-ivory-50">LINE</h3>
                             <p data-i18n="contact.lineDesc" class="text-stone-400 text-sm font-light leading-relaxed">
                                 Share photographs or surface details directly for a prompt private consultation and tailored care plan.
                             </p>
@@ -389,7 +462,7 @@
                             <div class="w-12 h-12 rounded-xl bg-champagne-500/15 border border-champagne-400/40 text-champagne-300 flex items-center justify-center">
                                 <i data-lucide="mail" class="w-6 h-6"></i>
                             </div>
-                            <h3 data-i18n="contact.emailTitle" class="text-2xl font-semibold text-ivory-50">Private Email Desk</h3>
+                            <h3 data-i18n="contact.emailTitle" class="text-2xl font-semibold text-ivory-50">Email</h3>
                             <p data-i18n="contact.emailDesc" class="text-stone-400 text-sm font-light leading-relaxed">
                                 Coordinating boutique after-hours maintenance or full residential restoration? Write directly to Boom &amp; Mint.
                             </p>
@@ -410,11 +483,12 @@
                 </div>
             </div>
         </section>
+ 
     </main>
 
     <!-- FOOTER -->
     <footer class="bg-obsidian-950 text-stone-500 py-14 border-t border-obsidian-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-6">
             <a href="#home" class="flex items-center gap-2.5 group">
                 <svg class="w-10 h-10 text-ivory-50 shrink-0 group-hover:scale-105 transition-transform duration-300" viewBox="0 0 120 120" fill="currentColor" aria-hidden="true">
                     <g transform="rotate(42 60 62)">
@@ -425,14 +499,7 @@
                 <span class="text-ivory-100 font-bold text-2xl tracking-tight lowercase">acorn family</span>
             </a>
 
-            <!-- Footer Navigation -->
-            <nav aria-label="Footer Navigation" class="flex flex-wrap items-center justify-center gap-8">
-                <a href="#case-studies" data-i18n="nav.caseStudies" class="text-xs uppercase tracking-[0.16em] font-medium text-stone-400 hover:text-ivory-50 transition-colors">Case Studies</a>
-                <a href="#team" data-i18n="nav.team" class="text-xs uppercase tracking-[0.16em] font-medium text-stone-400 hover:text-ivory-50 transition-colors">Our Team</a>
-                <a href="#contact" data-i18n="nav.workWithUs" class="text-xs uppercase tracking-[0.16em] font-medium text-champagne-400 hover:text-champagne-300 transition-colors">Work with us</a>
-            </nav>
-
-            <p class="text-xs tracking-wider uppercase text-center md:text-right">
+            <p class="text-xs tracking-wider uppercase text-center sm:text-right">
                 &copy; <span id="current-year"></span> <span data-i18n="footer.rights">Acorn Family Deep Cleaning &amp; Restoration.</span>
             </p>
         </div>
@@ -520,6 +587,15 @@
     <!-- JAVASCRIPT LOGIC & EASY-TO-EDIT BILINGUAL DICTIONARY -->
     <script>
         // =========================================================================
+        // 0. ASSET DOMAIN CONFIG (Set to "" when deploying directly on GitHub)
+        // =========================================================================
+        const ASSET_BASE_URL = "https://acornfamily.noirvana.cc/";
+
+        document.querySelectorAll('[data-asset-path]').forEach(img => {
+            img.src = ASSET_BASE_URL + img.getAttribute('data-asset-path');
+        });
+
+        // =========================================================================
         // 1. BILINGUAL CONTENT DICTIONARY (EDIT ENGLISH & THAI TEXT HERE)
         // =========================================================================
         const translations = {
@@ -531,7 +607,8 @@
                 nav: {
                     caseStudies: "Case Studies",
                     team: "Our Team",
-                    workWithUs: "Work with us"
+                    workWithUs: "Work with us",
+                    mobileLanguage: "Language: EN"
                 },
                 hero: {
                     titleHtml: 'Bespoke Care for <span class="font-medium text-champagne-600">Exceptional</span> Interiors.',
@@ -545,11 +622,10 @@
                     badgeSubtitle: "Zero-abrasion restoration & dry-vapor care"
                 },
                 clients: {
-                    eyebrow: "Trusted By Iconic Maisons",
-                    subtitle: "Flagship boutique stone, wood & brass preservation"
+                    eyebrow: "Trusted by global luxury brands"
                 },
                 cases: {
-                    eyebrow: "Selected Commissions",
+                    eyebrow: "Case studies",
                     title: "Featured Restoration Case Studies",
                     subtitle: "From flagship luxury retail floors to private heritage residences. Select any commission below to inspect our multi-stage restoration gallery.",
                     items: [
@@ -601,25 +677,21 @@
                     ]
                 },
                 team: {
-                    eyebrow: "The Founders",
+                    eyebrow: "Our team",
                     title: "Precision Craftsmanship Meets Discreet White-Glove Care",
-                    bio1Html: 'Acorn Family was founded by life and business partners <strong class="font-semibold text-obsidian-900">Boom Jirawat &amp; Mint Chanikarn</strong>. Trained in European surface conservation and non-toxic sanitization, they established a studio capable of caring for delicate architectural materials without harsh chemical damage.',
-                    bio2: "Today, Boom and Mint personally oversee every commission—from luxury retail flagships for Hermès, Dior, and Louis Vuitton to private residences—ensuring uncompromising standards before final handover.",
-                    founder1Name: "Boom Jirawat",
-                    founder1Role: "Co-Founder • Technical Restoration",
-                    founder2Name: "Mint Chanikarn",
-                    founder2Role: "Co-Founder • Client & Material Care"
+                    bio1Html: 'Acorn Family was founded by life and business partners <strong class="font-semibold text-obsidian-900">Boom Jirawat &amp; Mint Chanikan</strong>. Trained in European surface conservation and non-toxic sanitization, they established a studio capable of caring for delicate architectural materials without harsh chemical damage.',
+                    bio2: "Today, we personally oversee every commission—from luxury retail flagships for Hermès, Dior, and Louis Vuitton to private residences—ensuring uncompromising standards before final handover."
                 },
                 contact: {
-                    eyebrow: "Private Concierge",
+                    eyebrow: "Contact us",
                     title: "Commission a Restoration",
-                    subtitle: "Connect directly with Boom & Mint via LINE for rapid visual assessments, or email us your architectural specifications.",
-                    lineTitle: "Direct LINE Concierge",
+                    subtitle: "Connect directly with us via LINE for rapid visual assessments, or email us your architectural specifications.",
+                    lineTitle: "Line message",
                     lineDesc: "Share photographs or surface details directly for a prompt private consultation and tailored care plan.",
                     copyId: "Copy ID",
                     openLine: "Open LINE App",
-                    emailTitle: "Private Email Desk",
-                    emailDesc: "Coordinating boutique after-hours maintenance or full residential restoration? Write directly to Boom & Mint.",
+                    emailTitle: "Email",
+                    emailDesc: "Coordinating boutique after-hours maintenance or full residential restoration? Write directly to us.",
                     copyEmail: "Copy Email",
                     composeEmail: "Compose Email"
                 },
@@ -648,7 +720,8 @@
                 nav: {
                     caseStudies: "ผลงานของเรา",
                     team: "ทีมผู้ก่อตั้ง",
-                    workWithUs: "ร่วมงานกับเรา"
+                    workWithUs: "ร่วมงานกับเรา",
+                    mobileLanguage: "Language: TH"
                 },
                 hero: {
                     titleHtml: 'การดูแลอย่างประณีตเพื่อ<span class="font-medium text-champagne-600">สถาปัตยกรรม</span>อันทรงคุณค่า',
@@ -662,11 +735,10 @@
                     badgeSubtitle: "ฟื้นฟูไร้รอยขีดข่วนด้วยไอน้ำแห้งความร้อนสูง"
                 },
                 clients: {
-                    eyebrow: "ได้รับความไว้วางใจจากเมซงระดับโลก",
-                    subtitle: "ดูแลและฟื้นฟูพื้นผิวหิน ไม้ และทองเหลืองสำหรับแฟล็กชิปสโตร์"
+                    eyebrow: "ได้รับความไว้วางใจจากแบรนด์ลักชัวรีระดับโลก"
                 },
                 cases: {
-                    eyebrow: "ผลงานคัดสรร",
+                    eyebrow: "ผลงานของเรา",
                     title: "กรณีศึกษาการฟื้นฟูพื้นผิว",
                     subtitle: "ตั้งแต่พื้นบูทีคแบรนด์เนมระดับโลกไปจนถึงบ้านพักอาศัยส่วนตัว เลือกชมรายละเอียดและภาพขั้นตอนการฟื้นฟูในแต่ละโครงการได้ด้านล่าง",
                     items: [
@@ -718,25 +790,21 @@
                     ]
                 },
                 team: {
-                    eyebrow: "ผู้ก่อตั้ง",
+                    eyebrow: "ทีมผู้ก่อตั้ง",
                     title: "ความประณีตระดับช่างฝีมือ ผสานการดูแลเอาใจใส่อย่างเหนือระดับ",
                     bio1Html: 'Acorn Family ก่อตั้งขึ้นโดยคู่ชีวิตและพาร์ทเนอร์ทางธุรกิจ <strong class="font-semibold text-obsidian-900">บูม จิรวัฒน์ และ มิ้นท์ ชนิกานต์</strong> ด้วยความรู้เฉพาะทางด้านการอนุรักษ์พื้นผิวตามมาตรฐานยุโรปและการฆ่าเชื้อไร้สารพิษ ทั้งสองจึงก่อตั้งสตูดิโอที่สามารถดูแลวัสดุสถาปัตยกรรมอันบอบบางได้โดยไม่ทำลายพื้นผิวด้วยสารเคมีรุนแรง',
-                    bio2: "ปัจจุบัน บูมและมิ้นท์ยังคงดูแลควบคุมคุณภาพทุกโครงการด้วยตนเอง ตั้งแต่แฟล็กชิปสโตร์ของ Hermès, Dior และ Louis Vuitton ไปจนถึงบ้านพักอาศัยส่วนตัว เพื่อรักษามาตรฐานสูงสุดก่อนส่งมอบงานทุกครั้ง",
-                    founder1Name: "บูม จิรวัฒน์",
-                    founder1Role: "ผู้ร่วมก่อตั้ง • หัวหน้าฝ่ายเทคนิคการฟื้นฟูพื้นผิว",
-                    founder2Name: "มิ้นท์ ชนิกานต์",
-                    founder2Role: "ผู้ร่วมก่อตั้ง • ฝ่ายดูแลลูกค้าและวิเคราะห์วัสดุ"
+                    bio2: "ปัจจุบัน เรายังคงดูแลควบคุมคุณภาพทุกโครงการด้วยตนเอง ตั้งแต่แฟล็กชิปสโตร์ของ Hermès, Dior และ Louis Vuitton ไปจนถึงบ้านพักอาศัยส่วนตัว เพื่อรักษามาตรฐานสูงสุดก่อนส่งมอบงานทุกครั้ง"
                 },
                 contact: {
-                    eyebrow: "บริการคอนเซียร์จส่วนตัว",
+                    eyebrow: "ติดต่อเรา",
                     title: "นัดหมายเพื่อประเมินและฟื้นฟู",
-                    subtitle: "ติดต่อพูดคุยกับบูมและมิ้นท์โดยตรงผ่าน LINE เพื่อส่งภาพประเมินเบื้องต้น หรือส่งรายละเอียดโครงการทางอีเมล",
-                    lineTitle: "ติดต่อโดยตรงผ่าน LINE",
+                    subtitle: "ติดต่อพูดคุยกับเราโดยตรงผ่าน LINE เพื่อส่งภาพประเมินเบื้องต้น หรือส่งรายละเอียดโครงการทางอีเมล",
+                    lineTitle: "ข้อความ LINE",
                     lineDesc: "ส่งภาพถ่ายหรือรายละเอียดพื้นผิวเพื่อรับคำปรึกษาส่วนตัวและแผนการดูแลที่เหมาะสมอย่างรวดเร็ว",
                     copyId: "คัดลอกไอดี",
                     openLine: "เปิดแอป LINE",
-                    emailTitle: "ติดต่อทางอีเมล",
-                    emailDesc: "ต้องการนัดหมายดูแลบูทีคนอกเวลาทำการ หรือฟื้นฟูบ้านพักอาศัยทั้งหลัง ติดต่อบูมและมิ้นท์ได้โดยตรง",
+                    emailTitle: "อีเมล",
+                    emailDesc: "ต้องการนัดหมายดูแลบูทีคนอกเวลาทำการ หรือฟื้นฟูบ้านพักอาศัยทั้งหลัง ติดต่อเราได้โดยตรง",
                     copyEmail: "คัดลอกอีเมล",
                     composeEmail: "เขียนอีเมล"
                 },
@@ -793,9 +861,9 @@
                 const isSelected = btn.getAttribute('data-lang-pill') === lang;
                 btn.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
                 if (isSelected) {
-                    btn.className = "px-2 py-0.5 rounded-full text-[11px] font-normal tracking-wider transition-all duration-200 cursor-pointer bg-obsidian-950 text-ivory-50";
+                    btn.className = "px-2.5 py-0.5 rounded-full text-[11px] font-normal tracking-wider transition-all duration-200 cursor-pointer bg-obsidian-950 text-ivory-50";
                 } else {
-                    btn.className = "px-2 py-0.5 rounded-full text-[11px] font-normal tracking-wider transition-all duration-200 cursor-pointer text-obsidian-950 hover:bg-ivory-200/70";
+                    btn.className = "px-2.5 py-0.5 rounded-full text-[11px] font-normal tracking-wider transition-all duration-200 cursor-pointer text-obsidian-950 hover:text-obsidian-950/75";
                 }
             });
         }
@@ -832,9 +900,6 @@
 
             // Update active EN/TH pill styling & mobile label
             updateLanguagePills(lang);
-            document.querySelectorAll('[data-lang-label]').forEach(el => {
-                el.textContent = lang === 'en' ? 'English' : 'ภาษาไทย';
-            });
 
             // If Case Study modal is currently open, refresh its text immediately
             const modal = document.getElementById('case-study-modal');
@@ -851,7 +916,9 @@
         }
 
         // Initialize Lucide Icons & Current Year
-        lucide.createIcons();
+        if (typeof lucide !== 'undefined') {
+            lucide.createIcons();
+        }
         document.getElementById('current-year').textContent = new Date().getFullYear();
 
         // Mobile Navigation Toggle
