@@ -3,85 +3,102 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Acorn Family | Deep Cleaning &amp; Restoration</title>
-    <!-- Tailwind CSS CDN -->
+    <title>Acorn Family | Deep Cleaning & Restoration</title>
+    <!-- Google Fonts: Plus Jakarta Sans & Noto Sans Thai -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Outfit, Plus Jakarta Sans & Prompt (Clean Geometric Thai Sans) -->
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <!-- Lucide Icons CDN -->
-    <script src="https://unpkg.com/lucide@latest"></script>
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     fontFamily: {
-                        sans: ['Outfit', 'Plus Jakarta Sans', 'Prompt', 'sans-serif'],
-                        serif: ['Outfit', 'Plus Jakarta Sans', 'Prompt', 'sans-serif'],
+                        sans: ['"Plus Jakarta Sans"', '"Noto Sans Thai"', 'sans-serif'],
                     },
                     colors: {
-                        obsidian: {
-                            950: '#0c0b0a',
-                            900: '#161412',
-                            800: '#24201d',
-                        },
                         ivory: {
                             50: '#faf8f5',
-                            100: '#f3efe9',
-                            200: '#e5ded3',
+                            100: '#f5f1ea',
+                            200: '#ebe4d8',
+                        },
+                        obsidian: {
+                            700: '#2d2925',
+                            800: '#221f1c',
+                            900: '#161412',
+                            950: '#0d0c0a',
                         },
                         champagne: {
-                            300: '#dfcba8',
-                            400: '#c9a978',
-                            500: '#b08d57',
-                            600: '#8f6f3e',
+                            300: '#e2ccaa',
+                            400: '#d4b88c',
+                            500: '#c9a978',
+                            600: '#b08d57',
                         },
-                        line: '#06C755'
+                        line: '#06C755',
                     }
                 }
             }
         }
     </script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Thai', sans-serif;
+            background-color: #faf8f5;
+            color: #161412;
+        }
+        /* Subtle scrollbar styling */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #faf8f5;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #d4b88c;
+            border-radius: 4px;
+        }
+    </style>
 </head>
-<body class="bg-ivory-50 text-obsidian-900 font-sans antialiased selection:bg-obsidian-900 selection:text-champagne-300">
+<body class="antialiased selection:bg-champagne-300 selection:text-obsidian-950">
 
-    <!-- NAVIGATION BAR -->
-    <header class="sticky top-0 z-40 w-full bg-ivory-50/90 backdrop-blur-md border-b border-ivory-200 transition-all">
+    <!-- HEADER & NAVIGATION -->
+    <header class="sticky top-0 z-40 bg-ivory-50/90 backdrop-blur-md border-b border-ivory-200/80 transition-all">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-24">
-                <!-- Brand Logo with Standalone Custom Acorn SVG -->
-                <a href="#home" class="flex items-center gap-2.5 group">
-                    <!-- Standalone Tilted Split-Cap Acorn Logo Mark SVG -->
-                    <svg class="w-12 h-12 text-black shrink-0 group-hover:scale-105 transition-transform duration-300" viewBox="0 0 120 120" fill="currentColor" aria-hidden="true">
+            <div class="flex justify-between items-center h-20 sm:h-24">
+                <!-- Brand Wordmark & Acorn Logo -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <svg class="w-11 h-11 sm:w-12 sm:h-12 text-obsidian-950 shrink-0 group-hover:scale-105 transition-transform duration-300" viewBox="0 0 120 120" fill="currentColor" aria-hidden="true">
                         <g transform="rotate(42 60 62)">
-                            <!-- Plump, softly rounded acorn body (no sharp bottom point) -->
                             <path d="M 32 57 C 32 53.5 34.5 51.5 38 51.5 L 82 51.5 C 85.5 51.5 88 53.5 88 57 C 88 83 76 101 60 101 C 44 101 32 83 32 57 Z"/>
-                            <!-- Softly rounded bulbous cap & smoothly flared stem -->
                             <path d="M 27 42.5 C 27 30 39 22 53.5 21.5 C 55.5 21.5 56 17.5 54 13 L 66 13 C 64 17.5 64.5 21.5 66.5 21.5 C 81 22 93 30 93 42.5 C 93 46.5 90 48.5 86 48.5 L 34 48.5 C 30 48.5 27 46.5 27 42.5 Z"/>
                         </g>
                     </svg>
                     <div class="flex flex-col">
                         <span class="text-2xl sm:text-3xl font-bold tracking-tight text-obsidian-950 leading-none lowercase">acorn family</span>
-                        <span data-i18n="brand.tagline" class="text-[10px] font-medium text-stone-500 tracking-[0.22em] uppercase mt-1.5">Deep Cleaning &amp; Restoration</span>
+                        <span data-i18n="brand.tagline" class="text-[10px] font-medium text-stone-500 tracking-[0.22em] uppercase mt-1.5"></span>
                     </div>
                 </a>
 
                 <!-- Desktop Navigation -->
                 <nav class="hidden md:flex items-center gap-8 lg:gap-10">
-                    <a href="#case-studies" data-i18n="nav.caseStudies" class="text-xs uppercase tracking-[0.16em] font-medium text-stone-600 hover:text-obsidian-950 transition-colors">Case Studies</a>
-                    <a href="#team" data-i18n="nav.team" class="text-xs uppercase tracking-[0.16em] font-medium text-stone-600 hover:text-obsidian-950 transition-colors">Our Team</a>
+                    <a href="#case-studies" data-i18n="nav.caseStudies" class="text-xs uppercase tracking-[0.16em] font-medium text-stone-600 hover:text-obsidian-950 transition-colors"></a>
+                    <a href="#team" data-i18n="nav.team" class="text-xs uppercase tracking-[0.16em] font-medium text-stone-600 hover:text-obsidian-950 transition-colors"></a>
 
-                    <!-- Segmented Pill Language Toggle (Left of Work with us CTA) -->
+                    <!-- Segmented Pill Language Toggle -->
                     <div role="group" aria-label="Language switcher" class="inline-flex items-center gap-0.5 p-0.5 rounded-full bg-stone-200/80 select-none">
                         <button type="button" onclick="setLanguage('en')" data-lang-pill="en" class="px-2.5 py-0.5 rounded-full text-[11px] font-normal tracking-wider transition-all duration-200 cursor-pointer bg-obsidian-950 text-ivory-50" aria-pressed="true">EN</button>
                         <button type="button" onclick="setLanguage('th')" data-lang-pill="th" class="px-2.5 py-0.5 rounded-full text-[11px] font-normal tracking-wider transition-all duration-200 cursor-pointer text-obsidian-950 hover:text-obsidian-950/75" aria-pressed="false">TH</button>
                     </div>
 
-                    <a href="#contact" data-i18n="nav.workWithUs" class="px-6 py-3 rounded-lg bg-obsidian-900 text-ivory-50 text-xs uppercase tracking-[0.16em] font-medium hover:bg-champagne-600 transition-all duration-300">Work with us</a>
+                    <a href="#contact" data-i18n="nav.workWithUs" class="px-6 py-3 rounded-lg bg-obsidian-900 text-ivory-50 text-xs uppercase tracking-[0.16em] font-medium hover:bg-champagne-600 transition-all duration-300"></a>
                 </nav>
 
                 <!-- Mobile Menu Button -->
                 <div class="flex items-center md:hidden">
-                    <button id="mobile-menu-btn" class="p-2.5 rounded-lg text-obsidian-900 hover:bg-ivory-200/60 focus:outline-none" aria-label="Toggle Menu">
+                    <button id="mobile-menu-btn" type="button" class="p-2.5 rounded-lg text-obsidian-900 hover:bg-ivory-200/60 focus:outline-none" aria-label="Toggle Menu">
                         <i data-lucide="menu" class="w-6 h-6"></i>
                     </button>
                 </div>
@@ -90,14 +107,14 @@
 
         <!-- Mobile Dropdown Navigation -->
         <div id="mobile-menu" class="hidden md:hidden bg-ivory-50 border-b border-ivory-200 px-4 pt-2 pb-6 space-y-2 shadow-xl">
-            <a href="#case-studies" data-i18n="nav.caseStudies" class="block px-4 py-3 rounded-lg text-xs uppercase tracking-[0.15em] font-medium text-stone-700 hover:bg-ivory-100">Case Studies</a>
-            <a href="#team" data-i18n="nav.team" class="block px-4 py-3 rounded-lg text-xs uppercase tracking-[0.15em] font-medium text-stone-700 hover:bg-ivory-100">Our Team</a>
-            <a href="#contact" data-i18n="nav.workWithUs" class="block px-4 py-3 rounded-lg text-xs uppercase tracking-[0.15em] font-medium text-stone-700 hover:bg-ivory-100">Work with us</a>
+            <a href="#case-studies" data-i18n="nav.caseStudies" class="block px-4 py-3 rounded-lg text-xs uppercase tracking-[0.15em] font-medium text-stone-700 hover:bg-ivory-100"></a>
+            <a href="#team" data-i18n="nav.team" class="block px-4 py-3 rounded-lg text-xs uppercase tracking-[0.15em] font-medium text-stone-700 hover:bg-ivory-100"></a>
+            <a href="#contact" data-i18n="nav.workWithUs" class="block px-4 py-3 rounded-lg text-xs uppercase tracking-[0.15em] font-medium text-stone-700 hover:bg-ivory-100"></a>
 
             <div class="pt-3 mt-2 border-t border-ivory-200 px-4">
                 <div role="group" aria-label="Language switcher" class="inline-flex items-center gap-0.5 p-0.5 rounded-full bg-stone-200/80 select-none">
-                    <button type="button" onclick="setLanguage('en')" data-lang-pill="en" class="px-2.5 py-0.5 rounded-full text-[11px] font-normal tracking-wider transition-all duration-200 cursor-pointer bg-obsidian-950 text-ivory-50" aria-pressed="true">EN</button>
-                    <button type="button" onclick="setLanguage('th')" data-lang-pill="th" class="px-2.5 py-0.5 rounded-full text-[11px] font-normal tracking-wider transition-all duration-200 cursor-pointer text-obsidian-950 hover:text-obsidian-950/75" aria-pressed="false">TH</button>
+                    <button type="button" onclick="setLanguage('en')" data-lang-pill="en" class="px-3 py-1 rounded-full text-[11px] font-normal tracking-wider transition-all duration-200 cursor-pointer bg-obsidian-950 text-ivory-50" aria-pressed="true">EN</button>
+                    <button type="button" onclick="setLanguage('th')" data-lang-pill="th" class="px-3 py-1 rounded-full text-[11px] font-normal tracking-wider transition-all duration-200 cursor-pointer text-obsidian-950 hover:text-obsidian-950/75" aria-pressed="false">TH</button>
                 </div>
             </div>
         </div>
@@ -110,34 +127,26 @@
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-14 items-center">
                     <!-- Hero Left Column -->
                     <div class="lg:col-span-6 space-y-7 text-center lg:text-left">
-                        <h1 data-i18n-html="hero.titleHtml" class="text-4xl sm:text-5xl lg:text-[60px] font-semibold text-obsidian-950 tracking-tight leading-[1.12]">
-                            Bespoke Care for <span class="font-medium text-champagne-600">Exceptional</span> Interiors.
-                        </h1>
-                        <p data-i18n="hero.subtitle" class="text-base sm:text-lg text-stone-600 font-light leading-relaxed max-w-xl mx-auto lg:mx-0">
-                            Trusted by the world's foremost luxury maisons and discerning homeowners. Acorn Family delivers museum-grade deep sanitization and delicate restoration for rare marble, exotic hardwoods, and architectural finishes.
-                        </p>
+                        <h1 data-i18n-html="hero.titleHtml" class="text-4xl sm:text-5xl lg:text-[60px] font-semibold text-obsidian-950 tracking-tight leading-[1.12]"></h1>
+                        <p data-i18n="hero.subtitle" class="text-base sm:text-lg text-stone-600 font-light leading-relaxed max-w-xl mx-auto lg:mx-0"></p>
                         <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-2">
-                            <a href="#contact" data-i18n="hero.primaryCta" class="px-8 py-4 rounded-lg bg-obsidian-950 text-ivory-50 font-medium text-xs uppercase tracking-[0.18em] hover:bg-champagne-600 transition-all duration-300 shadow-lg">
-                                Work with us
-                            </a>
-                            <a href="#case-studies" data-i18n="hero.secondaryCta" class="px-8 py-4 rounded-lg border border-stone-300 bg-white/80 text-obsidian-900 font-medium text-xs uppercase tracking-[0.18em] hover:border-obsidian-900 transition-all duration-300">
-                                View Portfolio
-                            </a>
+                            <a href="#contact" data-i18n="hero.primaryCta" class="px-8 py-4 rounded-lg bg-obsidian-950 text-ivory-50 font-medium text-xs uppercase tracking-[0.18em] hover:bg-champagne-600 transition-all duration-300 shadow-lg"></a>
+                            <a href="#case-studies" data-i18n="hero.secondaryCta" class="px-8 py-4 rounded-lg border border-stone-300 bg-white/80 text-obsidian-900 font-medium text-xs uppercase tracking-[0.18em] hover:border-obsidian-900 transition-all duration-300"></a>
                         </div>
 
                         <!-- Core Guarantees -->
                         <div class="pt-6 border-t border-ivory-200 grid grid-cols-3 gap-4 max-w-lg mx-auto lg:mx-0 text-left">
                             <div>
-                                <p class="text-base sm:text-lg font-bold text-obsidian-950">100%</p>
-                                <p data-i18n="hero.stat1" class="text-[11px] text-stone-500 uppercase tracking-wider mt-0.5">Botanical &amp; pH-Neutral</p>
+                                <p data-i18n="hero.stat1Value" class="text-base sm:text-lg font-bold text-obsidian-950"></p>
+                                <p data-i18n="hero.stat1" class="text-[11px] text-stone-500 uppercase tracking-wider mt-0.5"></p>
                             </div>
                             <div>
-                                <p class="text-base sm:text-lg font-bold text-obsidian-950">Luxury</p>
-                                <p data-i18n="hero.stat2" class="text-[11px] text-stone-500 uppercase tracking-wider mt-0.5">Estates &amp; Boutiques</p>
+                                <p data-i18n="hero.stat2Value" class="text-base sm:text-lg font-bold text-obsidian-950"></p>
+                                <p data-i18n="hero.stat2" class="text-[11px] text-stone-500 uppercase tracking-wider mt-0.5"></p>
                             </div>
                             <div>
-                                <p class="text-base sm:text-lg font-bold text-obsidian-950">NDA</p>
-                                <p data-i18n="hero.stat3" class="text-[11px] text-stone-500 uppercase tracking-wider mt-0.5">Discreet White-Glove</p>
+                                <p data-i18n="hero.stat3Value" class="text-base sm:text-lg font-bold text-obsidian-950"></p>
+                                <p data-i18n="hero.stat3" class="text-[11px] text-stone-500 uppercase tracking-wider mt-0.5"></p>
                             </div>
                         </div>
                     </div>
@@ -146,7 +155,8 @@
                     <div class="lg:col-span-6 relative">
                         <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-champagne-400/30 aspect-[4/3] bg-obsidian-900">
                             <img 
-                                src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85" 
+                                id="hero-photo"
+                                src="" 
                                 alt="Luxury Architectural Interior Restored by Acorn Family" 
                                 onerror="this.onerror=null;this.src='https://placehold.co/800x600/161412/c9a978?text=Acorn+Family+Restoration';"
                                 class="w-full h-full object-cover"
@@ -158,251 +168,125 @@
             </div>
         </section>
 
-        <!-- PRESTIGIOUS CLIENTELE BANNER (Hermès, Dior, Louis Vuitton) -->
+        <!-- PRESTIGIOUS CLIENTELE BANNER -->
         <section aria-label="Selected Luxury Clients" class="py-14 bg-obsidian-950 text-white border-y border-champagne-500/20">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="flex flex-col lg:flex-row items-center justify-between gap-10">
-                    <div class="text-center lg:text-left">
-                        <p data-i18n="clients.eyebrow" class="text-xs uppercase tracking-[0.26em] text-white font-medium">Trusted by global luxury brands</p>
+                <div class="flex flex-col items-center gap-10">
+                    <div class="text-center">
+                        <p data-i18n="clients.eyebrow" class="text-xs uppercase tracking-[0.26em] text-white font-medium"></p>
                     </div>
-                    <div class="flex flex-wrap items-center justify-center gap-12 sm:gap-16 lg:gap-20">
-                        <!-- HERMÈS PARIS White Logo (Duc-carriage emblem + HERMÈS PARIS) -->
-                        <div class="text-white hover:opacity-85 transition-opacity duration-300 flex items-center" title="Hermès Paris">
-                            <svg class="h-14 sm:h-16 w-auto" viewBox="0 0 360 195" fill="currentColor" aria-label="HERMÈS PARIS">
-                                <!-- Ground lines -->
-                                <rect x="85" y="92" width="182" height="2.6"/>
-                                <rect x="85" y="96.5" width="182" height="2.6"/>
-                                <!-- Rear Carriage Wheel -->
-                                <circle cx="99" cy="79" r="11.5" fill="none" stroke="currentColor" stroke-width="2.4"/>
-                                <circle cx="99" cy="79" r="2.3"/>
-                                <line x1="87.5" y1="79" x2="110.5" y2="79" stroke="currentColor" stroke-width="1.3"/>
-                                <line x1="99" y1="67.5" x2="99" y2="90.5" stroke="currentColor" stroke-width="1.3"/>
-                                <line x1="90.8" y1="70.8" x2="107.2" y2="87.2" stroke="currentColor" stroke-width="1.3"/>
-                                <line x1="107.2" y1="70.8" x2="90.8" y2="87.2" stroke="currentColor" stroke-width="1.3"/>
-                                <line x1="83" y1="74" x2="115" y2="73" stroke="currentColor" stroke-width="1.2"/>
-                                <!-- Front Carriage Wheel -->
-                                <circle cx="145" cy="81" r="9.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
-                                <circle cx="145" cy="81" r="2"/>
-                                <line x1="135.5" y1="81" x2="154.5" y2="81" stroke="currentColor" stroke-width="1.2"/>
-                                <line x1="145" y1="71.5" x2="145" y2="90.5" stroke="currentColor" stroke-width="1.2"/>
-                                <line x1="138.3" y1="74.3" x2="151.7" y2="87.7" stroke="currentColor" stroke-width="1.2"/>
-                                <line x1="151.7" y1="74.3" x2="138.3" y2="87.7" stroke="currentColor" stroke-width="1.2"/>
-                                <!-- Duc Carriage Body, Dashboard & Shafts -->
-                                <path d="M93 44 C95 41 99 41 101 44 L118 46 C126 47 130 57 137 64 C144 69 152 67 157 59 C161 51 165 42 171 39 L172 41 C167 45 163 53 160 61 C156 69 149 72 141 71 L134 72 L131 67 C120 67 109 67 103 61 L96 67 L94 65 L99 58 C100 54 99 49 93 44 Z"/>
-                                <path d="M148 73 L228 53 L229 55 L150 76 Z"/>
-                                <path d="M161 73 L165 77 L170 71 L168 69 Z"/>
-                                <!-- Horse Silhouette -->
-                                <path d="M174 63 C172 56 174 44 182 40 C189 37 197 38 205 41 C209 42 213 40 214 35 C213 29 213 23 216 19 L213 17 L219 17 L222 14 L226 14 C229 14 233 17 236 19 L237 21 L233 22 L235 24 L231 25 L228 24 C227 29 229 34 231 40 C233 46 234 52 231 58 L238 84 L242 89 L235 89 L232 83 L225 61 C220 61 215 59 212 55 L199 56 L189 68 L195 79 L195 89 L190 89 L190 80 L182 69 L178 78 L178 89 L172 89 L173 76 Z"/>
-                                <!-- Reins & Harness Straps -->
-                                <path d="M162 49 C165 56 173 59 181 56" fill="none" stroke="currentColor" stroke-width="1.3"/>
-                                <path d="M229 24 L232 42 L246 53 L231 54" fill="none" stroke="currentColor" stroke-width="1.4"/>
-                                <path d="M214 35 C217 41 223 44 230 44" fill="none" stroke="currentColor" stroke-width="2"/>
-                                <!-- Groom Standing at Right -->
-                                <path d="M259 38 L263 34 L268 37 L265 42 C266 44 265 46 263 47 C266 50 268 56 267 63 L264 64 L266 77 L263 87 L258 89 L259 86 L260 77 L257 68 L254 77 L256 87 L251 89 L251 86 L252 77 L250 67 C250 60 253 51 258 47 C257 45 257 42 258 41 L256 39 Z"/>
-                                <!-- HERMÈS Slab Serif Wordmark -->
-                                <g transform="translate(18, 114)">
-                                    <!-- H -->
-                                    <path d="M0 0 H15 V4 H11 V18 H29 V4 H25 V0 H40 V4 H36 V38 H40 V42 H25 V38 H29 V22 H11 V38 H15 V42 H0 V38 H4 V4 H0 Z"/>
-                                    <!-- E -->
-                                    <path d="M52 0 H86 V10 H82 V4 H63 V18 H77 V14 H81 V26 H77 V22 H63 V38 H82 V31 H86 V42 H52 V38 H56 V4 H52 Z"/>
-                                    <!-- R -->
-                                    <path d="M98 0 H121 C130 0 135 5 135 12 C135 18 131 22 125 23 L135 38 H139 V42 H129 L118 24 H109 V38 H113 V42 H98 V38 H102 V4 H98 Z M109 4 V20 H119 C125 20 128 17 128 12 C128 7 125 4 119 4 Z"/>
-                                    <!-- M -->
-                                    <path d="M149 0 H161 L172 26 L183 0 H195 V4 H191 V38 H195 V42 H181 V38 H185 V10 L173 37 H170 L158 10 V38 H162 V42 H149 V38 H153 V4 H149 Z"/>
-                                    <!-- È -->
-                                    <path d="M225 -9 L232 -4 H224 L217 -9 Z M207 0 H241 V10 H237 V4 H218 V18 H232 V14 H236 V26 H232 V22 H218 V38 H237 V31 H241 V42 H207 V38 H211 V4 H207 Z"/>
-                                    <!-- S -->
-                                    <path d="M253 30 H257 C258 35 262 39 269 39 C275 39 279 36 279 31 C279 26 274 24 267 22 C259 20 253 17 253 10 C253 3 259 -1 268 -1 C273 -1 277 1 280 3 V0 H284 V11 H280 C279 6 275 3 268 3 C263 3 259 6 259 10 C259 14 263 16 270 18 C279 20 285 23 285 31 C285 38 279 43 269 43 C263 43 259 41 256 38 V42 H253 Z"/>
-                                </g>
-                                <!-- PARIS Clean Geometric Sans Wordmark -->
-                                <g transform="translate(115, 169)">
-                                    <!-- P -->
-                                    <path d="M0 0 H9 C14 0 17 3 17 7.5 C17 12 14 15 9 15 H3 V22 H0 Z M3 2.5 V12.5 H8.8 C12.2 12.5 14 10.6 14 7.5 C14 4.4 12.2 2.5 8.8 2.5 Z"/>
-                                    <!-- A -->
-                                    <path d="M34 0 H37 L46 22 H42.8 L40.5 16 H30.5 L28.2 22 H25 Z M35.5 3.6 L31.5 13.5 H39.5 Z"/>
-                                    <!-- R -->
-                                    <path d="M56 0 H65 C70 0 73 2.8 73 7.2 C73 11 70.6 13.6 66.8 14.2 L73.5 22 H69.8 L63.5 14.5 H59 V22 H56 Z M59 2.5 V12 H64.8 C68.2 12 70 10.2 70 7.2 C70 4.2 68.2 2.5 64.8 2.5 Z"/>
-                                    <!-- I -->
-                                    <rect x="85" y="0" width="3" height="22"/>
-                                    <!-- S -->
-                                    <path d="M100 17.5 L102.5 16 C103.6 18.2 105.8 19.6 108.8 19.6 C112 19.6 114 18 114 15.8 C114 13.7 112.4 12.7 108.5 11.7 C104 10.6 101.2 9 101.2 5.5 C101.2 2.1 104.2 -0.3 108.5 -0.3 C112.2 -0.3 114.8 1.2 116.2 3.5 L113.8 5 C112.7 3.2 111 2.2 108.5 2.2 C105.7 2.2 104.1 3.6 104.1 5.4 C104.1 7.4 105.6 8.3 109.4 9.2 C114.1 10.3 117 11.9 117 15.7 C117 19.6 113.7 22.2 108.7 22.2 C104.4 22.2 101.3 20.3 100 17.5 Z"/>
-                                </g>
-                            </svg>
-                        </div>
-
-                        <!-- DIOR White Serif Wordmark (Exact Didone "Dior" paths) -->
-                        <div class="text-white hover:opacity-85 transition-opacity duration-300 flex items-center" title="Dior">
-                            <svg class="h-11 sm:h-12 w-auto" viewBox="0 0 210 92" fill="currentColor" aria-label="Dior">
-                                <!-- Capital D -->
-                                <path d="M4 12 H39 C65 12 81 27 81 49 C81 71 65 86 38 86 H4 V84 H11 C15 84 16 82 16 77 V21 C16 16 15 14 11 14 H4 Z M26 15 V77 C26 82 28 84 35 84 C58 84 69 70 69 49 C69 28 58 15 36 15 Z"/>
-                                <!-- Dot of i -->
-                                <circle cx="101" cy="24" r="5.5"/>
-                                <!-- Stem of i -->
-                                <path d="M89 41 L106 39 V78 C106 82 107 84 111 84 H114 V86 H89 V84 H92 C96 84 97 82 97 78 V47 C97 43 96 42 92 42 H89 Z"/>
-                                <!-- Lowercase o -->
-                                <path d="M142 39 C156 39 166 49 166 63 C166 77 156 87 142 87 C128 87 118 77 118 63 C118 49 128 39 142 39 Z M142 41 C132 41 128 50 128 63 C128 76 132 85 142 85 C152 85 156 76 156 63 C156 50 152 41 142 41 Z"/>
-                                <!-- Lowercase r -->
-                                <path d="M171 41 L188 39 V50 C191 43 196 39 202 39 C206 39 209 42 209 46 C209 49 207 51 204 51 C201 51 199 49 199 46 C199 44 200 43 199 43 C194 43 189 49 188 58 V78 C188 82 189 84 194 84 H197 V86 H171 V84 H174 C178 84 179 82 179 78 V47 C179 43 178 42 174 42 H171 Z"/>
-                            </svg>
-                        </div>
-
-                        <!-- LOUIS VUITTON White Stacked Logo (Exact LV Monogram + Full LOUIS VUITTON Wordmark) -->
-                        <div class="text-white hover:opacity-85 transition-opacity duration-300 flex items-center" title="Louis Vuitton">
-                            <svg class="h-16 sm:h-[72px] w-auto" viewBox="0 0 280 265" fill="currentColor" aria-label="Louis Vuitton">
-                                <!-- Interlocking LV Monogram matching reference proportions & serifs -->
-                                <g transform="translate(22, 4)">
-                                    <!-- V Monogram Stroke -->
-                                    <path d="M 10 4 H 74 V 18 C 63 18 62 21 65 28 L 118 142 L 176 23 C 180 15 174 13 160 13 V 0 H 216 V 13 C 203 13 196 17 191 27 L 122 174 H 100 L 34 27 C 29 18 22 16 10 16 Z"/>
-                                    <!-- L Monogram Stroke (tilted italic stem + sweeping horizontal foot) -->
-                                    <path d="M 101 25 H 164 L 159 38 C 147 38 140 40 137 48 L 83 188 H 162 C 181 188 194 176 207 148 H 220 L 194 201 H 16 L 21 189 C 37 189 49 186 53 177 L 106 47 C 109 39 105 37 96 37 Z"/>
-                                </g>
-                                <!-- Full "LOUIS VUITTON" Geometric Sans Wordmark -->
-                                <g transform="translate(12, 232)">
-                                    <!-- L -->
-                                    <path d="M 0 0 H 3.3 V 21 H 13.5 V 24 H 0 Z"/>
-                                    <!-- O -->
-                                    <path d="M 29 -0.4 C 36.2 -0.4 41.4 4.8 41.4 12 C 41.4 19.2 36.2 24.4 29 24.4 C 21.8 24.4 16.6 19.2 16.6 12 C 16.6 4.8 21.8 -0.4 29 -0.4 Z M 29 2.6 C 23.6 2.6 20 6.7 20 12 C 20 17.3 23.6 21.4 29 21.4 C 34.4 21.4 38 17.3 38 12 C 38 6.7 34.4 2.6 29 2.6 Z"/>
-                                    <!-- U -->
-                                    <path d="M 48 0 H 51.3 V 14.5 C 51.3 19 53.9 21.4 58 21.4 C 62.1 21.4 64.7 19 64.7 14.5 V 0 H 68 V 14.7 C 68 20.9 64 24.4 58 24.4 C 52 24.4 48 20.9 48 14.7 Z"/>
-                                    <!-- I -->
-                                    <rect x="76" y="0" width="3.3" height="24"/>
-                                    <!-- S -->
-                                    <path d="M 86.5 19.5 L 89.2 17.8 C 90.4 20.2 92.8 21.4 95.8 21.4 C 99.1 21.4 101.2 19.7 101.2 17.4 C 101.2 15.1 99.6 14 95.5 12.9 C 90.8 11.7 87.8 10 87.8 6.1 C 87.8 2.3 91.1 -0.4 95.7 -0.4 C 99.5 -0.4 102.3 1.3 103.8 3.8 L 101.2 5.5 C 100 3.5 98.2 2.5 95.7 2.5 C 92.8 2.5 91.1 4 91.1 6 C 91.1 8.1 92.7 9.1 96.7 10.2 C 101.6 11.4 104.6 13.2 104.6 17.3 C 104.6 21.5 101.1 24.4 95.8 24.4 C 91.3 24.4 88 22.3 86.5 19.5 Z"/>
-                                    <!-- V -->
-                                    <path d="M 118 0 H 121.6 L 129.2 18.8 L 136.8 0 H 140.4 L 130.5 24 H 127.9 Z"/>
-                                    <!-- U -->
-                                    <path d="M 145.5 0 H 148.8 V 14.5 C 148.8 19 151.4 21.4 155.5 21.4 C 159.6 21.4 162.2 19 162.2 14.5 V 0 H 165.5 V 14.7 C 165.5 20.9 161.5 24.4 155.5 24.4 C 149.5 24.4 145.5 20.9 145.5 14.7 Z"/>
-                                    <!-- I -->
-                                    <rect x="172.5" y="0" width="3.3" height="24"/>
-                                    <!-- T -->
-                                    <path d="M 181 0 H 197.6 V 3 H 191 V 24 H 187.6 V 3 H 181 Z"/>
-                                    <!-- T -->
-                                    <path d="M 200 0 H 216.6 V 3 H 210 V 24 H 206.6 V 3 H 200 Z"/>
-                                    <!-- O -->
-                                    <path d="M 230.5 -0.4 C 237.7 -0.4 242.9 4.8 242.9 12 C 242.9 19.2 237.7 24.4 230.5 24.4 C 223.3 24.4 218.1 19.2 218.1 12 C 218.1 4.8 223.3 -0.4 230.5 -0.4 Z M 230.5 2.6 C 225.1 2.6 221.5 6.7 221.5 12 C 221.5 17.3 225.1 21.4 230.5 21.4 C 235.9 21.4 239.5 17.3 239.5 12 C 239.5 6.7 235.9 2.6 230.5 2.6 Z"/>
-                                    <!-- N -->
-                                    <path d="M 248.5 0 H 251.5 L 265.2 18.2 V 0 H 268.4 V 24 H 265.6 L 251.7 5.6 V 24 H 248.5 Z"/>
-                                </g>
-                            </svg>
-                        </div>
-                    </div>
+                    <!-- Responsive Grid: 4 cols x 2 rows on mobile, single row of 8 fitting desktop width -->
+                    <div id="client-logos-grid" class="w-full grid grid-cols-4 lg:grid-cols-8 gap-3 sm:gap-5 lg:gap-4 items-center"></div>
                 </div>
             </div>
         </section>
 
-        <!-- 3 CASE STUDIES SECTION -->
+        <!-- 4 CASE STUDIES SECTION -->
         <section id="case-studies" class="py-24 bg-white border-b border-ivory-200">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
-                    <span data-i18n="cases.eyebrow" class="text-champagne-600 font-semibold text-xs uppercase tracking-[0.25em]">Case studies</span>
-                    <h2 data-i18n="cases.title" class="text-3xl sm:text-5xl font-semibold text-obsidian-950 tracking-tight">Featured Restoration Case Studies</h2>
-                    <p data-i18n="cases.subtitle" class="text-stone-600 font-light">From flagship luxury retail floors to private heritage residences. Select any commission below to inspect our multi-stage restoration gallery.</p>
+                    <span data-i18n="cases.eyebrow" class="text-champagne-600 font-semibold text-xs uppercase tracking-[0.25em]"></span>
+                    <h2 data-i18n="cases.title" class="text-3xl sm:text-5xl font-semibold text-obsidian-950 tracking-tight"></h2>
+                    <p data-i18n="cases.subtitle" class="text-stone-600 font-light"></p>
                 </div>
 
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7">
                     <!-- Case Study 1 -->
                     <article onclick="openCaseStudy(0)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCaseStudy(0);}" tabindex="0" role="button" class="bg-ivory-50 rounded-2xl overflow-hidden flex flex-col hover:shadow-xl transition-all duration-500 group cursor-pointer focus:outline-none focus:ring-2 focus:ring-champagne-500">
-                        <div class="relative h-60 overflow-hidden bg-obsidian-900">
+                        <div class="relative h-56 overflow-hidden bg-obsidian-900">
                             <img 
-                                src="https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=800&q=80" 
-                                alt="Restored Oak Hardwood Floors" 
-                                onerror="this.onerror=null;this.src='https://placehold.co/600x400/161412/c9a978?text=Hardwood+Restoration';"
+                                id="case-cover-0"
+                                src="" 
+                                alt="Case Study 1" 
+                                onerror="this.onerror=null;this.src='https://placehold.co/600x400/161412/c9a978?text=Case+Study+1';"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                             >
                         </div>
-                        <div class="p-7 space-y-2.5 flex-1">
-                            <span data-i18n="cases.items.0.category" class="block text-champagne-600 font-semibold text-xs uppercase tracking-[0.25em]">
-                                Wood &amp; Surface Care
-                            </span>
-                            <h3 data-i18n="cases.items.0.title" class="text-2xl font-semibold text-obsidian-950 group-hover:text-champagne-600 transition-colors">
-                                1980s Teak &amp; Oak Parquet Revival
-                            </h3>
-                            <p data-i18n="cases.items.0.summary" class="text-sm text-stone-600 font-light leading-relaxed line-clamp-3 pt-0.5">
-                                Stripped decades of yellowed wax buildup, embedded soil, and surface wear from 180 sqm of solid wood flooring without aggressive sanding.
-                            </p>
+                        <div class="p-6 space-y-2 flex-1">
+                            <span data-i18n="cases.items.0.location" class="block text-champagne-600 font-semibold text-xs uppercase tracking-[0.2em]"></span>
+                            <h3 data-i18n="cases.items.0.title" class="text-2xl font-semibold text-obsidian-950 group-hover:text-champagne-600 transition-colors"></h3>
+                            <p data-i18n="cases.items.0.summary" class="text-sm text-stone-600 font-light leading-relaxed line-clamp-3 pt-0.5"></p>
                         </div>
                     </article>
 
                     <!-- Case Study 2 -->
                     <article onclick="openCaseStudy(1)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCaseStudy(1);}" tabindex="0" role="button" class="bg-ivory-50 rounded-2xl overflow-hidden flex flex-col hover:shadow-xl transition-all duration-500 group cursor-pointer focus:outline-none focus:ring-2 focus:ring-champagne-500">
-                        <div class="relative h-60 overflow-hidden bg-obsidian-900">
+                        <div class="relative h-56 overflow-hidden bg-obsidian-900">
                             <img 
-                                src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80" 
-                                alt="Deep Cleaned Natural Stone Bathroom" 
-                                onerror="this.onerror=null;this.src='https://placehold.co/600x400/161412/c9a978?text=Stone+%26+Grout+Sanitization';"
+                                id="case-cover-1"
+                                src="" 
+                                alt="Case Study 2" 
+                                onerror="this.onerror=null;this.src='https://placehold.co/600x400/161412/c9a978?text=Case+Study+2';"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                             >
                         </div>
-                        <div class="p-7 space-y-2.5 flex-1">
-                            <span data-i18n="cases.items.1.category" class="block text-champagne-600 font-semibold text-xs uppercase tracking-[0.25em]">
-                                Stone &amp; Descaling
-                            </span>
-                            <h3 data-i18n="cases.items.1.title" class="text-2xl font-semibold text-obsidian-950 group-hover:text-champagne-600 transition-colors">
-                                Post-Flood Mold &amp; Limestone Restoration
-                            </h3>
-                            <p data-i18n="cases.items.1.summary" class="text-sm text-stone-600 font-light leading-relaxed line-clamp-3 pt-0.5">
-                                Complete spore remediation, mineral scale removal, and breathable sealing for natural architectural limestone affected by tropical humidity.
-                            </p>
+                        <div class="p-6 space-y-2 flex-1">
+                            <span data-i18n="cases.items.1.location" class="block text-champagne-600 font-semibold text-xs uppercase tracking-[0.2em]"></span>
+                            <h3 data-i18n="cases.items.1.title" class="text-2xl font-semibold text-obsidian-950 group-hover:text-champagne-600 transition-colors"></h3>
+                            <p data-i18n="cases.items.1.summary" class="text-sm text-stone-600 font-light leading-relaxed line-clamp-3 pt-0.5"></p>
                         </div>
                     </article>
 
                     <!-- Case Study 3 -->
                     <article onclick="openCaseStudy(2)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCaseStudy(2);}" tabindex="0" role="button" class="bg-ivory-50 rounded-2xl overflow-hidden flex flex-col hover:shadow-xl transition-all duration-500 group cursor-pointer focus:outline-none focus:ring-2 focus:ring-champagne-500">
-                        <div class="relative h-60 overflow-hidden bg-obsidian-900">
+                        <div class="relative h-56 overflow-hidden bg-obsidian-900">
                             <img 
-                                src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=80" 
-                                alt="Deep Cleaned Family Kitchen" 
-                                onerror="this.onerror=null;this.src='https://placehold.co/600x400/161412/c9a978?text=Move-In+Deep+Clean';"
+                                id="case-cover-2"
+                                src="" 
+                                alt="Case Study 3" 
+                                onerror="this.onerror=null;this.src='https://placehold.co/600x400/161412/c9a978?text=Case+Study+3';"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                             >
                         </div>
-                        <div class="p-7 space-y-2.5 flex-1">
-                            <span data-i18n="cases.items.2.category" class="block text-champagne-600 font-semibold text-xs uppercase tracking-[0.25em]">
-                                Full Estate Reset
-                            </span>
-                            <h3 data-i18n="cases.items.2.title" class="text-2xl font-semibold text-obsidian-950 group-hover:text-champagne-600 transition-colors">
-                                Post-Renovation Fine Dust &amp; Marble Reset
-                            </h3>
-                            <p data-i18n="cases.items.2.summary" class="text-sm text-stone-600 font-light leading-relaxed line-clamp-3 pt-0.5">
-                                HEPA air scrubbing, bespoke millwork detailing, and upholstery steam extraction to prepare a newly remodeled residence for immediate handover.
-                            </p>
+                        <div class="p-6 space-y-2 flex-1">
+                            <span data-i18n="cases.items.2.location" class="block text-champagne-600 font-semibold text-xs uppercase tracking-[0.2em]"></span>
+                            <h3 data-i18n="cases.items.2.title" class="text-2xl font-semibold text-obsidian-950 group-hover:text-champagne-600 transition-colors"></h3>
+                            <p data-i18n="cases.items.2.summary" class="text-sm text-stone-600 font-light leading-relaxed line-clamp-3 pt-0.5"></p>
+                        </div>
+                    </article>
+
+                    <!-- Case Study 4 -->
+                    <article onclick="openCaseStudy(3)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCaseStudy(3);}" tabindex="0" role="button" class="bg-ivory-50 rounded-2xl overflow-hidden flex flex-col hover:shadow-xl transition-all duration-500 group cursor-pointer focus:outline-none focus:ring-2 focus:ring-champagne-500">
+                        <div class="relative h-56 overflow-hidden bg-obsidian-900">
+                            <img 
+                                id="case-cover-3"
+                                src="" 
+                                alt="Case Study 4" 
+                                onerror="this.onerror=null;this.src='https://placehold.co/600x400/161412/c9a978?text=Case+Study+4';"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                            >
+                        </div>
+                        <div class="p-6 space-y-2 flex-1">
+                            <span data-i18n="cases.items.3.location" class="block text-champagne-600 font-semibold text-xs uppercase tracking-[0.2em]"></span>
+                            <h3 data-i18n="cases.items.3.title" class="text-2xl font-semibold text-obsidian-950 group-hover:text-champagne-600 transition-colors"></h3>
+                            <p data-i18n="cases.items.3.summary" class="text-sm text-stone-600 font-light leading-relaxed line-clamp-3 pt-0.5"></p>
                         </div>
                     </article>
                 </div>
             </div>
         </section>
 
-        <!-- OUR TEAM SECTION (1 Team Photo of 2 Founders) -->
+        <!-- OUR TEAM SECTION -->
         <section id="team" class="py-24 bg-ivory-50">
             <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="bg-white rounded-2xl border border-ivory-200 shadow-lg overflow-hidden">
                     <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
-                        <!-- Single Team Photo of 2 Founders (Controlled by ASSET_BASE_URL in script below) -->
-                        <div class="lg:col-span-6 relative aspect-video lg:aspect-auto lg:min-h-[480px] bg-obsidian-900 overflow-hidden">
+                        <!-- Single Team Photo -->
+                        <div class="lg:col-span-6 relative aspect-video lg:aspect-auto lg:min-h-[460px] bg-obsidian-900 overflow-hidden">
                             <img 
                                 id="team-photo"
-                                src="https://acornfamily.noirvana.cc/images/team.jpg" 
-                                data-asset-path="images/team.jpg"
-                                alt="Boom Jirawat and Mint Chanikan, the two co-founders of Acorn Family" 
-                                onerror="this.onerror=null;this.src='https://placehold.co/800x700/161412/c9a978?text=Founders+Boom+%26+Mint';"
+                                src="" 
+                                alt="Acorn Family Specialist Team" 
+                                onerror="this.onerror=null;this.src='https://placehold.co/800x700/161412/c9a978?text=Acorn+Family+Team';"
                                 class="w-full h-full object-cover object-center block lg:absolute lg:inset-0"
                             >
                         </div>
 
-                        <!-- Founders Story & Bios -->
+                        <!-- Company Overview & Team Description -->
                         <div class="lg:col-span-6 p-8 sm:p-14 flex flex-col justify-center space-y-6">
-                            <span data-i18n="team.eyebrow" class="text-xs font-semibold uppercase tracking-[0.25em] text-champagne-600">
-                                Our team
-                            </span>
-                            <h2 data-i18n="team.title" class="text-3xl sm:text-4xl font-semibold text-obsidian-950 leading-tight tracking-tight">
-                                Precision Craftsmanship Meets Discreet White-Glove Care
-                            </h2>
-                            <p data-i18n-html="team.bio1Html" class="text-stone-600 font-light leading-relaxed">
-                                Acorn Family was founded by life and business partners <strong class="font-semibold text-obsidian-900">Boom Jirawat &amp; Mint Chanikan</strong>. Trained in European surface conservation and non-toxic sanitization, they established a studio capable of caring for delicate architectural materials without harsh chemical damage.
-                            </p>
-                            <p data-i18n="team.bio2" class="text-stone-600 font-light leading-relaxed">
-                                Today, we personally oversee every commission—from luxury retail flagships for Hermès, Dior, and Louis Vuitton to private residences—ensuring uncompromising standards before final handover.
-                            </p>
+                            <span data-i18n="team.eyebrow" class="text-xs font-semibold uppercase tracking-[0.25em] text-champagne-600"></span>
+                            <h2 data-i18n="team.title" class="text-3xl sm:text-4xl font-semibold text-obsidian-950 leading-tight tracking-tight"></h2>
+                            <p data-i18n="team.bio1" class="text-stone-600 font-light leading-relaxed"></p>
                         </div>
                     </div>
                 </div>
@@ -413,55 +297,51 @@
         <section id="contact" class="py-24 bg-obsidian-950 text-ivory-50 border-t border-champagne-500/20">
             <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
-                    <span data-i18n="contact.eyebrow" class="text-champagne-400 font-semibold text-xs uppercase tracking-[0.25em]">Contact us</span>
-                    <h2 data-i18n="contact.title" class="text-3xl sm:text-5xl font-semibold text-ivory-50 tracking-tight">Commission a Restoration</h2>
-                    <p data-i18n="contact.subtitle" class="text-stone-400 font-light">Connect directly with us via LINE for rapid visual assessments, or email us your architectural specifications.</p>
+                    <span data-i18n="contact.eyebrow" class="text-champagne-400 font-semibold text-xs uppercase tracking-[0.25em]"></span>
+                    <h2 data-i18n="contact.title" class="text-3xl sm:text-5xl font-semibold text-ivory-50 tracking-tight"></h2>
+                    <p data-i18n="contact.subtitle" class="text-stone-400 font-light"></p>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-                    <!-- Line Contact Column (Flat on Black Background, Inline Icon, No CTA) -->
+                    <!-- Line Contact Column -->
                     <div class="flex flex-col justify-between space-y-6">
                         <div class="space-y-3">
                             <div class="flex items-center gap-3">
                                 <svg class="w-6 h-6 text-line shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                                     <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/>
                                 </svg>
-                                <h3 data-i18n="contact.lineTitle" class="text-2xl font-semibold text-ivory-50">Line message</h3>
+                                <h3 data-i18n="contact.lineTitle" class="text-2xl font-semibold text-ivory-50"></h3>
                             </div>
-                            <p data-i18n="contact.lineDesc" class="text-stone-400 text-sm font-light leading-relaxed">
-                                Share photographs or surface details directly for a prompt private consultation and tailored care plan.
-                            </p>
+                            <p data-i18n="contact.lineDesc" class="text-stone-400 text-sm font-light leading-relaxed"></p>
                         </div>
 
                         <div>
                             <div class="p-3.5 rounded-lg bg-obsidian-900 border border-obsidian-800 flex items-center justify-between gap-3">
-                                <span class="text-sm font-mono font-medium text-champagne-300 truncate" id="line-id-text">@acornfamily</span>
-                                <button onclick="copyToClipboard('line-id-text', 'line')" class="shrink-0 text-xs font-medium text-ivory-100 hover:text-champagne-300 px-3 py-1.5 rounded-md bg-obsidian-800 hover:bg-obsidian-700 transition-colors flex items-center gap-1.5">
+                                <span data-i18n="contact.lineHandle" class="text-sm font-mono font-medium text-champagne-300 truncate" id="line-id-text"></span>
+                                <button type="button" onclick="copyToClipboard('line-id-text', 'line')" class="shrink-0 text-xs font-medium text-ivory-100 hover:text-champagne-300 px-3 py-1.5 rounded-md bg-obsidian-800 hover:bg-obsidian-700 transition-colors flex items-center gap-1.5 cursor-pointer">
                                     <i data-lucide="copy" class="w-3.5 h-3.5"></i>
-                                    <span data-i18n="contact.copyId">Copy ID</span>
+                                    <span data-i18n="contact.copyId"></span>
                                 </button>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Email Contact Column (Flat on Black Background, Inline Icon, No CTA) -->
+                    <!-- Email Contact Column -->
                     <div class="flex flex-col justify-between space-y-6">
                         <div class="space-y-3">
                             <div class="flex items-center gap-3">
                                 <i data-lucide="mail" class="w-6 h-6 text-champagne-300 shrink-0"></i>
-                                <h3 data-i18n="contact.emailTitle" class="text-2xl font-semibold text-ivory-50">Email</h3>
+                                <h3 data-i18n="contact.emailTitle" class="text-2xl font-semibold text-ivory-50"></h3>
                             </div>
-                            <p data-i18n="contact.emailDesc" class="text-stone-400 text-sm font-light leading-relaxed">
-                                Coordinating boutique after-hours maintenance or full residential restoration? Write directly to us.
-                            </p>
+                            <p data-i18n="contact.emailDesc" class="text-stone-400 text-sm font-light leading-relaxed"></p>
                         </div>
 
                         <div>
                             <div class="p-3.5 rounded-lg bg-obsidian-900 border border-obsidian-800 flex items-center justify-between gap-3">
-                                <span class="text-sm font-mono font-medium text-champagne-300 truncate" id="email-text">hello@acornfamily.com</span>
-                                <button onclick="copyToClipboard('email-text', 'email')" class="shrink-0 text-xs font-medium text-ivory-100 hover:text-champagne-300 px-3 py-1.5 rounded-md bg-obsidian-800 hover:bg-obsidian-700 transition-colors flex items-center gap-1.5">
+                                <span data-i18n="contact.emailAddress" class="text-sm font-mono font-medium text-champagne-300 truncate" id="email-text"></span>
+                                <button type="button" onclick="copyToClipboard('email-text', 'email')" class="shrink-0 text-xs font-medium text-ivory-100 hover:text-champagne-300 px-3 py-1.5 rounded-md bg-obsidian-800 hover:bg-obsidian-700 transition-colors flex items-center gap-1.5 cursor-pointer">
                                     <i data-lucide="copy" class="w-3.5 h-3.5"></i>
-                                    <span data-i18n="contact.copyEmail">Copy Email</span>
+                                    <span data-i18n="contact.copyEmail"></span>
                                 </button>
                             </div>
                         </div>
@@ -485,70 +365,58 @@
             </a>
 
             <p class="text-xs tracking-wider uppercase text-center sm:text-right">
-                &copy; <span id="current-year"></span> <span data-i18n="footer.rights">Acorn Family Deep Cleaning &amp; Restoration.</span>
+                &copy; <span id="current-year"></span> <span data-i18n="footer.rights"></span>
             </p>
         </div>
     </footer>
 
-    <!-- CASE STUDY DETAILS MODAL -->
+    <!-- CASE STUDY DETAILS MODAL (1:1 Horizontal Split: Text Left, Auto-Advancing Photo Slideshow Right) -->
     <div id="case-study-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-obsidian-950/80 backdrop-blur-md overflow-y-auto" aria-modal="true" role="dialog">
-        <div class="bg-ivory-50 rounded-2xl max-w-4xl w-full overflow-hidden shadow-2xl border border-champagne-500/30 my-4 sm:my-8">
-            <!-- Modal Image Slideshow Header -->
-            <div class="relative h-56 sm:h-72 lg:h-80 bg-obsidian-900 group select-none">
-                <img id="modal-image" src="" alt="Case Study Showcase" class="w-full h-full object-cover transition-opacity duration-300">
-                
-                <!-- Subtle Bottom Gradient for Indicator Contrast -->
-                <div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-obsidian-950/80 to-transparent pointer-events-none"></div>
+        <div class="relative bg-ivory-50 rounded-2xl max-w-4xl w-full overflow-hidden shadow-2xl border border-champagne-500/30 my-4 sm:my-8">
+            <!-- Close Modal Button (Top-Right White Circle with Black X) -->
+            <button type="button" onclick="closeCaseStudy()" class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-white hover:bg-ivory-100 text-obsidian-950 flex items-center justify-center shadow-lg transition-all cursor-pointer" aria-label="Close modal">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
 
-                <!-- Close Modal Button -->
-                <button onclick="closeCaseStudy()" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-white hover:bg-ivory-100 text-obsidian-950 flex items-center justify-center shadow-lg transition-all cursor-pointer" aria-label="Close modal">
-                    <i data-lucide="x" class="w-5 h-5"></i>
-                </button>
+            <!-- 1:1 Horizontal Grid: Text on Left, Image Slideshow on Right -->
+            <div class="grid grid-cols-1 md:grid-cols-2 items-stretch">
+                <!-- Left Container: Text & Services Provided -->
+                <div class="p-7 sm:p-10 lg:p-12 flex flex-col justify-center space-y-6 order-2 md:order-1">
+                    <div>
+                        <span id="modal-eyebrow" class="block text-champagne-600 font-semibold text-xs uppercase tracking-[0.22em] mb-2"></span>
+                        <h3 id="modal-title" class="text-2xl sm:text-3xl font-semibold text-obsidian-950 tracking-tight"></h3>
+                    </div>
 
-                <!-- Previous Slide Button -->
-                <button onclick="changeSlide(-1)" class="absolute left-3 top-1/2 -translate-y-1/2 z-10 w-10 h-10 rounded-full bg-obsidian-950/75 hover:bg-obsidian-950 border border-champagne-500/30 text-ivory-50 flex items-center justify-center shadow-md transition-all" aria-label="Previous image">
-                    <i data-lucide="chevron-left" class="w-5 h-5"></i>
-                </button>
-
-                <!-- Next Slide Button -->
-                <button onclick="changeSlide(1)" class="absolute right-3 top-1/2 -translate-y-1/2 z-10 w-10 h-10 rounded-full bg-obsidian-950/75 hover:bg-obsidian-950 border border-champagne-500/30 text-ivory-50 flex items-center justify-center shadow-md transition-all" aria-label="Next image">
-                    <i data-lucide="chevron-right" class="w-5 h-5"></i>
-                </button>
-
-                <!-- Image Description Tag (Bottom-Left Corner, No Slide Counter) -->
-                <span id="modal-image-caption" class="absolute bottom-4 left-4 z-10 px-3.5 py-1.5 rounded-md bg-obsidian-950/85 border border-champagne-500/30 text-champagne-300 text-[11px] uppercase tracking-wider font-medium"></span>
-
-                <!-- Slideshow Indicator Dots -->
-                <div id="modal-slide-dots" class="absolute bottom-4 right-4 z-10 flex items-center gap-2 bg-obsidian-950/75 backdrop-blur-sm px-3 py-1.5 rounded-full border border-champagne-500/20">
-                    <button onclick="goToSlide(0)" class="w-2.5 h-2.5 rounded-full bg-champagne-400 transition-all" aria-label="Slide 1"></button>
-                    <button onclick="goToSlide(1)" class="w-2.5 h-2.5 rounded-full bg-white/40 hover:bg-white/75 transition-all" aria-label="Slide 2"></button>
-                    <button onclick="goToSlide(2)" class="w-2.5 h-2.5 rounded-full bg-white/40 hover:bg-white/75 transition-all" aria-label="Slide 3"></button>
-                </div>
-            </div>
-
-            <!-- Modal Content Body -->
-            <div class="p-6 sm:p-8 lg:p-10 space-y-6">
-                <div>
-                    <span id="modal-eyebrow" class="block text-champagne-600 font-semibold text-xs uppercase tracking-[0.25em] mb-2"></span>
-                    <h3 id="modal-title" class="text-2xl sm:text-3xl font-semibold text-obsidian-950 tracking-tight"></h3>
-                    <div class="flex flex-wrap gap-5 mt-2.5 text-xs uppercase tracking-wider text-stone-500 font-medium">
-                        <span class="flex items-center gap-1.5"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-champagne-600"></i> <span id="modal-location"></span></span>
-                        <span class="flex items-center gap-1.5"><i data-lucide="clock" class="w-3.5 h-3.5 text-champagne-600"></i> <span id="modal-duration"></span></span>
+                    <div class="pt-4 border-t border-ivory-200 space-y-3">
+                        <h4 data-i18n="modal.servicesLabel" class="text-xs font-semibold uppercase tracking-[0.22em] text-stone-500"></h4>
+                        <ul id="modal-services-list" class="space-y-2.5 text-sm sm:text-base text-obsidian-900 font-normal">
+                            <!-- Populated dynamically via JS -->
+                        </ul>
                     </div>
                 </div>
 
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-sm text-stone-600 font-light leading-relaxed">
-                    <div>
-                        <h4 data-i18n="modal.challengeLabel" class="text-lg font-semibold text-obsidian-950 mb-1.5">The Challenge</h4>
-                        <p id="modal-challenge"></p>
-                    </div>
-                    <div>
-                        <h4 data-i18n="modal.processLabel" class="text-lg font-semibold text-obsidian-950 mb-1.5">Our Restoration Process</h4>
-                        <p id="modal-solution"></p>
-                    </div>
-                    <div>
-                        <h4 data-i18n="modal.resultLabel" class="text-lg font-semibold text-obsidian-950 mb-1.5">Final Result</h4>
-                        <p id="modal-result"></p>
+                <!-- Right Container: Auto-Advancing Photo Slideshow -->
+                <div class="relative aspect-[4/3] md:aspect-square bg-obsidian-900 group select-none order-1 md:order-2 overflow-hidden">
+                    <img id="modal-image" src="" alt="Case Study Showcase" class="w-full h-full object-cover transition-opacity duration-500">
+                    
+                    <!-- Subtle Bottom Gradient for Dots Contrast -->
+                    <div class="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-obsidian-950/75 to-transparent pointer-events-none"></div>
+
+                    <!-- Previous Slide Button -->
+                    <button type="button" onclick="manualChangeSlide(-1)" class="absolute left-3 top-1/2 -translate-y-1/2 z-10 w-9 h-9 rounded-full bg-obsidian-950/70 hover:bg-obsidian-950 border border-champagne-500/30 text-ivory-50 flex items-center justify-center shadow-md transition-all cursor-pointer" aria-label="Previous image">
+                        <i data-lucide="chevron-left" class="w-4 h-4"></i>
+                    </button>
+
+                    <!-- Next Slide Button -->
+                    <button type="button" onclick="manualChangeSlide(1)" class="absolute right-3 top-1/2 -translate-y-1/2 z-10 w-9 h-9 rounded-full bg-obsidian-950/70 hover:bg-obsidian-950 border border-champagne-500/30 text-ivory-50 flex items-center justify-center shadow-md transition-all cursor-pointer" aria-label="Next image">
+                        <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                    </button>
+
+                    <!-- Slideshow Indicator Dots -->
+                    <div id="modal-slide-dots" class="absolute bottom-4 left-1/2 -translate-x-1/2 z-10 flex items-center gap-2 bg-obsidian-950/70 backdrop-blur-sm px-3 py-1.5 rounded-full border border-champagne-500/20">
+                        <button type="button" onclick="manualGoToSlide(0)" class="w-2.5 h-2.5 rounded-full bg-champagne-400 transition-all cursor-pointer" aria-label="Slide 1"></button>
+                        <button type="button" onclick="manualGoToSlide(1)" class="w-2.5 h-2.5 rounded-full bg-white/40 hover:bg-white/75 transition-all cursor-pointer" aria-label="Slide 2"></button>
+                        <button type="button" onclick="manualGoToSlide(2)" class="w-2.5 h-2.5 rounded-full bg-white/40 hover:bg-white/75 transition-all cursor-pointer" aria-label="Slide 3"></button>
                     </div>
                 </div>
             </div>
@@ -558,22 +426,109 @@
     <!-- CUSTOM TOAST NOTIFICATION -->
     <div id="toast" class="fixed bottom-6 right-6 z-50 hidden items-center gap-3 px-5 py-3.5 rounded-xl bg-obsidian-950 border border-champagne-500/40 text-ivory-50 text-xs uppercase tracking-wider font-medium shadow-2xl">
         <i data-lucide="check-circle-2" class="w-4 h-4 text-champagne-400"></i>
-        <span id="toast-message">Copied to clipboard!</span>
+        <span id="toast-message"></span>
     </div>
 
-    <!-- JAVASCRIPT LOGIC & EASY-TO-EDIT BILINGUAL DICTIONARY -->
+    <!-- JAVASCRIPT LOGIC: SINGLE SOURCE OF TRUTH FOR CONTENT & IMAGE FILENAMES -->
     <script>
         // =========================================================================
-        // 0. ASSET DOMAIN CONFIG (Set to "" when deploying directly on GitHub)
+        // 0. IMAGE FOLDER & CLEAN FILENAMES CONFIGURATION
         // =========================================================================
-        const ASSET_BASE_URL = "https://acornfamily.noirvana.cc/";
+        const ASSET_BASE_URL = "";
 
-        document.querySelectorAll('[data-asset-path]').forEach(img => {
-            img.src = ASSET_BASE_URL + img.getAttribute('data-asset-path');
-        });
+        const SITE_IMAGES = {
+            hero: "images/hero.jpg",
+            team: "images/team.jpg",
+            clients: [
+                "images/client1.png",
+                "images/client2.png",
+                "images/client3.png",
+                "images/client4.png",
+                "images/client5.png",
+                "images/client6.png",
+                "images/client7.png",
+                "images/client8.png"
+            ],
+            caseStudies: [
+                {
+                    cover: "images/case-study-1a.jpg",
+                    slides: [
+                        "images/case-study-1a.jpg",
+                        "images/case-study-1b.jpg",
+                        "images/case-study-1c.jpg"
+                    ]
+                },
+                {
+                    cover: "images/case-study-2a.jpg",
+                    slides: [
+                        "images/case-study-2a.jpg",
+                        "images/case-study-2b.jpg",
+                        "images/case-study-2c.jpg"
+                    ]
+                },
+                {
+                    cover: "images/case-study-3.jpg",
+                    slides: [
+                        "images/case-study-3a.jpg",
+                        "images/case-study-3b.jpg",
+                        "images/case-study-3c.jpg"
+                    ]
+                },
+                {
+                    cover: "images/case-study-4a.jpg",
+                    slides: [
+                        "images/case-study-4a.jpg",
+                        "images/case-study-4b.jpg",
+                        "images/case-study-4c.jpg"
+                    ]
+                }
+            ]
+        };
+
+        function resolveAsset(path) {
+            return ASSET_BASE_URL ? `${ASSET_BASE_URL}${path}` : path;
+        }
+
+        function applySiteImages() {
+            const heroImg = document.getElementById('hero-photo');
+            if (heroImg) heroImg.src = resolveAsset(SITE_IMAGES.hero);
+
+            const teamImg = document.getElementById('team-photo');
+            if (teamImg) teamImg.src = resolveAsset(SITE_IMAGES.team);
+
+            const clientsGrid = document.getElementById('client-logos-grid');
+            if (clientsGrid) {
+                clientsGrid.innerHTML = '';
+                SITE_IMAGES.clients.forEach((clientPath, idx) => {
+                    const clientNum = idx + 1;
+                    const slot = document.createElement('div');
+                    slot.className = 'h-12 sm:h-14 w-full flex items-center justify-center px-1.5 sm:px-2 opacity-90 hover:opacity-100 transition-opacity';
+
+                    const img = document.createElement('img');
+                    img.id = `client-logo-${clientNum}`;
+                    img.src = resolveAsset(clientPath);
+                    img.alt = `Client ${clientNum}`;
+                    img.className = 'max-h-8 sm:max-h-10 w-auto max-w-full object-contain select-none';
+                    img.onerror = function() {
+                        this.onerror = null;
+                        // Clean white placeholder mark on transparent background when client1..client8.png is not yet uploaded
+                        const svgPlaceholder = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 48" width="160" height="48"><rect x="2" y="2" width="156" height="44" rx="6" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="1.2" stroke-dasharray="4 3"/><text x="80" y="29" text-anchor="middle" fill="#ffffff" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="500" letter-spacing="2">CLIENT ${clientNum}</text></svg>`;
+                        this.src = `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svgPlaceholder)}`;
+                    };
+
+                    slot.appendChild(img);
+                    clientsGrid.appendChild(slot);
+                });
+            }
+
+            SITE_IMAGES.caseStudies.forEach((item, idx) => {
+                const coverEl = document.getElementById(`case-cover-${idx}`);
+                if (coverEl) coverEl.src = resolveAsset(item.cover);
+            });
+        }
 
         // =========================================================================
-        // 1. BILINGUAL CONTENT DICTIONARY (EDIT ENGLISH & THAI TEXT HERE)
+        // 1. BILINGUAL CONTENT DICTIONARY (SINGLE SOURCE OF TRUTH FOR ALL TEXT)
         // =========================================================================
         const translations = {
             en: {
@@ -584,80 +539,71 @@
                 nav: {
                     caseStudies: "Case Studies",
                     team: "Our Team",
-                    workWithUs: "Work with us",
-                    mobileLanguage: "Language: EN"
+                    workWithUs: "Work with us"
                 },
                 hero: {
-                    titleHtml: 'Meticulous Care for <span class="font-medium text-champagne-600">Exceptional</span> Interiors.',
+                    titleHtml: 'Bespoke Care for <span class="font-medium text-champagne-600">Exceptional</span> Interiors.',
                     subtitle: "Trusted by the world's foremost luxury maisons and discerning homeowners. Acorn Family delivers museum-grade deep sanitization and delicate restoration for rare marble, exotic hardwoods, and architectural finishes.",
                     primaryCta: "Work with us",
                     secondaryCta: "View Portfolio",
+                    stat1Value: "100%",
                     stat1: "Botanical & pH-Neutral",
+                    stat2Value: "Luxury",
                     stat2: "Estates & Boutiques",
-                    stat3: "Discreet White-Glove",
-                    badgeTitle: "Boutique & Residence Certified",
-                    badgeSubtitle: "Zero-abrasion restoration & dry-vapor care"
+                    stat3Value: "NDA",
+                    stat3: "Discreet White-Glove"
                 },
                 clients: {
-                    eyebrow: "Trusted by global luxury brands"
+                    eyebrow: "Our Clients"
                 },
                 cases: {
                     eyebrow: "Case studies",
                     title: "Featured Restoration Case Studies",
-                    subtitle: "From flagship luxury retail floors to private heritage residences. Select any commission below to inspect our multi-stage restoration gallery.",
+                    subtitle: "From flagship luxury retail facades to iconic Bangkok landmarks. Select any commission below to inspect the scope of services provided.",
                     items: [
                         {
-                            title: "1980s Teak & Oak Parquet Revival",
-                            category: "Wood & Surface Care",
-                            summary: "Stripped decades of yellowed wax buildup, embedded soil, and surface wear from 180 sqm of solid wood flooring without aggressive sanding.",
-                            location: "Private Residence • 180 sqm",
-                            duration: "3 Days",
-                            captions: [
-                                "Restored Satin Finish",
-                                "Natural Grain Detail",
-                                "Living Area Overview"
-                            ],
-                            challenge: "Decades of synthetic floor polishes, trapped dirt, and dark water rings had left the home's original hardwood parquet looking dull, sticky, and uneven.",
-                            solution: "We applied a pH-neutral enzymatic wax stripper paired with low-moisture rotary scrubbing to lift old residue without warping the wood grain, followed by hand-buffed natural hardwax oil.",
-                            result: "The rich honey grain of the wood was completely restored with a satin, slip-resistant finish safe for delicate interiors."
+                            title: "On Cloud",
+                            location: "One Bangkok • 3 days",
+                            summary: "Display window cleaning, Facade window cleaning, High composite panels cleaning",
+                            services: [
+                                "Display window cleaning",
+                                "Facade window cleaning",
+                                "High composite panels cleaning"
+                            ]
                         },
                         {
-                            title: "Post-Flood Mold & Limestone Restoration",
-                            category: "Stone & Descaling",
-                            summary: "Complete spore remediation, mineral scale removal, and breathable sealing for natural architectural limestone affected by tropical humidity.",
-                            location: "Garden Villa • Bathrooms & Terrace",
-                            duration: "2 Days",
-                            captions: [
-                                "Descaled Limestone & Grout",
-                                "Sanitized Wet Zone",
-                                "Sealed Stone Finish"
-                            ],
-                            challenge: "Heavy seasonal humidity caused stubborn black mold growth in porous grout lines and heavy calcium deposits across natural limestone tiles.",
-                            solution: "Using 180°C dry-vapor steam extraction and oxygen-based botanical antimicrobials, we eliminated mold roots without bleach fumes, then applied an invisible breathable stone sealer.",
-                            result: "All grout lines returned to their original bright ivory shade, and air quality testing confirmed zero lingering mold spores."
+                            title: "Hermès",
+                            location: "Central Embassy • 3 days",
+                            summary: "Annual facade cleaning, Paint restoration, Aluminium panel restoration",
+                            services: [
+                                "Annual facade cleaning",
+                                "Paint restoration",
+                                "Aluminium panel restoration"
+                            ]
                         },
                         {
-                            title: "Post-Renovation Fine Dust & Marble Reset",
-                            category: "Full Estate Reset",
-                            summary: "HEPA air scrubbing, bespoke millwork detailing, and upholstery steam extraction to prepare a newly remodeled residence for immediate handover.",
-                            location: "Private Townhouse • 3 Floors",
-                            duration: "2 Days",
-                            captions: [
-                                "Detailed Stone & Millwork",
-                                "Cabinetry & Countertop Detailing",
-                                "HEPA-Scrubbed Living Space"
-                            ],
-                            challenge: "Fine silica construction dust had settled inside air vents, bespoke cabinetry tracks, and soft furnishings just weeks before handover.",
-                            solution: "Our team deployed commercial HEPA air scrubbers, microfiber damp-detailing across every surface from ceiling beams to baseboards, and hot-water extraction on all upholstery.",
-                            result: "A completely dust-free, allergen-neutralized residence delivered ahead of schedule with zero chemical odors."
+                            title: "Louis Vuitton",
+                            location: "Siam Paragon • 5 days",
+                            summary: "Facade paint restoration, Logo alignment",
+                            services: [
+                                "Facade paint restoration",
+                                "Logo alignment"
+                            ]
+                        },
+                        {
+                            title: "Gucci",
+                            location: "Icon Siam • 5 days",
+                            summary: "Store big cleaning",
+                            services: [
+                                "Store big cleaning"
+                            ]
                         }
                     ]
                 },
                 team: {
                     eyebrow: "Our team",
                     title: "Precision Craftsmanship Meets Discreet White-Glove Care",
-                    bio1Html: 'Acorn Family was founded by life and business partners <strong class="font-semibold text-obsidian-900">Boom Jirawat &amp; Mint Chanikan</strong>. Trained in European surface conservation and non-toxic sanitization, they established a studio capable of caring for delicate architectural materials without harsh chemical damage.',
-                    bio2: "Today, we personally oversee every commission—from luxury retail flagships for Hermès, Dior, and Louis Vuitton to private residences—ensuring uncompromising standards before final handover."
+                    bio1: "Acorn family company is a specialist in cleaning, restoration, and repair services for both interior and exterior finishes. We serve commercial and residential projects of all scales, from large spaces to areas requiring exceptional attention to detail. With experience managing projects to high standards, our skilled team works systematically and efficiently, delivering attentive customer service to restore cleanliness, beauty, and a flawless finish to every space."
                 },
                 contact: {
                     eyebrow: "Contact us",
@@ -665,22 +611,18 @@
                     subtitle: "Connect directly with us via LINE for rapid visual assessments, or email us your architectural specifications.",
                     lineTitle: "Line message",
                     lineDesc: "Share photographs or surface details directly for a prompt private consultation and tailored care plan.",
+                    lineHandle: "@acornfamily",
                     copyId: "Copy ID",
-                    openLine: "Open LINE App",
                     emailTitle: "Email",
                     emailDesc: "Coordinating boutique after-hours maintenance or full residential restoration? Write directly to us.",
-                    copyEmail: "Copy Email",
-                    composeEmail: "Compose Email"
+                    emailAddress: "hello@acornfamily.com",
+                    copyEmail: "Copy Email"
                 },
                 footer: {
                     rights: "Acorn Family Deep Cleaning & Restoration."
                 },
                 modal: {
-                    challengeLabel: "The Challenge",
-                    processLabel: "Our Restoration Process",
-                    resultLabel: "Final Result",
-                    closeBtn: "Close",
-                    inquireBtn: "Inquire About Similar Work"
+                    servicesLabel: "Services Provided"
                 },
                 toast: {
                     lineCopied: "LINE ID (@acornfamily) copied",
@@ -697,80 +639,71 @@
                 nav: {
                     caseStudies: "ผลงานของเรา",
                     team: "ทีมงาน",
-                    workWithUs: "ร่วมงานกับเรา",
-                    mobileLanguage: "Language: TH"
+                    workWithUs: "ร่วมงานกับเรา"
                 },
                 hero: {
                     titleHtml: 'การดูแลอย่างประณีตเพื่อ<span class="font-medium text-champagne-600">สถาปัตยกรรม</span>อันทรงคุณค่า',
                     subtitle: "ได้รับความไว้วางใจจากแบรนด์ลักชัวรีระดับโลกและเจ้าของบ้านระดับไฮเอนด์ Acorn Family มอบบริการทำความสะอาดฆ่าเชื้อล้ำลึกและฟื้นฟูพื้นผิวระดับพิพิธภัณฑ์ ทั้งหินอ่อนหายาก ไม้เนื้อแข็ง และวัสดุตกแต่งสถาปัตยกรรม",
                     primaryCta: "ร่วมงานกับเรา",
                     secondaryCta: "ดูผลงานที่ผ่านมา",
+                    stat1Value: "100%",
                     stat1: "สารสกัดธรรมชาติ ค่า pH เป็นกลาง",
+                    stat2Value: "Luxury",
                     stat2: "บ้านพักอาศัยและบูทีคชั้นนำ",
-                    stat3: "บริการมาตรฐานความลับระดับ NDA",
-                    badgeTitle: "รับรองมาตรฐานสำหรับบูทีคและที่พักอาศัย",
-                    badgeSubtitle: "ฟื้นฟูไร้รอยขีดข่วนด้วยไอน้ำแห้งความร้อนสูง"
+                    stat3Value: "NDA",
+                    stat3: "บริการมาตรฐานความลับระดับ NDA"
                 },
                 clients: {
-                    eyebrow: "ได้รับความไว้วางใจจากแบรนด์ลักชัวรีระดับโลก"
+                    eyebrow: "ลูกค้าของเรา"
                 },
                 cases: {
                     eyebrow: "ผลงานของเรา",
                     title: "กรณีศึกษาการฟื้นฟูพื้นผิว",
-                    subtitle: "ตั้งแต่พื้นบูทีคแบรนด์เนมระดับโลกไปจนถึงบ้านพักอาศัยส่วนตัว เลือกชมรายละเอียดและภาพขั้นตอนการฟื้นฟูในแต่ละโครงการได้ด้านล่าง",
+                    subtitle: "ตั้งแต่ฟาซาดบูทีคแบรนด์เนมระดับโลกไปจนถึงแลนด์มาร์กสำคัญใจกลางกรุงเทพฯ เลือกชมรายละเอียดบริการในแต่ละโครงการได้ด้านล่าง",
                     items: [
                         {
-                            title: "ฟื้นฟูพื้นปาร์เกต์ไม้สักและไม้โอ๊คยุค 1980",
-                            category: "งานดูแลและฟื้นฟูพื้นไม้",
-                            summary: "ลอกคราบแว็กซ์เหลืองสะสมหลายสิบปี คราบฝังลึก และรอยสึกหรอบนพื้นไม้จริงขนาด 180 ตร.ม. โดยไม่ต้องขัดทำลายหน้าไม้",
-                            location: "บ้านพักอาศัยส่วนตัว • 180 ตร.ม.",
-                            duration: "3 วัน",
-                            captions: [
-                                "ผิวสัมผัสซาตินหลังการฟื้นฟู",
-                                "รายละเอียดลายไม้ธรรมชาติ",
-                                "ภาพรวมพื้นที่ห้องนั่งเล่น"
-                            ],
-                            challenge: "คราบน้ำยาขัดเงาสังเคราะห์ ฝุ่นสะสม และรอยคราบน้ำสีเข้มตลอดหลายสิบปี ทำให้พื้นปาร์เกต์ไม้แท้เดิมดูหมอง เหนียว และไม่สม่ำเสมอ",
-                            solution: "เราใช้น้ำยาลอกแว็กซ์เอนไซม์ที่มีค่า pH เป็นกลางร่วมกับการขัดความชื้นต่ำเพื่อขจัดคราบตกค้างโดยไม่ทำให้ไม้บวม จากนั้นเคลือบบำรุงด้วยฮาร์ดแว็กซ์ออยล์ธรรมชาติด้วยมือ",
-                            result: "ลวดลายสีน้ำผึ้งอันงดงามของเนื้อไม้กลับมามีชีวิตชีวาอีกครั้ง พร้อมผิวสัมผัสแบบซาตินที่ไม่ลื่นและปลอดภัยต่อการอยู่อาศัย"
+                            title: "On Cloud",
+                            location: "One Bangkok • 3 วัน",
+                            summary: "ทำความสะอาดกระจกโชว์หน้าร้าน, ทำความสะอาดกระจกฟาซาด, ทำความสะอาดแผงคอมโพสิตที่สูง",
+                            services: [
+                                "ทำความสะอาดกระจกโชว์หน้าร้าน (Display window cleaning)",
+                                "ทำความสะอาดกระจกฟาซาด (Facade window cleaning)",
+                                "ทำความสะอาดแผงคอมโพสิตที่สูง (High composite panels cleaning)"
+                            ]
                         },
                         {
-                            title: "ฟื้นฟูเชื้อราและหินปูนธรรมชาติหลังน้ำท่วม",
-                            category: "งานฟื้นฟูหินและขจัดคราบหินปูน",
-                            summary: "กำจัดสปอร์เชื้อราอย่างล้ำลึก ขจัดคราบตะกรันแร่ธาตุ และเคลือบปกป้องแบบระบายอากาศสำหรับหินปูนธรรมชาติที่ได้รับผลกระทบจากความชื้น",
-                            location: "การ์เดนวิลล่า • ห้องน้ำและระเบียง",
-                            duration: "2 วัน",
-                            captions: [
-                                "หินปูนและร่องยาแนวที่ขจัดคราบแล้ว",
-                                "โซนเปียกที่ผ่านการฆ่าเชื้อล้ำลึก",
-                                "ผิวหินที่เคลือบปกป้องเรียบร้อย"
-                            ],
-                            challenge: "ความชื้นสะสมตามฤดูกาลทำให้เกิดเชื้อราดำฝังแน่นในร่องยาแนวที่มีรูพรุน รวมถึงคราบแคลเซียมเกาะหนาบนกระเบื้องหินปูนธรรมชาติ",
-                            solution: "ใช้เครื่องสกัดไอน้ำแห้งอุณหภูมิ 180°C ร่วมกับสารต้านจุลชีพสกัดจากธรรมชาติฐานออกซิเจน เพื่อกำจัดรากเชื้อราโดยไร้กลิ่นฉุนของสารฟอกขาว ก่อนเคลือบน้ำยาปกป้องหินชนิดระบายอากาศได้",
-                            result: "ร่องยาแนวทั้งหมดกลับมาขาวสะอาดดังเดิม และผลการตรวจวัดคุณภาพอากาศยืนยันว่าปราศจากสปอร์เชื้อราตกค้าง"
+                            title: "Hermès",
+                            location: "Central Embassy • 3 วัน",
+                            summary: "ทำความสะอาดฟาซาดประจำปี, ฟื้นฟูสภาพสี, ฟื้นฟูสภาพแผงอะลูมิเนียม",
+                            services: [
+                                "ทำความสะอาดฟาซาดประจำปี (Annual facade cleaning)",
+                                "ฟื้นฟูสภาพสี (Paint restoration)",
+                                "ฟื้นฟูสภาพแผงอะลูมิเนียม (Aluminium panel restoration)"
+                            ]
                         },
                         {
-                            title: "ขจัดฝุ่นละเอียดและฟื้นฟูหินอ่อนหลังรีโนเวท",
-                            category: "ฟื้นฟูความสะอาดทั้งหลัง",
-                            summary: "ฟอกอากาศด้วยระบบ HEPA เก็บรายละเอียดงานบิลท์อิน และสกัดไอน้ำเฟอร์นิเจอร์ผ้า เพื่อเตรียมบ้านที่เพิ่งตกแต่งใหม่ให้พร้อมเข้าอยู่ทันที",
-                            location: "ทาวน์เฮาส์ส่วนตัว • 3 ชั้น",
-                            duration: "2 วัน",
-                            captions: [
-                                "เก็บรายละเอียดงานหินและงานไม้",
-                                "ทำความสะอาดตู้บิลท์อินและท็อปเคาน์เตอร์",
-                                "พื้นที่นั่งเล่นที่ผ่านการกรองอากาศ HEPA"
-                            ],
-                            challenge: "ฝุ่นซิลิกาละเอียดจากการก่อสร้างฟุ้งกระจายเข้าไปสะสมในช่องแอร์ รางตู้บิลท์อินสั่งทำ และเฟอร์นิเจอร์ผ้าเพียงไม่กี่สัปดาห์ก่อนกำหนดส่งมอบบ้าน",
-                            solution: "ทีมงานติดตั้งเครื่องฟอกอากาศ HEPA เชิงพาณิชย์ เช็ดเก็บรายละเอียดด้วยไมโครไฟเบอร์ชุบหมาดทุกพื้นผิวตั้งแต่คานเพดานจรดบัวพื้น และทำความสะอาดเบาะผ้าด้วยเครื่องสกัดน้ำร้อน",
-                            result: "ส่งมอบบ้านที่ปราศจากฝุ่นและสารก่อภูมิแพ้ 100% ก่อนกำหนดเวลา โดยไม่มีกลิ่นสารเคมีตกค้าง"
+                            title: "Louis Vuitton",
+                            location: "Siam Paragon • 5 วัน",
+                            summary: "ฟื้นฟูสภาพสีฟาซาด, ปรับตั้งแนวโลโก้",
+                            services: [
+                                "ฟื้นฟูสภาพสีฟาซาด (Facade paint restoration)",
+                                "ปรับตั้งแนวโลโก้ (Logo alignment)"
+                            ]
+                        },
+                        {
+                            title: "Gucci",
+                            location: "Icon Siam • 5 วัน",
+                            summary: "ทำความสะอาดใหญ่ทั้งร้าน (Store big cleaning)",
+                            services: [
+                                "ทำความสะอาดใหญ่ทั้งร้าน (Store big cleaning)"
+                            ]
                         }
                     ]
                 },
                 team: {
                     eyebrow: "ทีมงาน",
                     title: "ความประณีตระดับช่างฝีมือ ผสานการดูแลเอาใจใส่อย่างเหนือระดับ",
-                    bio1Html: 'Acorn Family ก่อตั้งขึ้นโดยพาร์ทเนอร์ชีวิตและธุรกิจ <strong class="font-semibold text-obsidian-900">บูม จิรวัฒน์ และ มิ้นท์ ชนิกานต์</strong> ด้วยความรู้เฉพาะทางด้านการอนุรักษ์พื้นผิวตามมาตรฐานยุโรปและการฆ่าเชื้อไร้สารพิษ ทั้งสองจึงก่อตั้งสตูดิโอที่สามารถดูแลวัสดุสถาปัตยกรรมอันบอบบางได้โดยไม่ทำลายพื้นผิวด้วยสารเคมีรุนแรง',
-                    bio2: "ปัจจุบัน เรายังคงดูแลควบคุมคุณภาพทุกโครงการด้วยตนเอง ตั้งแต่แฟล็กชิปสโตร์ของ Hermès, Dior และ Louis Vuitton ไปจนถึงบ้านพักอาศัยส่วนตัว เพื่อรักษามาตรฐานสูงสุดก่อนส่งมอบงานทุกครั้ง"
+                    bio1: "บริษัท เอคอร์น แฟมิลี่ คือผู้เชี่ยวชาญด้านงานทำความสะอาด ฟื้นฟู และซ่อมแซมสภาพงานตกแต่งทั้งภายในและภายนอกอาคาร ครอบคลุมทั้งโครงการเชิงพาณิชย์และที่อยู่อาศัย ตั้งแต่งานพื้นที่ขนาดใหญ่ไปจนถึงพื้นที่ที่ต้องการความละเอียดเป็นพิเศษ ด้วยประสบการณ์ในการบริหารจัดการงานที่มีมาตรฐานสูง ทีมงานของเรา พร้อมด้วยบุคลากร ทำงานอย่างมีระบบและมีประสิทธิภาพ พร้อมบริการลูกค้า เพื่อคืนสภาพความสะอาด ความสวยงาม และความสมบูรณ์แบบให้แก่ทุกพื้นที่"
                 },
                 contact: {
                     eyebrow: "ติดต่อเรา",
@@ -778,22 +711,18 @@
                     subtitle: "ติดต่อพูดคุยกับเราโดยตรงผ่าน LINE เพื่อส่งภาพประเมินเบื้องต้น หรือส่งรายละเอียดโครงการทางอีเมล",
                     lineTitle: "ข้อความ LINE",
                     lineDesc: "ส่งภาพถ่ายหรือรายละเอียดพื้นผิวเพื่อรับคำปรึกษาส่วนตัวและแผนการดูแลที่เหมาะสมอย่างรวดเร็ว",
+                    lineHandle: "@acornfamily",
                     copyId: "คัดลอกไอดี",
-                    openLine: "เปิดแอป LINE",
                     emailTitle: "อีเมล",
                     emailDesc: "ต้องการนัดหมายดูแลบูทีคนอกเวลาทำการ หรือฟื้นฟูบ้านพักอาศัยทั้งหลัง ติดต่อเราได้โดยตรง",
-                    copyEmail: "คัดลอกอีเมล",
-                    composeEmail: "เขียนอีเมล"
+                    emailAddress: "hello@acornfamily.com",
+                    copyEmail: "คัดลอกอีเมล"
                 },
                 footer: {
                     rights: "Acorn Family บริการทำความสะอาดล้ำลึกและฟื้นฟูพื้นผิว"
                 },
                 modal: {
-                    challengeLabel: "ปัญหาที่พบ",
-                    processLabel: "ขั้นตอนการฟื้นฟูของเรา",
-                    resultLabel: "ผลลัพธ์ที่ได้",
-                    closeBtn: "ปิดหน้าต่าง",
-                    inquireBtn: "สอบถามบริการลักษณะเดียวกัน"
+                    servicesLabel: "ขอบเขตบริการที่ดำเนินการ"
                 },
                 toast: {
                     lineCopied: "คัดลอก LINE ID (@acornfamily) เรียบร้อยแล้ว",
@@ -803,250 +732,292 @@
             }
         };
 
-        // Case study image URLs (shared across both English and Thai)
-        const caseStudyImages = [
-            [
-                "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=1000&q=80",
-                "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1000&q=80",
-                "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80"
-            ],
-            [
-                "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1000&q=80",
-                "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=1000&q=80",
-                "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=1000&q=80"
-            ],
-            [
-                "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1000&q=80",
-                "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=1000&q=80",
-                "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1000&q=80"
-            ]
-        ];
-
         // Global state variables
         let currentLang = 'en';
         let currentCaseIndex = 0;
         let currentSlideIndex = 0;
+        let slideshowTimer = null;
 
-        // Helper to resolve dot-notation keys inside the translations object
+        // Safe nested key resolver
         function getNestedValue(obj, path) {
-            return path.split('.').reduce((acc, part) => (acc && acc[part] !== undefined) ? acc[part] : null, obj);
+            return path.split('.').reduce((acc, part) => (acc && acc[part] !== undefined ? acc[part] : undefined), obj);
         }
 
-        // Update active pill highlight state for EN / TH buttons
-        function updateLanguagePills(lang) {
-            document.querySelectorAll('[data-lang-pill]').forEach(btn => {
-                const isSelected = btn.getAttribute('data-lang-pill') === lang;
-                btn.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
-                if (isSelected) {
-                    btn.className = "px-2.5 py-0.5 rounded-full text-[11px] font-normal tracking-wider transition-all duration-200 cursor-pointer bg-obsidian-950 text-ivory-50";
-                } else {
-                    btn.className = "px-2.5 py-0.5 rounded-full text-[11px] font-normal tracking-wider transition-all duration-200 cursor-pointer text-obsidian-950 hover:text-obsidian-950/75";
-                }
-            });
-        }
-
-        // Toggle between English ('en') and Thai ('th')
-        function toggleLanguage() {
-            setLanguage(currentLang === 'en' ? 'th' : 'en');
-        }
-
-        // Switch website language between 'en' and 'th'
+        // Apply active language across all DOM elements
         function setLanguage(lang) {
             if (!translations[lang]) return;
             currentLang = lang;
-            document.documentElement.lang = lang;
-
             const dict = translations[lang];
+
+            document.documentElement.lang = lang;
             document.title = dict.pageTitle;
 
-            // Update plain text elements
-            document.querySelectorAll('[data-i18n]').forEach(el => {
-                const value = getNestedValue(dict, el.getAttribute('data-i18n'));
-                if (value !== null) {
-                    el.textContent = value;
+            document.querySelectorAll('[data-i18n]').forEach((el) => {
+                const key = el.getAttribute('data-i18n');
+                const val = getNestedValue(dict, key);
+                if (val !== undefined) {
+                    el.textContent = val;
                 }
             });
 
-            // Update rich HTML elements (for highlighted spans/bold names)
-            document.querySelectorAll('[data-i18n-html]').forEach(el => {
-                const value = getNestedValue(dict, el.getAttribute('data-i18n-html'));
-                if (value !== null) {
-                    el.innerHTML = value;
+            document.querySelectorAll('[data-i18n-html]').forEach((el) => {
+                const key = el.getAttribute('data-i18n-html');
+                const val = getNestedValue(dict, key);
+                if (val !== undefined) {
+                    el.innerHTML = val;
                 }
             });
 
-            // Update active EN/TH pill styling & mobile label
-            updateLanguagePills(lang);
+            // Update language switcher pill buttons
+            document.querySelectorAll('[data-lang-pill]').forEach((btn) => {
+                const isActive = btn.getAttribute('data-lang-pill') === lang;
+                btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+                if (isActive) {
+                    btn.classList.add('bg-obsidian-950', 'text-ivory-50');
+                    btn.classList.remove('text-obsidian-950', 'hover:text-obsidian-950/75');
+                } else {
+                    btn.classList.remove('bg-obsidian-950', 'text-ivory-50');
+                    btn.classList.add('text-obsidian-950', 'hover:text-obsidian-950/75');
+                }
+            });
 
-            // If Case Study modal is currently open, refresh its text immediately
-            const modal = document.getElementById('case-study-modal');
-            if (!modal.classList.contains('hidden')) {
-                populateModalText(currentCaseIndex);
-                renderSlide();
+            // Refresh open modal content if visible
+            const modalEl = document.getElementById('case-study-modal');
+            if (modalEl && !modalEl.classList.contains('hidden')) {
+                populateModalContent();
             }
 
             try {
                 localStorage.setItem('acorn_lang', lang);
             } catch (e) {
-                // Ignore storage restrictions in sandboxed environments
+                // Ignore storage errors in restricted environments
             }
         }
 
-        // Initialize Lucide Icons & Current Year
-        if (typeof lucide !== 'undefined') {
-            lucide.createIcons();
-        }
-        document.getElementById('current-year').textContent = new Date().getFullYear();
-
-        // Mobile Navigation Toggle
-        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        mobileMenuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
-        mobileMenu.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
-        });
-
-        // Populate modal text fields for active language
-        function populateModalText(index) {
-            const item = translations[currentLang].cases.items[index];
+        // Populate Case Study modal text & services list
+        function populateModalContent() {
+            const item = translations[currentLang].cases.items[currentCaseIndex];
             if (!item) return;
 
-            document.getElementById('modal-eyebrow').textContent = item.category;
-            document.getElementById('modal-title').textContent = item.title;
-            document.getElementById('modal-location').textContent = item.location;
-            document.getElementById('modal-duration').textContent = item.duration;
-            document.getElementById('modal-challenge').textContent = item.challenge;
-            document.getElementById('modal-solution').textContent = item.solution;
-            document.getElementById('modal-result').textContent = item.result;
+            const eyebrowEl = document.getElementById('modal-eyebrow');
+            const titleEl = document.getElementById('modal-title');
+            const servicesListEl = document.getElementById('modal-services-list');
+
+            if (eyebrowEl) eyebrowEl.textContent = item.location;
+            if (titleEl) titleEl.textContent = item.title;
+
+            if (servicesListEl) {
+                servicesListEl.innerHTML = '';
+                (item.services || []).forEach((service) => {
+                    const li = document.createElement('li');
+                    li.className = 'flex items-start gap-3';
+                    li.innerHTML = `
+                        <span class="mt-2 w-1.5 h-1.5 rounded-full bg-champagne-600 shrink-0"></span>
+                        <span class="leading-relaxed">${service}</span>
+                    `;
+                    servicesListEl.appendChild(li);
+                });
+            }
+        }
+
+        // Open Case Study Modal
+        function openCaseStudy(index) {
+            currentCaseIndex = index;
+            currentSlideIndex = 0;
+
+            populateModalContent();
+            renderSlide();
+
+            const modal = document.getElementById('case-study-modal');
+            if (modal) {
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+                document.body.style.overflow = 'hidden';
+            }
+
+            startSlideshowTimer();
+        }
+
+        // Close Case Study Modal
+        function closeCaseStudy() {
+            stopSlideshowTimer();
+            const modal = document.getElementById('case-study-modal');
+            if (modal) {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+                document.body.style.overflow = '';
+            }
         }
 
         // Render active slide inside the modal
         function renderSlide() {
             const item = translations[currentLang].cases.items[currentCaseIndex];
-            const images = caseStudyImages[currentCaseIndex];
-            if (!item || !images) return;
+            const caseMedia = SITE_IMAGES.caseStudies[currentCaseIndex];
+            if (!item || !caseMedia) return;
 
-            const imageUrl = images[currentSlideIndex];
-            const caption = item.captions[currentSlideIndex];
+            const imageUrl = resolveAsset(caseMedia.slides[currentSlideIndex]);
             const modalImg = document.getElementById('modal-image');
-            modalImg.src = imageUrl;
-            modalImg.onerror = function() {
-                this.onerror = null;
-                this.src = `https://placehold.co/1000x600/161412/c9a978?text=${encodeURIComponent(caption)}`;
-            };
+            if (modalImg) {
+                modalImg.src = imageUrl;
+                modalImg.onerror = function() {
+                    this.onerror = null;
+                    this.src = `https://placehold.co/800x800/161412/c9a978?text=${encodeURIComponent(item.title)}`;
+                };
+            }
 
-            document.getElementById('modal-image-caption').textContent = caption;
-
-            // Update indicator dots
-            const dots = document.getElementById('modal-slide-dots').children;
-            for (let i = 0; i < dots.length; i++) {
-                if (i === currentSlideIndex) {
-                    dots[i].className = "w-5 h-2.5 rounded-full bg-champagne-400 transition-all";
-                } else {
-                    dots[i].className = "w-2.5 h-2.5 rounded-full bg-white/45 hover:bg-white/80 transition-all";
+            const dotsContainer = document.getElementById('modal-slide-dots');
+            if (dotsContainer) {
+                const dots = dotsContainer.children;
+                for (let i = 0; i < dots.length; i++) {
+                    if (i === currentSlideIndex) {
+                        dots[i].className = "w-5 h-2.5 rounded-full bg-champagne-400 transition-all cursor-pointer";
+                    } else {
+                        dots[i].className = "w-2.5 h-2.5 rounded-full bg-white/45 hover:bg-white/80 transition-all cursor-pointer";
+                    }
                 }
             }
         }
 
-        // Navigate slideshow forward/backward
-        function changeSlide(step) {
-            const images = caseStudyImages[currentCaseIndex];
-            if (!images) return;
-            currentSlideIndex = (currentSlideIndex + step + images.length) % images.length;
-            renderSlide();
-        }
-
-        // Jump directly to a specific slide
-        function goToSlide(slideIdx) {
-            currentSlideIndex = slideIdx;
-            renderSlide();
-        }
-
-        // Open Case Study Modal
-        function openCaseStudy(index) {
-            if (!translations[currentLang].cases.items[index]) return;
-
-            currentCaseIndex = index;
-            currentSlideIndex = 0;
-            populateModalText(index);
-            renderSlide();
-
-            const modal = document.getElementById('case-study-modal');
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
-            document.body.style.overflow = 'hidden';
-        }
-
-        // Close Case Study Modal
-        function closeCaseStudy() {
-            const modal = document.getElementById('case-study-modal');
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
-            document.body.style.overflow = '';
-        }
-
-        // Close modal on backdrop click or handle keyboard navigation
-        document.getElementById('case-study-modal').addEventListener('click', (e) => {
-            if (e.target.id === 'case-study-modal') {
-                closeCaseStudy();
-            }
-        });
-        document.addEventListener('keydown', (e) => {
-            const modal = document.getElementById('case-study-modal');
-            if (modal.classList.contains('hidden')) return;
-
-            if (e.key === 'Escape') {
-                closeCaseStudy();
-            } else if (e.key === 'ArrowLeft') {
-                changeSlide(-1);
-            } else if (e.key === 'ArrowRight') {
+        // Auto-advance slideshow every 3 seconds
+        function startSlideshowTimer() {
+            stopSlideshowTimer();
+            slideshowTimer = setInterval(() => {
                 changeSlide(1);
-            }
-        });
-
-        // Copy LINE ID or Email helper with localized toast messages
-        function copyToClipboard(elementId, type) {
-            const textToCopy = document.getElementById(elementId).textContent.trim();
-            const toastDict = translations[currentLang].toast;
-            const tempInput = document.createElement('textarea');
-            tempInput.value = textToCopy;
-            document.body.appendChild(tempInput);
-            tempInput.select();
-            try {
-                document.execCommand('copy');
-                showToast(type === 'line' ? toastDict.lineCopied : toastDict.emailCopied);
-            } catch (err) {
-                showToast(`${toastDict.manualCopy}${textToCopy}`);
-            }
-            document.body.removeChild(tempInput);
-        }
-
-        // Show custom toast banner
-        let toastTimeout;
-        function showToast(message) {
-            const toast = document.getElementById('toast');
-            document.getElementById('toast-message').textContent = message;
-            toast.classList.remove('hidden');
-            toast.classList.add('flex');
-
-            clearTimeout(toastTimeout);
-            toastTimeout = setTimeout(() => {
-                toast.classList.add('hidden');
-                toast.classList.remove('flex');
             }, 3000);
         }
 
-        // Restore previously selected language if saved, defaulting to English ('en')
-        try {
-            const savedLang = localStorage.getItem('acorn_lang');
-            if (savedLang && translations[savedLang]) {
-                setLanguage(savedLang);
+        function stopSlideshowTimer() {
+            if (slideshowTimer) {
+                clearInterval(slideshowTimer);
+                slideshowTimer = null;
             }
-        } catch (e) {
-            // Default remains 'en'
         }
+
+        function changeSlide(step) {
+            const caseMedia = SITE_IMAGES.caseStudies[currentCaseIndex];
+            if (!caseMedia) return;
+            currentSlideIndex = (currentSlideIndex + step + caseMedia.slides.length) % caseMedia.slides.length;
+            renderSlide();
+        }
+
+        function manualChangeSlide(step) {
+            changeSlide(step);
+            startSlideshowTimer();
+        }
+
+        function manualGoToSlide(index) {
+            currentSlideIndex = index;
+            renderSlide();
+            startSlideshowTimer();
+        }
+
+        // Copy LINE ID or Email address with toast confirmation
+        function copyToClipboard(elementId, type) {
+            const el = document.getElementById(elementId);
+            if (!el) return;
+            const text = el.textContent.trim();
+            const dict = translations[currentLang].toast;
+            const successMsg = type === 'line' ? dict.lineCopied : dict.emailCopied;
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text)
+                    .then(() => showToast(successMsg))
+                    .catch(() => fallbackCopy(text, successMsg, dict.manualCopy));
+            } else {
+                fallbackCopy(text, successMsg, dict.manualCopy);
+            }
+        }
+
+        function fallbackCopy(text, successMsg, manualMsg) {
+            try {
+                const textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.style.position = 'fixed';
+                textarea.style.opacity = '0';
+                document.body.appendChild(textarea);
+                textarea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textarea);
+                showToast(successMsg);
+            } catch (e) {
+                showToast(manualMsg + text);
+            }
+        }
+
+        let toastTimeout = null;
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            const toastMessage = document.getElementById('toast-message');
+            if (!toast || !toastMessage) return;
+
+            toastMessage.textContent = message;
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+
+            if (toastTimeout) clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 3200);
+        }
+
+        // Initialize DOM bindings on page load
+        document.addEventListener('DOMContentLoaded', () => {
+            if (window.lucide && typeof window.lucide.createIcons === 'function') {
+                window.lucide.createIcons();
+            }
+
+            const yearEl = document.getElementById('current-year');
+            if (yearEl) {
+                yearEl.textContent = new Date().getFullYear();
+            }
+
+            // Mobile navigation toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                });
+                mobileMenu.querySelectorAll('a').forEach((link) => {
+                    link.addEventListener('click', () => {
+                        mobileMenu.classList.add('hidden');
+                    });
+                });
+            }
+
+            // Close modal on backdrop click or Escape key
+            const modal = document.getElementById('case-study-modal');
+            if (modal) {
+                modal.addEventListener('click', (e) => {
+                    if (e.target === modal) {
+                        closeCaseStudy();
+                    }
+                });
+            }
+
+            document.addEventListener('keydown', (e) => {
+                const activeModal = document.getElementById('case-study-modal');
+                if (activeModal && !activeModal.classList.contains('hidden')) {
+                    if (e.key === 'Escape') closeCaseStudy();
+                    if (e.key === 'ArrowLeft') manualChangeSlide(-1);
+                    if (e.key === 'ArrowRight') manualChangeSlide(1);
+                }
+            });
+
+            // Initialize images & language
+            applySiteImages();
+            let initialLang = 'en';
+            try {
+                const savedLang = localStorage.getItem('acorn_lang');
+                if (savedLang && translations[savedLang]) {
+                    initialLang = savedLang;
+                }
+            } catch (e) {
+                // Default remains 'en'
+            }
+            setLanguage(initialLang);
+        });
     </script>
 </body>
 </html>
